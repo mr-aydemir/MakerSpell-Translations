@@ -4362,18 +4362,45 @@
     "viewerAllPlatesSliced": "Tots els plats a rodanxes · total %1 g.",
     "betaProOpenTestActive": "L'accés Pro és actiu mentre duri la prova oberta.",
     "betaProCampaignEndsOn": "La prova oberta acaba el {date}",
-    "@betaProCampaignEndsOn": {"placeholders": {"date": {"type": "String"}}},
+    "@betaProCampaignEndsOn": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
     "betaProNotAPurchase": "Aquest és un accés de prova, no una subscripció comprada.",
     "copyLink": "Copia l'enllaç",
     "linkCopied": "S'ha copiat l'enllaç",
     "printerControlTimelapseReady": "El vídeo de la base temporal està llest. S' ha desat a la impressora.",
     "printerControlTimelapseRecording": "S' està gravant el temps restant",
     "printSendNozzleTemperature": "Nom:{value}",
-    "@printSendNozzleTemperature": {"placeholders": {"value": {"type": "String"}}},
+    "@printSendNozzleTemperature": {
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "printSendNozzleTemperatureForTool": "Tuzzós{tool}: {value}",
-    "@printSendNozzleTemperatureForTool": {"placeholders": {"tool": {"type": "int"}, "value": {"type": "String"}}},
+    "@printSendNozzleTemperatureForTool": {
+        "placeholders": {
+            "tool": {
+                "type": "int"
+            },
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "printSendBedTemperature": "Bed: {value}",
-    "@printSendBedTemperature": {"placeholders": {"value": {"type": "String"}}},
+    "@printSendBedTemperature": {
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "openTestAnnouncementTitle": "Novetats",
     "openTestAnnouncementRemindersTitle": "Recordatoris",
     "openTestAnnouncementRemindersBody": "Recordatoris silenciosos sobre els dissenyadors que segueixes, les baixades de preu dels favorits, les cerques desades, els terminis dels concursos i la teva assignació de tall. Els pots desactivar a Configuració.",
@@ -4390,33 +4417,81 @@
     "testerProgramJoin": "Fes-te tester",
     "testerProgramJoining": "Donant-te d'alta…",
     "testerProgramJoinSuccess": "{days, plural, =1{S'ha afegit 1 dia.} other{S'han afegit {days} dies.}}",
-    "@testerProgramJoinSuccess": {"placeholders": {"days": {"type": "int"}}},
+    "@testerProgramJoinSuccess": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramJoinAlreadyEnrolled": "Aquest compte ja és al programa de testers. Els dies només s'afegeixen pels informes validats.",
     "testerProgramJoinFailed": "No s'ha pogut contactar amb el servidor, així que no s'ha afegit res. Comprova la connexió i torna-ho a provar.",
     "testerProgramJoinSignInRequired": "Inicia sessió per unir-te al programa de testers i veure els dies que et queden.",
     "testerProgramActiveTitle": "Tester Pro està actiu",
     "testerProgramDaysLeft": "{days, plural, =1{Queda 1 dia} other{Queden {days} dies}}",
-    "@testerProgramDaysLeft": {"placeholders": {"days": {"type": "int"}}},
+    "@testerProgramDaysLeft": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramEndsOn": "Acaba el {date}",
-    "@testerProgramEndsOn": {"placeholders": {"date": {"type": "String"}}},
+    "@testerProgramEndsOn": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
     "testerProgramMonthlyRemaining": "{days, plural, =1{Queda 1 dia de recompensa aquest mes} other{Queden {days} dies de recompensa aquest mes}}",
-    "@testerProgramMonthlyRemaining": {"placeholders": {"days": {"type": "int"}}},
+    "@testerProgramMonthlyRemaining": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramMonthlyCeiling": "El límit mensual és de {max} dies.",
-    "@testerProgramMonthlyCeiling": {"placeholders": {"max": {"type": "int"}}},
+    "@testerProgramMonthlyCeiling": {
+        "placeholders": {
+            "max": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramMonthlyExhausted": "Els dies de recompensa d'aquest mes s'han esgotat.",
     "testerProgramHowRewardsWork": "Cada informe validat paga dies: crític +10, normal +5, no funcional +2. Quan s'acaben els dies, el programa no continua sol.",
     "testerProgramSendReport": "Envia un informe",
     "testerProgramEndedTitle": "Els dies de Tester Pro s'han esgotat",
     "testerProgramEndedBody": "Els teus dies de tester s'han esgotat. Un informe validat torna a afegir dies.",
     "testerRewardGranted": "{days, plural, =1{Validat — +1 dia} other{Validat — +{days} dies}}",
-    "@testerRewardGranted": {"placeholders": {"days": {"type": "int"}}},
+    "@testerRewardGranted": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "testerRewardInReview": "S'està revisant",
     "testerRewardNotGranted": "Sense recompensa",
     "retentionTesterExpiryTitle": "Tester Pro acaba aviat",
     "retentionTesterExpiryBody": "{days, plural, =1{Tester Pro acaba en 1 dia.} other{Tester Pro acaba en {days} dies.}}",
-    "@retentionTesterExpiryBody": {"placeholders": {"days": {"type": "int"}}},
+    "@retentionTesterExpiryBody": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "retentionTesterExpiryAction": "{reward, plural, =1{Envia un informe i guanya 1 dia més.} other{Envia un informe i guanya fins a {reward} dies més.}}",
-    "@retentionTesterExpiryAction": {"placeholders": {"reward": {"type": "int"}}},
+    "@retentionTesterExpiryAction": {
+        "placeholders": {
+            "reward": {
+                "type": "int"
+            }
+        }
+    },
     "openTestAnnouncementTesterTitle": "Pro durant la prova oberta",
     "openTestAnnouncementTesterBody": "Durant la prova oberta, Pro només s'atorga als comptes del programa de testers. Uneix-t'hi, rep els primers dies i amplia'ls quan es validin els teus informes.",
     "openTestAnnouncementTesterActiveBody": "Els teus dies de tester s'amplien cada vegada que es valida un dels teus informes.",
@@ -4427,15 +4502,33 @@
     "communityPrinterImportProfileTooltip": "Importa i prova un perfil de controlador JSON des del fitxer",
     "communityPrinterImportDialogTitle": "Importació i verificació de perfils",
     "communityPrinterImportSuccess": "El perfil \"{name}\" s'ha verificat i instal·lat correctament.",
-    "@communityPrinterImportSuccess": {"placeholders": {"name": {"type": "String"}}},
+    "@communityPrinterImportSuccess": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "communityPrinterImportInvalidJson": "El fitxer seleccionat conté JSON no vàlid.",
     "communityPrinterImportMissingIdentity": "Falten camps obligatoris al perfil (identificador, nom o esquemaVersió).",
     "communityPrinterTestConnection": "Prova de connexió",
     "communityPrinterTestingConnection": "S'està provant la connexió...",
     "communityPrinterTestSuccess": "La impressora ha respost correctament ({latency} ms).",
-    "@communityPrinterTestSuccess": {"placeholders": {"latency": {"type": "int"}}},
+    "@communityPrinterTestSuccess": {
+        "placeholders": {
+            "latency": {
+                "type": "int"
+            }
+        }
+    },
     "communityPrinterTestFailed": "No s'ha pogut connectar a la impressora: {error}",
-    "@communityPrinterTestFailed": {"placeholders": {"error": {"type": "String"}}},
+    "@communityPrinterTestFailed": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
     "communityPrinterSafeModeNotice": "Mode segur actiu: els perfils de comunitat no verificats s'executen en mode Només per a càrrega.",
     "communityPrinterInstallAndActivate": "Instal·la i activa",
     "authNoInternetConnection": "You are not connected to any network. Please check your internet connection and try again.",
@@ -4482,7 +4575,13 @@
     "archiveMatcherUnmatched": "Inigualable",
     "archiveMatcherApproveAll": "Aprova i desa coincidències",
     "archiveMatcherSuccess": "S'han enllaçat correctament els models {count} als productes.",
-    "@archiveMatcherSuccess": {"placeholders": {"count": {"type": "int"}}},
+    "@archiveMatcherSuccess": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
     "archiveMatcherReasonFolderBarcode": "Coincidència de codi de barres de carpeta",
     "archiveMatcherReasonFolderSku": "Carpeta SKU Coincidència",
     "archiveMatcherReasonFileBarcode": "Coincidència de codi de barres del fitxer",
@@ -4521,11 +4620,44 @@
     "debugTestHubConfirm": "Reiniciar",
     "debugTestHubDebugOnly": "Només disponible en compilacions de depuració",
     "debugTestHubProgress": "{tested} / {total} provats · {pass} aprovats · {fail} fallats · {blocked} bloquejats",
-    "@debugTestHubProgress": {"placeholders": {"tested": {"type": "int"}, "total": {"type": "int"}, "pass": {"type": "int"}, "fail": {"type": "int"}, "blocked": {"type": "int"}}},
+    "@debugTestHubProgress": {
+        "placeholders": {
+            "tested": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            },
+            "pass": {
+                "type": "int"
+            },
+            "fail": {
+                "type": "int"
+            },
+            "blocked": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubPercent": "{percent}% complet",
-    "@debugTestHubPercent": {"placeholders": {"percent": {"type": "int"}}},
+    "@debugTestHubPercent": {
+        "placeholders": {
+            "percent": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubGroupProgress": "{tested}/{total}",
-    "@debugTestHubGroupProgress": {"placeholders": {"tested": {"type": "int"}, "total": {"type": "int"}}},
+    "@debugTestHubGroupProgress": {
+        "placeholders": {
+            "tested": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubNoMoreUntested": "Tots els casos tenen un veredicte",
     "debugTestHubExpected": "Esperat",
     "debugTestHubShortcuts": "Dreceres",
@@ -4662,25 +4794,45 @@
     "editorCmdObjectAutoRotate": "Rotació automàtica",
     "editorCmdObjectVolumeType": "Volum (beta)",
     "couponCodeLabel": "Codi promocional o de descompte",
-    "@couponCodeLabel": {"description": "Label for promo or coupon code input"},
+    "@couponCodeLabel": {
+        "description": "Label for promo or coupon code input"
+    },
     "couponCodeHint": "Introduïu el codi del cupó",
-    "@couponCodeHint": {"description": "Hint text for coupon code input"},
+    "@couponCodeHint": {
+        "description": "Hint text for coupon code input"
+    },
     "applyCoupon": "Aplicar",
-    "@applyCoupon": {"description": "Button text to apply coupon code"},
+    "@applyCoupon": {
+        "description": "Button text to apply coupon code"
+    },
     "couponAppliedSuccess": "Cupó aplicat",
-    "@couponAppliedSuccess": {"description": "Success message when coupon is applied"},
+    "@couponAppliedSuccess": {
+        "description": "Success message when coupon is applied"
+    },
     "couponInvalid": "Cupó no vàlid o caducat",
-    "@couponInvalid": {"description": "Error message when coupon is invalid"},
+    "@couponInvalid": {
+        "description": "Error message when coupon is invalid"
+    },
     "removeCoupon": "Eliminar",
-    "@removeCoupon": {"description": "Button to remove applied coupon"},
+    "@removeCoupon": {
+        "description": "Button to remove applied coupon"
+    },
     "referralShareTitle": "Convida amics i guanya recompenses",
-    "@referralShareTitle": {"description": "Title for referral program sharing card"},
+    "@referralShareTitle": {
+        "description": "Title for referral program sharing card"
+    },
     "referralShareDescription": "Comparteix el teu enllaç amb altres creadors. Quan s'uneixen i es subscriuen, tots dos rebeu una recompensa!",
-    "@referralShareDescription": {"description": "Description of referral rewards"},
+    "@referralShareDescription": {
+        "description": "Description of referral rewards"
+    },
     "copyInviteLink": "Copia l'enllaç",
-    "@copyInviteLink": {"description": "Button to copy personal invite link"},
+    "@copyInviteLink": {
+        "description": "Button to copy personal invite link"
+    },
     "inviteLinkCopied": "S'ha copiat l'enllaç de la invitació al porta-retalls!",
-    "@inviteLinkCopied": {"description": "Snackbar message when invite link is copied"},
+    "@inviteLinkCopied": {
+        "description": "Snackbar message when invite link is copied"
+    },
     "editorCmdGroupAddVolumeText": "Afegir text",
     "editorCmdGroupAddVolumeSvg": "Afegir SVG",
     "editorSceneEmpty": "No hi ha objecte a la escena.",
@@ -4811,7 +4963,13 @@
     "debugTestHubOpenHere": "Obrir en aquesta pantalla (incrustat)",
     "@debugTestHubOpenHere": {},
     "debugTestHubTriggered": "Prova activada: {id}",
-    "@debugTestHubTriggered": {"placeholders": {"id": {"type": "String"}}},
+    "@debugTestHubTriggered": {
+        "placeholders": {
+            "id": {
+                "type": "String"
+            }
+        }
+    },
     "founderPassTitle": "Abonament de per vida del fundador",
     "founderPassSubtitle": "Accés VIP de tota la vida a totes les funcions de MakerSpell Pro, a la cua de prioritats i a la insígnia del fundador",
     "founderPassBadge": "Limitat a 200 places",
@@ -4829,19 +4987,514 @@
     "editorCmdCanvasAddPyramid": "Piràmide",
     "editorCmdCanvasAddPrism": "Prisma",
     "viewerInfoPartName": "Nom de la peça: {name}",
-    "@viewerInfoPartName": {"placeholders": {"name": {"type": "String"}}},
+    "@viewerInfoPartName": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoObjectName": "Nom de l'objecte: {name}",
-    "@viewerInfoObjectName": {"placeholders": {"name": {"type": "String"}}},
+    "@viewerInfoObjectName": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSize": "Mida: {size}",
-    "@viewerInfoSize": {"placeholders": {"size": {"type": "String"}}},
+    "@viewerInfoSize": {
+        "placeholders": {
+            "size": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoVolume": "Volum: {volume}",
-    "@viewerInfoVolume": {"placeholders": {"volume": {"type": "String"}}},
+    "@viewerInfoVolume": {
+        "placeholders": {
+            "volume": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoTriangles": "Triangles: {triangles}",
-    "@viewerInfoTriangles": {"placeholders": {"triangles": {"type": "String"}}},
+    "@viewerInfoTriangles": {
+        "placeholders": {
+            "triangles": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSelectedCount": "nombre de seleccionats actualment: {count}",
-    "@viewerInfoSelectedCount": {"placeholders": {"count": {"type": "String"}}},
+    "@viewerInfoSelectedCount": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSelectedObjects": "Seleccionat ({count})",
-    "@viewerInfoSelectedObjects": {"placeholders": {"count": {"type": "String"}}},
+    "@viewerInfoSelectedObjects": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
     "viewerToolbarSingleRow": "Barra d'eines d'una sola fila",
-    "viewerToolbarTwoRows": "Barra d'eines de dues files"
+    "viewerToolbarTwoRows": "Barra d'eines de dues files",
+    "orderStatusNewOrder": "Nou Ordre",
+    "@orderStatusNewOrder": {
+        "description": "Status for newly placed store order"
+    },
+    "orderStatusPreparing": "Preparant",
+    "@orderStatusPreparing": {
+        "description": "Status for store order being picked/prepared"
+    },
+    "orderStatusInvoiced": "Facturat",
+    "@orderStatusInvoiced": {
+        "description": "Status for store order that has been invoiced"
+    },
+    "orderStatusShipped": "En trànsit",
+    "@orderStatusShipped": {
+        "description": "Status for store order handed to courier"
+    },
+    "orderStatusDelivered": "Lliurat",
+    "@orderStatusDelivered": {
+        "description": "Status for delivered store order"
+    },
+    "orderStatusCancelled": "Cancel·lat",
+    "@orderStatusCancelled": {
+        "description": "Status for cancelled store order"
+    },
+    "orderStatusReturned": "Tornat",
+    "@orderStatusReturned": {
+        "description": "Status for returned store order"
+    },
+    "orderStatusOther": "Altres",
+    "@orderStatusOther": {
+        "description": "Status for other store order status"
+    },
+    "shippingLabelButtonShort": "Etiqueta d'enviament",
+    "@shippingLabelButtonShort": {
+        "description": "Short label for shipping label button"
+    },
+    "shippingLabelButtonFull": "Imprimeix etiqueta d'enviament/slip",
+    "@shippingLabelButtonFull": {
+        "description": "Full label for print shipping label button"
+    },
+    "shippingLabelModalTitle": "Etiqueta d'enviament i document d'embalatge",
+    "@shippingLabelModalTitle": {
+        "description": "Modal title for shipping label customization"
+    },
+    "shippingLabelOrderSubtitle": "Comanda #{orderNumber} • {platform}",
+    "@shippingLabelOrderSubtitle": {
+        "description": "Subtitle showing order number and marketplace platform",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            },
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "shippingLabelBrandLogoSection": "Etiqueta d'enviament Logotip de la marca",
+    "@shippingLabelBrandLogoSection": {
+        "description": "Section header for selecting branding logo"
+    },
+    "shippingLabelNoCustomLogo": "No s'ha penjat cap logotip de botiga personalitzat",
+    "@shippingLabelNoCustomLogo": {
+        "description": "Label when custom store logo has not been uploaded"
+    },
+    "shippingLabelLogoDimensionHint": "PNG, JPG o SVG (recomanat: 200 x 50 horitzontal)",
+    "@shippingLabelLogoDimensionHint": {
+        "description": "Hint for custom logo format and dimensions"
+    },
+    "shippingLabelChangeLogo": "Canviar",
+    "@shippingLabelChangeLogo": {
+        "description": "Button to change custom logo file"
+    },
+    "shippingLabelSelectLogo": "Trieu Logotip",
+    "@shippingLabelSelectLogo": {
+        "description": "Button to choose custom logo file"
+    },
+    "shippingLabelNoteSection": "Nota del client i del missatger (opcional)",
+    "@shippingLabelNoteSection": {
+        "description": "Section title for custom shipping note"
+    },
+    "shippingLabelNoteHint": "p. ex. Regal gratuït inclòs, impressió 3D fràgil...",
+    "@shippingLabelNoteHint": {
+        "description": "Hint text for custom shipping note input"
+    },
+    "shippingLabelInfoBox": "Canvia fàcilment entre A4 de 4 plecs (bossa A6) o 2 plecs (A5 mitja pàgina). La vostra nota s'imprimeix tant a la bossa d'enviament com a la targeta d'agraïment interior.",
+    "@shippingLabelInfoBox": {
+        "description": "Explanation of A4 fold options and note placement"
+    },
+    "shippingLabelPreparingPrint": "S'està preparant...",
+    "@shippingLabelPreparingPrint": {
+        "description": "Progress indicator text when generating shipping label"
+    },
+    "shippingLabelPrintButton": "Imprimeix l'etiqueta d'enviament / Obre PDF",
+    "@shippingLabelPrintButton": {
+        "description": "Button to generate and open shipping label"
+    },
+    "shippingLabelLogoSaved": "El logotip de la botiga s'ha desat correctament.",
+    "@shippingLabelLogoSaved": {
+        "description": "Snackbar message when custom logo is saved"
+    },
+    "shippingLabelLogoPickFailed": "No s'ha pogut seleccionar el fitxer de logotip: {error}",
+    "@shippingLabelLogoPickFailed": {
+        "description": "Snackbar message when selecting logo fails",
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "shippingLabelPrintSuccess": "S'ha obert l'etiqueta d'enviament a la vista prèvia d'impressió.",
+    "@shippingLabelPrintSuccess": {
+        "description": "Snackbar message when shipping label opens"
+    },
+    "shippingLabelPrintFailed": "No s'ha pogut obrir l'etiqueta d'enviament. Si us plau, torna-ho a provar.",
+    "@shippingLabelPrintFailed": {
+        "description": "Snackbar message when shipping label fails"
+    },
+    "shippingLabelQuickNoteGift": "🎁 Regal gratuït adjunt.",
+    "@shippingLabelQuickNoteGift": {
+        "description": "Quick note chip for free gift"
+    },
+    "shippingLabelQuickNoteFragile": "⚠️ Impressió 3D fràgil: manejar amb cura.",
+    "@shippingLabelQuickNoteFragile": {
+        "description": "Quick note chip for fragile item"
+    },
+    "shippingLabelQuickNoteReview": "⭐️ Revisió i comentaris de 5 estrelles apreciats!",
+    "@shippingLabelQuickNoteReview": {
+        "description": "Quick note chip for asking review"
+    },
+    "shippingLabelQuickNoteCustom3d": "✨ Disseny 3D personalitzat — Gaudeix de la teva impressió.",
+    "@shippingLabelQuickNoteCustom3d": {
+        "description": "Quick note chip for custom 3D model"
+    },
+    "shippingLabelLogoMakerSpellTitle": "MakerSpell 3D Studio",
+    "@shippingLabelLogoMakerSpellTitle": {
+        "description": "Title for MakerSpell official logo preset"
+    },
+    "shippingLabelLogoMakerSpellDesc": "Marca vectorial oficial de MakerSpell 3D Studio",
+    "@shippingLabelLogoMakerSpellDesc": {
+        "description": "Description for MakerSpell official logo preset"
+    },
+    "shippingLabelLogoPrintLabTitle": "Laboratori d'impressió 3D",
+    "@shippingLabelLogoPrintLabTitle": {
+        "description": "Title for 3D Print Lab logo preset"
+    },
+    "shippingLabelLogoPrintLabDesc": "Fabricació de precisió i distintiu de taller 3D",
+    "@shippingLabelLogoPrintLabDesc": {
+        "description": "Description for 3D Print Lab logo preset"
+    },
+    "shippingLabelLogoArtisanTitle": "3D artesà",
+    "@shippingLabelLogoArtisanTitle": {
+        "description": "Title for Artisan 3D logo preset"
+    },
+    "shippingLabelLogoArtisanDesc": "Disseny de botiga i insígnia d'impressió 3D feta a mà",
+    "@shippingLabelLogoArtisanDesc": {
+        "description": "Description for Artisan 3D logo preset"
+    },
+    "shippingLabelLogoStoreBadgeTitle": "Insígnia de la botiga",
+    "@shippingLabelLogoStoreBadgeTitle": {
+        "description": "Title for dynamic store badge logo preset"
+    },
+    "shippingLabelLogoStoreBadgeDesc": "Insígnia de venedor verificada amb el nom de la teva botiga",
+    "@shippingLabelLogoStoreBadgeDesc": {
+        "description": "Description for dynamic store badge logo preset"
+    },
+    "shippingLabelLogoStoreCustomTitle": "Logotip de botiga personalitzat",
+    "@shippingLabelLogoStoreCustomTitle": {
+        "description": "Title for custom store logo preset"
+    },
+    "shippingLabelLogoStoreCustomDesc": "Imatge de logotip personalitzada seleccionada al dispositiu",
+    "@shippingLabelLogoStoreCustomDesc": {
+        "description": "Description for custom store logo preset"
+    },
+    "shippingLabelLogoNoneTitle": "Sense logotip (normal)",
+    "@shippingLabelLogoNoneTitle": {
+        "description": "Title for plain text typography without logo preset"
+    },
+    "shippingLabelLogoNoneDesc": "Tipografia del nom de la botiga sense gràfic de logotip",
+    "@shippingLabelLogoNoneDesc": {
+        "description": "Description for plain text typography without logo preset"
+    },
+    "orderDetailMarkAsPicking": "Comença a processar (selecciona)",
+    "@orderDetailMarkAsPicking": {
+        "description": "Action button to mark order as picking/processing"
+    },
+    "orderDetailConfirmPickingTitle": "Procés de comanda",
+    "@orderDetailConfirmPickingTitle": {
+        "description": "Title for confirmation dialog when processing order"
+    },
+    "orderDetailConfirmPickingMessage": "Voleu traslladar la comanda #{orderNumber} a l'etapa de preparació?",
+    "@orderDetailConfirmPickingMessage": {
+        "description": "Message for confirmation dialog when processing order",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailConfirmPickingAction": "Sí, comença el processament",
+    "@orderDetailConfirmPickingAction": {
+        "description": "Confirm button label in order processing dialog"
+    },
+    "orderDetailPickingSuccess": "La comanda es va traslladar a l'etapa de preparació.",
+    "@orderDetailPickingSuccess": {
+        "description": "Snackbar message when order status changes to picking"
+    },
+    "orderDetailPickingFailed": "No s'ha pogut actualitzar la comanda mitjançant l'API. Podeu completar-lo al tauler del venedor.",
+    "@orderDetailPickingFailed": {
+        "description": "Snackbar message when order processing API call fails"
+    },
+    "orderDetailOpenPanel": "Tauler obert",
+    "@orderDetailOpenPanel": {
+        "description": "Snackbar action button to open seller panel"
+    },
+    "orderDetailTrackingCopied": "S'ha copiat el número de seguiment",
+    "@orderDetailTrackingCopied": {
+        "description": "Snackbar notification when tracking number is copied to clipboard"
+    },
+    "orderDetailPlatformOrder": "Comanda {platform}",
+    "@orderDetailPlatformOrder": {
+        "description": "Header title displaying platform name and order",
+        "placeholders": {
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailOrderNumber": "Número de comanda: #{orderNumber}",
+    "@orderDetailOrderNumber": {
+        "description": "Order number prefix and value",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailCustomerLabel": "Client:",
+    "@orderDetailCustomerLabel": {
+        "description": "Label prefix for customer name"
+    },
+    "orderDetailLocationLabel": "Ubicació:",
+    "@orderDetailLocationLabel": {
+        "description": "Label prefix for customer location/address"
+    },
+    "orderDetailCargoLabel": "Transportista:",
+    "@orderDetailCargoLabel": {
+        "description": "Label prefix for shipping cargo carrier"
+    },
+    "orderDetailTrackingPrefix": "Seguiment: {trackingNumber}",
+    "@orderDetailTrackingPrefix": {
+        "description": "Prefix for tracking number clickable text",
+        "placeholders": {
+            "trackingNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailOrderedItemsCount": "Articles demanats ({count} pcs)",
+    "@orderDetailOrderedItemsCount": {
+        "description": "Section header for ordered product lines",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "orderDetailBarcodeSku": "Codi de barres/SKU: {code}",
+    "@orderDetailBarcodeSku": {
+        "description": "Barcode or SKU subtitle under ordered product",
+        "placeholders": {
+            "code": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailViewOnPlatform": "Veure la comanda a {platform}",
+    "@orderDetailViewOnPlatform": {
+        "description": "Button to view order on marketplace partner panel",
+        "placeholders": {
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "storeOrdersScreenTitle": "Comandes de botiga",
+    "@storeOrdersScreenTitle": {
+        "description": "Title of store orders management screen"
+    },
+    "storeOrdersPartnerPanelButton": "Panell de venedors",
+    "@storeOrdersPartnerPanelButton": {
+        "description": "Button in app bar to open seller panel"
+    },
+    "storeOrdersAllStores": "Totes les botigues",
+    "@storeOrdersAllStores": {
+        "description": "Filter chip for all store channels"
+    },
+    "storeOrdersAllStatuses": "Tots els estats",
+    "@storeOrdersAllStatuses": {
+        "description": "Filter chip for all order statuses"
+    },
+    "storeOrdersCountListing": "{count} Comandes llistades",
+    "@storeOrdersCountListing": {
+        "description": "Summary bar showing count of listed orders",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersOnlyNewBadge": "Només Noves Comandes",
+    "@storeOrdersOnlyNewBadge": {
+        "description": "Badge indicating only new orders are filtered"
+    },
+    "storeOrdersTotalAmount": "Total: {amount}",
+    "@storeOrdersTotalAmount": {
+        "description": "Summary bar showing total currency amount",
+        "placeholders": {
+            "amount": {
+                "type": "String"
+            }
+        }
+    },
+    "storeOrdersNoNewOrdersTitle": "No hi ha comandes noves pendents 🎉",
+    "@storeOrdersNoNewOrdersTitle": {
+        "description": "Empty state title when there are no new orders"
+    },
+    "storeOrdersNoMatchingOrdersTitle": "No hi ha cap comanda que coincideixi amb els filtres actuals",
+    "@storeOrdersNoMatchingOrdersTitle": {
+        "description": "Empty state title when filter matches nothing"
+    },
+    "storeOrdersNoOrdersYetTitle": "Encara no hi ha comandes a la botiga",
+    "@storeOrdersNoOrdersYetTitle": {
+        "description": "Empty state title when no orders have ever been received"
+    },
+    "storeOrdersShowAllButton": "Mostra totes les comandes",
+    "@storeOrdersShowAllButton": {
+        "description": "Button to reset filters and view all orders"
+    },
+    "storeOrdersMoreItems": "(+{count} elements més)",
+    "@storeOrdersMoreItems": {
+        "description": "Indicator for additional items in order card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersItemCount": "{count} unitats",
+    "@storeOrdersItemCount": {
+        "description": "Quantity count in order card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersSearchHint": "Cerca número de comanda, client o producte...",
+    "@storeOrdersSearchHint": {
+        "description": "Search textfield placeholder in store orders"
+    },
+    "storeOrdersEmptyFilterHint": "Esborra els filtres per veure totes les comandes.",
+    "@storeOrdersEmptyFilterHint": {
+        "description": "Empty state hint when filters match nothing"
+    },
+    "storeOrdersEmptyNoOrdersHint": "Les noves comandes de Trendyol i altres canals apareixeran aquí automàticament.",
+    "@storeOrdersEmptyNoOrdersHint": {
+        "description": "Empty state hint when no orders exist"
+    },
+    "storeOrdersEmptyAllPastHint": "Seleccioneu \"Tots els estats\" per veure l'historial de comandes anteriors.",
+    "@storeOrdersEmptyAllPastHint": {
+        "description": "Empty state hint explaining how to see past orders"
+    },
+    "viewerMeasureSelection1": "Selection 1",
+    "viewerMeasureSelection2": "Selection 2",
+    "viewerMeasureRestartSelection": "Restart selection",
+    "viewerMeasureDistance": "Distance",
+    "viewerMeasurePoint": "Point",
+    "viewerMeasureEdge": "Edge",
+    "viewerMeasureFace": "Face",
+    "viewerMeasureLength": "Length",
+    "viewerMeasureArea": "Area",
+    "viewerMeasureCopied": "Copied to clipboard",
+    "viewerMeasureWaiting": "Waiting for selection...",
+    "viewerAddModifierTitle": "Afegeix un modificador",
+    "@viewerAddModifierTitle": {"description": "Dialog title when a modifier volume is added or activated"},
+    "viewerAddModifierSwitchMessage": "Canvia al mode de configuració per objecte per editar la configuració del modificador.",
+    "@viewerAddModifierSwitchMessage": {"description": "Dialog message explaining why Objects mode is needed for modifier settings"},
+    "viewerSwitchedToObjectsMode": "S'ha canviat al mode Objectes per editar la configuració del modificador.",
+    "@viewerSwitchedToObjectsMode": {"description": "SnackBar notice shown when Print Settings automatically switches to Objects mode"},
+    "viewerDontShowAgain": "No tornis a mostrar",
+    "@viewerDontShowAgain": {"description": "Checkbox label to suppress future modifier notice dialogs"},
+    "objectHierarchyOutside": "Fora",
+    "@objectHierarchyOutside": {"description": "Hierarchy group header for objects placed outside the print bed bounds"},
+    "shippingLabelRemoveLogo": "Elimina el logotip",
+    "@shippingLabelRemoveLogo": {"description": "Tooltip for removing the custom store logo"},
+    "shippingLabelLogoBannerHint": "Imprès a la part superior dels albarans d'enviament. Si s'omet, l'etiqueta s'imprimeix sense logotip.",
+    "@shippingLabelLogoBannerHint": {"description": "Helper text explaining where the custom logo appears on shipping labels"},
+    "shopTokenNeedsReconnectTitle": "La sessió {store} ha caducat",
+    "@shopTokenNeedsReconnectTitle": {"description": "Notification title when a marketplace API token or key expires", "placeholders": {"store": {"type": "String"}}},
+    "shopTokenNeedsReconnectBody": "La vostra sessió d'API o clau per a {store} ha caducat. Obriu Shop Hub per actualitzar les vostres credencials.",
+    "@shopTokenNeedsReconnectBody": {"description": "Notification body when a marketplace API token or key expires", "placeholders": {"store": {"type": "String"}}},
+    "shopTokenAutoRefreshHint": "La sessió es renova automàticament",
+    "@shopTokenAutoRefreshHint": {"description": "Short status label indicating client-credentials tokens renew automatically"},
+    "shopInboxTitle": "Preguntes i devolucions",
+    "shopInboxSubtitle": "Respon les preguntes dels clients i revisa les reclamacions de devolució",
+    "shopInboxQuestionsTab": "Preguntes",
+    "shopInboxReturnsTab": "Devolucions",
+    "shopInboxPendingOnly": "Només pendent",
+    "shopInboxAllItems": "Tots",
+    "shopInboxEmptyQuestions": "No s'han trobat preguntes dels clients.",
+    "shopInboxEmptyReturns": "No s'han trobat sol·licituds de devolució.",
+    "shopInboxAnswerAction": "Respon",
+    "shopInboxAnsweredBadge": "Respon",
+    "shopInboxPendingBadge": "Pendent",
+    "shopInboxResolvedBadge": "Solucionat",
+    "shopInboxAnswerDialogTitle": "Respon a la pregunta del client",
+    "shopInboxAnswerHint": "Escriu la teva resposta...",
+    "shopInboxAnswerMinLengthHint": "Cal tenir un mínim de 10 caràcters per a Trendyol.",
+    "shopInboxAnswerSent": "Resposta enviada correctament.",
+    "shopInboxAnswerFailed": "No s'ha pogut enviar la resposta. Si us plau, torna-ho a provar.",
+    "shopInboxApproveReturnAction": "Aprovar la devolució",
+    "shopInboxApproveReturnConfirm": "Vols aprovar aquesta sol·licitud de devolució al mercat?",
+    "shopInboxReturnApproved": "S'ha aprovat la sol·licitud de devolució.",
+    "shopInboxReturnApproveFailed": "No s'ha pogut aprovar la sol·licitud de devolució.",
+    "shopInboxOpenSellerPanel": "Obre el tauler del venedor",
+    "shopInboxYourAnswerLabel": "La teva resposta",
+    "shopInboxReasonLabel": "Raó",
+    "shopInboxSendAction": "Enviar",
+    "shopInboxOrderLabel": "Ordre",
+    "launchReadinessTitle": "Launch Readiness Checklist",
+    "launchReadinessSubtitle": "Automated technical gates and pre-launch release checks",
+    "launchReadinessRunAuto": "Run Auto Checks",
+    "launchReadinessRunning": "Running automated checks...",
+    "launchReadinessCopyReport": "Copy Report",
+    "launchReadinessReportCopied": "Launch readiness report copied.",
+    "launchReadinessReset": "Reset",
+    "launchReadinessResetTitle": "Reset checklist state?",
+    "launchReadinessResetBody": "This clears all manual pass/fail marks and comments.",
+    "launchReadinessFilterAll": "All",
+    "launchReadinessFilterFailed": "Failed",
+    "launchReadinessFilterUntested": "Untested",
+    "launchReadinessFilterPassed": "Passed",
+    "launchReadinessFilterManual": "Manual",
+    "launchReadinessStatusPass": "Pass",
+    "launchReadinessStatusFail": "Fail",
+    "launchReadinessStatusBlocked": "Blocked",
+    "launchReadinessStatusUntested": "Untested",
+    "launchReadinessReasonLabel": "Reason",
+    "launchReadinessCommentLabel": "Comment",
+    "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
+    "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
+    "launchReadinessAutoBadge": "AUTO",
+    "launchReadinessManualBadge": "MANUAL"
 }

@@ -4367,18 +4367,45 @@
     "viewerAllPlatesSliced": "Todas as placas fatiadas · total %1 g.",
     "betaProOpenTestActive": "O acesso Pro está ativo enquanto o teste aberto durar.",
     "betaProCampaignEndsOn": "O teste aberto termina em {date}",
-    "@betaProCampaignEndsOn": {"placeholders": {"date": {"type": "String"}}},
+    "@betaProCampaignEndsOn": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
     "betaProNotAPurchase": "Este é um acesso de teste, não uma assinatura comprada.",
     "copyLink": "Copiar link",
     "linkCopied": "Link copiado",
     "printerControlTimelapseReady": "O vídeo do timelapse está pronto.",
     "printerControlTimelapseRecording": "Gravando o tempo lapso",
     "printSendNozzleTemperature": "Nozzle: {value}",
-    "@printSendNozzleTemperature": {"placeholders": {"value": {"type": "String"}}},
+    "@printSendNozzleTemperature": {
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "printSendNozzleTemperatureForTool": "Agulheta T{tool}: {value}",
-    "@printSendNozzleTemperatureForTool": {"placeholders": {"tool": {"type": "int"}, "value": {"type": "String"}}},
+    "@printSendNozzleTemperatureForTool": {
+        "placeholders": {
+            "tool": {
+                "type": "int"
+            },
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "printSendBedTemperature": "Cama: {value}",
-    "@printSendBedTemperature": {"placeholders": {"value": {"type": "String"}}},
+    "@printSendBedTemperature": {
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "openTestAnnouncementTitle": "Novidades",
     "openTestAnnouncementRemindersTitle": "Lembretes",
     "openTestAnnouncementRemindersBody": "Lembretes discretos sobre os designers que você segue, quedas de preço dos favoritos, buscas salvas, prazos de concursos e sua cota de corte. Você pode desativá-los nas Configurações.",
@@ -4395,15 +4422,33 @@
     "testerProgramJoin": "Ser testador",
     "testerProgramJoining": "Entrando…",
     "testerProgramJoinSuccess": "{days, plural, =1{1 dia adicionado.} other{{days} dias adicionados.}}",
-    "@testerProgramJoinSuccess": {"placeholders": {"days": {"type": "int"}}},
+    "@testerProgramJoinSuccess": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramJoinAlreadyEnrolled": "Esta conta já está no programa de testadores. Dias só são adicionados por relatos validados.",
     "testerProgramJoinFailed": "Não foi possível falar com o servidor, então nada foi adicionado. Verifique sua conexão e tente de novo.",
     "testerProgramJoinSignInRequired": "Entre para participar do programa de testadores e ver os dias restantes.",
     "testerProgramActiveTitle": "O Tester Pro está ativo",
     "testerProgramEndsOn": "Termina em {date}",
-    "@testerProgramEndsOn": {"placeholders": {"date": {"type": "String"}}},
+    "@testerProgramEndsOn": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
     "testerProgramMonthlyCeiling": "O limite mensal é de {max} dias.",
-    "@testerProgramMonthlyCeiling": {"placeholders": {"max": {"type": "int"}}},
+    "@testerProgramMonthlyCeiling": {
+        "placeholders": {
+            "max": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramMonthlyExhausted": "Os dias de recompensa deste mês acabaram.",
     "testerProgramHowRewardsWork": "Cada relato validado paga dias: crítico +10, normal +5, não funcional +2. Quando os dias acabam, o programa não continua sozinho.",
     "testerProgramSendReport": "Enviar um relato",
@@ -4422,15 +4467,33 @@
     "communityPrinterImportProfileTooltip": "Importe e teste um perfil de driver JSON do arquivo",
     "communityPrinterImportDialogTitle": "Importação e verificação de perfil",
     "communityPrinterImportSuccess": "Perfil “{name}” verificado e instalado com sucesso.",
-    "@communityPrinterImportSuccess": {"placeholders": {"name": {"type": "String"}}},
+    "@communityPrinterImportSuccess": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "communityPrinterImportInvalidJson": "O arquivo selecionado contém JSON inválido.",
     "communityPrinterImportMissingIdentity": "Faltam campos obrigatórios no perfil (id, nome ou esquemaVersion).",
     "communityPrinterTestConnection": "Conexão de teste",
     "communityPrinterTestingConnection": "Testando conexão…",
     "communityPrinterTestSuccess": "A impressora respondeu com sucesso ({latency} ms).",
-    "@communityPrinterTestSuccess": {"placeholders": {"latency": {"type": "int"}}},
+    "@communityPrinterTestSuccess": {
+        "placeholders": {
+            "latency": {
+                "type": "int"
+            }
+        }
+    },
     "communityPrinterTestFailed": "Não foi possível conectar à impressora: {error}",
-    "@communityPrinterTestFailed": {"placeholders": {"error": {"type": "String"}}},
+    "@communityPrinterTestFailed": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
     "communityPrinterSafeModeNotice": "Modo de segurança ativo: perfis de comunidade não verificados são executados no modo somente upload.",
     "communityPrinterInstallAndActivate": "Instalar e ativar",
     "authNoInternetConnection": "You are not connected to any network. Please check your internet connection and try again.",
@@ -4477,7 +4540,13 @@
     "archiveMatcherUnmatched": "Incomparável",
     "archiveMatcherApproveAll": "Aprovar e salvar correspondências",
     "archiveMatcherSuccess": "Modelos {count} vinculados com sucesso aos produtos.",
-    "@archiveMatcherSuccess": {"placeholders": {"count": {"type": "int"}}},
+    "@archiveMatcherSuccess": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
     "archiveMatcherReasonFolderBarcode": "Correspondência de código de barras de pasta",
     "archiveMatcherReasonFolderSku": "Correspondência de SKU de pasta",
     "archiveMatcherReasonFileBarcode": "Correspondência de código de barras de arquivo",
@@ -4516,11 +4585,44 @@
     "debugTestHubConfirm": "Reiniciar",
     "debugTestHubDebugOnly": "Disponível apenas em builds de depuração",
     "debugTestHubProgress": "{tested} / {total} testados · {pass} sucesso · {fail} falha · {blocked} bloqueado",
-    "@debugTestHubProgress": {"placeholders": {"tested": {"type": "int"}, "total": {"type": "int"}, "pass": {"type": "int"}, "fail": {"type": "int"}, "blocked": {"type": "int"}}},
+    "@debugTestHubProgress": {
+        "placeholders": {
+            "tested": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            },
+            "pass": {
+                "type": "int"
+            },
+            "fail": {
+                "type": "int"
+            },
+            "blocked": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubPercent": "{percent}% concluído",
-    "@debugTestHubPercent": {"placeholders": {"percent": {"type": "int"}}},
+    "@debugTestHubPercent": {
+        "placeholders": {
+            "percent": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubGroupProgress": "{tested}/{total}",
-    "@debugTestHubGroupProgress": {"placeholders": {"tested": {"type": "int"}, "total": {"type": "int"}}},
+    "@debugTestHubGroupProgress": {
+        "placeholders": {
+            "tested": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubNoMoreUntested": "Todos os casos têm veredito",
     "debugTestHubExpected": "Esperado",
     "debugTestHubShortcuts": "Atalhos",
@@ -4657,25 +4759,45 @@
     "editorCmdObjectAutoRotate": "Rotação automática",
     "editorCmdObjectVolumeType": "Volume (Beta)",
     "couponCodeLabel": "Código promocional ou de desconto",
-    "@couponCodeLabel": {"description": "Label for promo or coupon code input"},
+    "@couponCodeLabel": {
+        "description": "Label for promo or coupon code input"
+    },
     "couponCodeHint": "Insira o código do cupom",
-    "@couponCodeHint": {"description": "Hint text for coupon code input"},
+    "@couponCodeHint": {
+        "description": "Hint text for coupon code input"
+    },
     "applyCoupon": "Aplicar",
-    "@applyCoupon": {"description": "Button text to apply coupon code"},
+    "@applyCoupon": {
+        "description": "Button text to apply coupon code"
+    },
     "couponAppliedSuccess": "Cupom aplicado",
-    "@couponAppliedSuccess": {"description": "Success message when coupon is applied"},
+    "@couponAppliedSuccess": {
+        "description": "Success message when coupon is applied"
+    },
     "couponInvalid": "Cupom inválido ou expirado",
-    "@couponInvalid": {"description": "Error message when coupon is invalid"},
+    "@couponInvalid": {
+        "description": "Error message when coupon is invalid"
+    },
     "removeCoupon": "Remover",
-    "@removeCoupon": {"description": "Button to remove applied coupon"},
+    "@removeCoupon": {
+        "description": "Button to remove applied coupon"
+    },
     "referralShareTitle": "Convide amigos e ganhe recompensas",
-    "@referralShareTitle": {"description": "Title for referral program sharing card"},
+    "@referralShareTitle": {
+        "description": "Title for referral program sharing card"
+    },
     "referralShareDescription": "Compartilhe seu link com outros criadores. Quando eles se inscrevem e se inscrevem, vocês dois são recompensados!",
-    "@referralShareDescription": {"description": "Description of referral rewards"},
+    "@referralShareDescription": {
+        "description": "Description of referral rewards"
+    },
     "copyInviteLink": "Copiar link",
-    "@copyInviteLink": {"description": "Button to copy personal invite link"},
+    "@copyInviteLink": {
+        "description": "Button to copy personal invite link"
+    },
     "inviteLinkCopied": "Link de convite copiado para a área de transferência!",
-    "@inviteLinkCopied": {"description": "Snackbar message when invite link is copied"},
+    "@inviteLinkCopied": {
+        "description": "Snackbar message when invite link is copied"
+    },
     "editorCmdGroupAddVolumeText": "Adicionar Texto",
     "editorCmdGroupAddVolumeSvg": "Adicionar SVG",
     "editorSceneEmpty": "Não há objeto na cena.",
@@ -4806,7 +4928,13 @@
     "debugTestHubOpenHere": "Abrir nesta tela (incorporado)",
     "@debugTestHubOpenHere": {},
     "debugTestHubTriggered": "Teste acionado: {id}",
-    "@debugTestHubTriggered": {"placeholders": {"id": {"type": "String"}}},
+    "@debugTestHubTriggered": {
+        "placeholders": {
+            "id": {
+                "type": "String"
+            }
+        }
+    },
     "founderPassTitle": "Passe vitalício do fundador",
     "founderPassSubtitle": "Acesso VIP vitalício a todos os recursos do MakerSpell Pro, fila de prioridade e crachá de fundador",
     "founderPassBadge": "Limitado a 200 slots",
@@ -4824,19 +4952,514 @@
     "editorCmdCanvasAddPyramid": "Pirâmide",
     "editorCmdCanvasAddPrism": "Prisma",
     "viewerInfoPartName": "Nome da peça: {name}",
-    "@viewerInfoPartName": {"placeholders": {"name": {"type": "String"}}},
+    "@viewerInfoPartName": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoObjectName": "Nome do objeto: {name}",
-    "@viewerInfoObjectName": {"placeholders": {"name": {"type": "String"}}},
+    "@viewerInfoObjectName": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSize": "Tamanho: {size}",
-    "@viewerInfoSize": {"placeholders": {"size": {"type": "String"}}},
+    "@viewerInfoSize": {
+        "placeholders": {
+            "size": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoVolume": "Volume: {volume}",
-    "@viewerInfoVolume": {"placeholders": {"volume": {"type": "String"}}},
+    "@viewerInfoVolume": {
+        "placeholders": {
+            "volume": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoTriangles": "Triângulos: {triangles}",
-    "@viewerInfoTriangles": {"placeholders": {"triangles": {"type": "String"}}},
+    "@viewerInfoTriangles": {
+        "placeholders": {
+            "triangles": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSelectedCount": "número de selecionados atualmente: {count}",
-    "@viewerInfoSelectedCount": {"placeholders": {"count": {"type": "String"}}},
+    "@viewerInfoSelectedCount": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSelectedObjects": "Selecionado ({count})",
-    "@viewerInfoSelectedObjects": {"placeholders": {"count": {"type": "String"}}},
+    "@viewerInfoSelectedObjects": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
     "viewerToolbarSingleRow": "Barra de ferramentas de linha única",
-    "viewerToolbarTwoRows": "Barra de ferramentas de duas linhas"
+    "viewerToolbarTwoRows": "Barra de ferramentas de duas linhas",
+    "orderStatusNewOrder": "Novo pedido",
+    "@orderStatusNewOrder": {
+        "description": "Status for newly placed store order"
+    },
+    "orderStatusPreparing": "Preparando",
+    "@orderStatusPreparing": {
+        "description": "Status for store order being picked/prepared"
+    },
+    "orderStatusInvoiced": "Faturado",
+    "@orderStatusInvoiced": {
+        "description": "Status for store order that has been invoiced"
+    },
+    "orderStatusShipped": "Em trânsito",
+    "@orderStatusShipped": {
+        "description": "Status for store order handed to courier"
+    },
+    "orderStatusDelivered": "Entregue",
+    "@orderStatusDelivered": {
+        "description": "Status for delivered store order"
+    },
+    "orderStatusCancelled": "Cancelado",
+    "@orderStatusCancelled": {
+        "description": "Status for cancelled store order"
+    },
+    "orderStatusReturned": "Devolvido",
+    "@orderStatusReturned": {
+        "description": "Status for returned store order"
+    },
+    "orderStatusOther": "Outro",
+    "@orderStatusOther": {
+        "description": "Status for other store order status"
+    },
+    "shippingLabelButtonShort": "Etiqueta de envio",
+    "@shippingLabelButtonShort": {
+        "description": "Short label for shipping label button"
+    },
+    "shippingLabelButtonFull": "Imprimir etiqueta/recibo de remessa",
+    "@shippingLabelButtonFull": {
+        "description": "Full label for print shipping label button"
+    },
+    "shippingLabelModalTitle": "Etiqueta de envio e guia de embalagem",
+    "@shippingLabelModalTitle": {
+        "description": "Modal title for shipping label customization"
+    },
+    "shippingLabelOrderSubtitle": "Pedido #{orderNumber} • {platform}",
+    "@shippingLabelOrderSubtitle": {
+        "description": "Subtitle showing order number and marketplace platform",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            },
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "shippingLabelBrandLogoSection": "Logotipo da marca da etiqueta de envio",
+    "@shippingLabelBrandLogoSection": {
+        "description": "Section header for selecting branding logo"
+    },
+    "shippingLabelNoCustomLogo": "Nenhum logotipo de loja personalizado foi enviado",
+    "@shippingLabelNoCustomLogo": {
+        "description": "Label when custom store logo has not been uploaded"
+    },
+    "shippingLabelLogoDimensionHint": "PNG, JPG ou SVG (recomendado: 200x50 horizontal)",
+    "@shippingLabelLogoDimensionHint": {
+        "description": "Hint for custom logo format and dimensions"
+    },
+    "shippingLabelChangeLogo": "Mudar",
+    "@shippingLabelChangeLogo": {
+        "description": "Button to change custom logo file"
+    },
+    "shippingLabelSelectLogo": "Escolha o logotipo",
+    "@shippingLabelSelectLogo": {
+        "description": "Button to choose custom logo file"
+    },
+    "shippingLabelNoteSection": "Nota do cliente e do correio (opcional)",
+    "@shippingLabelNoteSection": {
+        "description": "Section title for custom shipping note"
+    },
+    "shippingLabelNoteHint": "por exemplo Presente grátis incluído, impressão 3D frágil...",
+    "@shippingLabelNoteHint": {
+        "description": "Hint text for custom shipping note input"
+    },
+    "shippingLabelInfoBox": "Alterne facilmente entre 4 dobras A4 (bolsa A6) ou 2 dobras (meia página A5). Sua nota é impressa na bolsa de remessa e no cartão de agradecimento interno.",
+    "@shippingLabelInfoBox": {
+        "description": "Explanation of A4 fold options and note placement"
+    },
+    "shippingLabelPreparingPrint": "Preparando...",
+    "@shippingLabelPreparingPrint": {
+        "description": "Progress indicator text when generating shipping label"
+    },
+    "shippingLabelPrintButton": "Imprimir etiqueta de envio/Abrir PDF",
+    "@shippingLabelPrintButton": {
+        "description": "Button to generate and open shipping label"
+    },
+    "shippingLabelLogoSaved": "Logotipo da loja salvo com sucesso.",
+    "@shippingLabelLogoSaved": {
+        "description": "Snackbar message when custom logo is saved"
+    },
+    "shippingLabelLogoPickFailed": "Falha ao selecionar arquivo de logotipo: {error}",
+    "@shippingLabelLogoPickFailed": {
+        "description": "Snackbar message when selecting logo fails",
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "shippingLabelPrintSuccess": "Etiqueta de envio aberta na visualização de impressão.",
+    "@shippingLabelPrintSuccess": {
+        "description": "Snackbar message when shipping label opens"
+    },
+    "shippingLabelPrintFailed": "Falha ao abrir a etiqueta de envio. Por favor, tente novamente.",
+    "@shippingLabelPrintFailed": {
+        "description": "Snackbar message when shipping label fails"
+    },
+    "shippingLabelQuickNoteGift": "🎁 Presente grátis incluído.",
+    "@shippingLabelQuickNoteGift": {
+        "description": "Quick note chip for free gift"
+    },
+    "shippingLabelQuickNoteFragile": "⚠️ Impressão 3D frágil — Manuseie com cuidado.",
+    "@shippingLabelQuickNoteFragile": {
+        "description": "Quick note chip for fragile item"
+    },
+    "shippingLabelQuickNoteReview": "⭐️ Avaliação e feedback de 5 estrelas apreciados!",
+    "@shippingLabelQuickNoteReview": {
+        "description": "Quick note chip for asking review"
+    },
+    "shippingLabelQuickNoteCustom3d": "✨ Design 3D personalizado — Aproveite sua impressão.",
+    "@shippingLabelQuickNoteCustom3d": {
+        "description": "Quick note chip for custom 3D model"
+    },
+    "shippingLabelLogoMakerSpellTitle": "Estúdio MakerSpell 3D",
+    "@shippingLabelLogoMakerSpellTitle": {
+        "description": "Title for MakerSpell official logo preset"
+    },
+    "shippingLabelLogoMakerSpellDesc": "Marca vetorial oficial do MakerSpell 3D Studio",
+    "@shippingLabelLogoMakerSpellDesc": {
+        "description": "Description for MakerSpell official logo preset"
+    },
+    "shippingLabelLogoPrintLabTitle": "Laboratório de impressão 3D",
+    "@shippingLabelLogoPrintLabTitle": {
+        "description": "Title for 3D Print Lab logo preset"
+    },
+    "shippingLabelLogoPrintLabDesc": "Fabricação de precisão e emblema de oficina 3D",
+    "@shippingLabelLogoPrintLabDesc": {
+        "description": "Description for 3D Print Lab logo preset"
+    },
+    "shippingLabelLogoArtisanTitle": "Artesão 3D",
+    "@shippingLabelLogoArtisanTitle": {
+        "description": "Title for Artisan 3D logo preset"
+    },
+    "shippingLabelLogoArtisanDesc": "Design de boutique e crachá feito à mão com impressão 3D",
+    "@shippingLabelLogoArtisanDesc": {
+        "description": "Description for Artisan 3D logo preset"
+    },
+    "shippingLabelLogoStoreBadgeTitle": "Selo da loja",
+    "@shippingLabelLogoStoreBadgeTitle": {
+        "description": "Title for dynamic store badge logo preset"
+    },
+    "shippingLabelLogoStoreBadgeDesc": "Selo de vendedor verificado com o nome da sua loja",
+    "@shippingLabelLogoStoreBadgeDesc": {
+        "description": "Description for dynamic store badge logo preset"
+    },
+    "shippingLabelLogoStoreCustomTitle": "Logotipo da loja personalizado",
+    "@shippingLabelLogoStoreCustomTitle": {
+        "description": "Title for custom store logo preset"
+    },
+    "shippingLabelLogoStoreCustomDesc": "Imagem de logotipo personalizada selecionada em seu dispositivo",
+    "@shippingLabelLogoStoreCustomDesc": {
+        "description": "Description for custom store logo preset"
+    },
+    "shippingLabelLogoNoneTitle": "Sem logotipo (simples)",
+    "@shippingLabelLogoNoneTitle": {
+        "description": "Title for plain text typography without logo preset"
+    },
+    "shippingLabelLogoNoneDesc": "Tipografia do nome da loja sem logotipo gráfico",
+    "@shippingLabelLogoNoneDesc": {
+        "description": "Description for plain text typography without logo preset"
+    },
+    "orderDetailMarkAsPicking": "Iniciar processamento (escolha)",
+    "@orderDetailMarkAsPicking": {
+        "description": "Action button to mark order as picking/processing"
+    },
+    "orderDetailConfirmPickingTitle": "Ordem de processo",
+    "@orderDetailConfirmPickingTitle": {
+        "description": "Title for confirmation dialog when processing order"
+    },
+    "orderDetailConfirmPickingMessage": "Deseja mover o pedido #{orderNumber} para a fase de preparação?",
+    "@orderDetailConfirmPickingMessage": {
+        "description": "Message for confirmation dialog when processing order",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailConfirmPickingAction": "Sim, comece a processar",
+    "@orderDetailConfirmPickingAction": {
+        "description": "Confirm button label in order processing dialog"
+    },
+    "orderDetailPickingSuccess": "Encomenda movida para fase de preparação.",
+    "@orderDetailPickingSuccess": {
+        "description": "Snackbar message when order status changes to picking"
+    },
+    "orderDetailPickingFailed": "Falha ao atualizar o pedido via API. Você pode concluí-lo no painel do vendedor.",
+    "@orderDetailPickingFailed": {
+        "description": "Snackbar message when order processing API call fails"
+    },
+    "orderDetailOpenPanel": "Painel aberto",
+    "@orderDetailOpenPanel": {
+        "description": "Snackbar action button to open seller panel"
+    },
+    "orderDetailTrackingCopied": "Número de rastreamento copiado",
+    "@orderDetailTrackingCopied": {
+        "description": "Snackbar notification when tracking number is copied to clipboard"
+    },
+    "orderDetailPlatformOrder": "Pedido {platform}",
+    "@orderDetailPlatformOrder": {
+        "description": "Header title displaying platform name and order",
+        "placeholders": {
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailOrderNumber": "Nº do pedido: #{orderNumber}",
+    "@orderDetailOrderNumber": {
+        "description": "Order number prefix and value",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailCustomerLabel": "Cliente:",
+    "@orderDetailCustomerLabel": {
+        "description": "Label prefix for customer name"
+    },
+    "orderDetailLocationLabel": "Localização:",
+    "@orderDetailLocationLabel": {
+        "description": "Label prefix for customer location/address"
+    },
+    "orderDetailCargoLabel": "Operadora:",
+    "@orderDetailCargoLabel": {
+        "description": "Label prefix for shipping cargo carrier"
+    },
+    "orderDetailTrackingPrefix": "Rastreamento: {trackingNumber}",
+    "@orderDetailTrackingPrefix": {
+        "description": "Prefix for tracking number clickable text",
+        "placeholders": {
+            "trackingNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailOrderedItemsCount": "Itens encomendados (unidades {count})",
+    "@orderDetailOrderedItemsCount": {
+        "description": "Section header for ordered product lines",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "orderDetailBarcodeSku": "Código de barras/SKU: {code}",
+    "@orderDetailBarcodeSku": {
+        "description": "Barcode or SKU subtitle under ordered product",
+        "placeholders": {
+            "code": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailViewOnPlatform": "Ver pedido no {platform}",
+    "@orderDetailViewOnPlatform": {
+        "description": "Button to view order on marketplace partner panel",
+        "placeholders": {
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "storeOrdersScreenTitle": "Pedidos da loja",
+    "@storeOrdersScreenTitle": {
+        "description": "Title of store orders management screen"
+    },
+    "storeOrdersPartnerPanelButton": "Painel do Vendedor",
+    "@storeOrdersPartnerPanelButton": {
+        "description": "Button in app bar to open seller panel"
+    },
+    "storeOrdersAllStores": "Todas as lojas",
+    "@storeOrdersAllStores": {
+        "description": "Filter chip for all store channels"
+    },
+    "storeOrdersAllStatuses": "Todos os status",
+    "@storeOrdersAllStatuses": {
+        "description": "Filter chip for all order statuses"
+    },
+    "storeOrdersCountListing": "Pedidos {count} listados",
+    "@storeOrdersCountListing": {
+        "description": "Summary bar showing count of listed orders",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersOnlyNewBadge": "Somente novos pedidos",
+    "@storeOrdersOnlyNewBadge": {
+        "description": "Badge indicating only new orders are filtered"
+    },
+    "storeOrdersTotalAmount": "Total: {amount}",
+    "@storeOrdersTotalAmount": {
+        "description": "Summary bar showing total currency amount",
+        "placeholders": {
+            "amount": {
+                "type": "String"
+            }
+        }
+    },
+    "storeOrdersNoNewOrdersTitle": "Não há novos pedidos pendentes 🎉",
+    "@storeOrdersNoNewOrdersTitle": {
+        "description": "Empty state title when there are no new orders"
+    },
+    "storeOrdersNoMatchingOrdersTitle": "Nenhum pedido corresponde aos filtros atuais",
+    "@storeOrdersNoMatchingOrdersTitle": {
+        "description": "Empty state title when filter matches nothing"
+    },
+    "storeOrdersNoOrdersYetTitle": "Ainda não há pedidos na loja",
+    "@storeOrdersNoOrdersYetTitle": {
+        "description": "Empty state title when no orders have ever been received"
+    },
+    "storeOrdersShowAllButton": "Mostrar todos os pedidos",
+    "@storeOrdersShowAllButton": {
+        "description": "Button to reset filters and view all orders"
+    },
+    "storeOrdersMoreItems": "(+{count} mais itens)",
+    "@storeOrdersMoreItems": {
+        "description": "Indicator for additional items in order card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersItemCount": "{count} peças",
+    "@storeOrdersItemCount": {
+        "description": "Quantity count in order card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersSearchHint": "Pesquise o número do pedido, cliente ou produto...",
+    "@storeOrdersSearchHint": {
+        "description": "Search textfield placeholder in store orders"
+    },
+    "storeOrdersEmptyFilterHint": "Limpe os filtros para visualizar todos os pedidos.",
+    "@storeOrdersEmptyFilterHint": {
+        "description": "Empty state hint when filters match nothing"
+    },
+    "storeOrdersEmptyNoOrdersHint": "Novos pedidos da Trendyol e de outros canais aparecerão aqui automaticamente.",
+    "@storeOrdersEmptyNoOrdersHint": {
+        "description": "Empty state hint when no orders exist"
+    },
+    "storeOrdersEmptyAllPastHint": "Selecione \"Todos os status\" para visualizar o histórico de pedidos anteriores.",
+    "@storeOrdersEmptyAllPastHint": {
+        "description": "Empty state hint explaining how to see past orders"
+    },
+    "viewerMeasureSelection1": "Selection 1",
+    "viewerMeasureSelection2": "Selection 2",
+    "viewerMeasureRestartSelection": "Restart selection",
+    "viewerMeasureDistance": "Distance",
+    "viewerMeasurePoint": "Point",
+    "viewerMeasureEdge": "Edge",
+    "viewerMeasureFace": "Face",
+    "viewerMeasureLength": "Length",
+    "viewerMeasureArea": "Area",
+    "viewerMeasureCopied": "Copied to clipboard",
+    "viewerMeasureWaiting": "Waiting for selection...",
+    "viewerAddModifierTitle": "Adicionar modificador",
+    "@viewerAddModifierTitle": {"description": "Dialog title when a modifier volume is added or activated"},
+    "viewerAddModifierSwitchMessage": "Mude para o modo de configuração por objeto para editar as configurações do modificador.",
+    "@viewerAddModifierSwitchMessage": {"description": "Dialog message explaining why Objects mode is needed for modifier settings"},
+    "viewerSwitchedToObjectsMode": "Mudou para o modo Objetos para editar as configurações do modificador.",
+    "@viewerSwitchedToObjectsMode": {"description": "SnackBar notice shown when Print Settings automatically switches to Objects mode"},
+    "viewerDontShowAgain": "Não mostre novamente",
+    "@viewerDontShowAgain": {"description": "Checkbox label to suppress future modifier notice dialogs"},
+    "objectHierarchyOutside": "Fora",
+    "@objectHierarchyOutside": {"description": "Hierarchy group header for objects placed outside the print bed bounds"},
+    "shippingLabelRemoveLogo": "Remover logotipo",
+    "@shippingLabelRemoveLogo": {"description": "Tooltip for removing the custom store logo"},
+    "shippingLabelLogoBannerHint": "Impresso na parte superior das notas de entrega. Se omitido, a etiqueta será impressa sem logotipo.",
+    "@shippingLabelLogoBannerHint": {"description": "Helper text explaining where the custom logo appears on shipping labels"},
+    "shopTokenNeedsReconnectTitle": "A sessão {store} expirou",
+    "@shopTokenNeedsReconnectTitle": {"description": "Notification title when a marketplace API token or key expires", "placeholders": {"store": {"type": "String"}}},
+    "shopTokenNeedsReconnectBody": "Sua sessão de API ou chave para {store} expirou. Abra o Shop Hub para atualizar suas credenciais.",
+    "@shopTokenNeedsReconnectBody": {"description": "Notification body when a marketplace API token or key expires", "placeholders": {"store": {"type": "String"}}},
+    "shopTokenAutoRefreshHint": "Sessão renovada automaticamente",
+    "@shopTokenAutoRefreshHint": {"description": "Short status label indicating client-credentials tokens renew automatically"},
+    "shopInboxTitle": "Perguntas e Devoluções",
+    "shopInboxSubtitle": "Responda às perguntas dos clientes e analise as solicitações de devolução",
+    "shopInboxQuestionsTab": "Questões",
+    "shopInboxReturnsTab": "Devoluções",
+    "shopInboxPendingOnly": "Somente pendente",
+    "shopInboxAllItems": "Todos",
+    "shopInboxEmptyQuestions": "Nenhuma pergunta de cliente encontrada.",
+    "shopInboxEmptyReturns": "Nenhuma solicitação de devolução encontrada.",
+    "shopInboxAnswerAction": "Responder",
+    "shopInboxAnsweredBadge": "Respondido",
+    "shopInboxPendingBadge": "Pendente",
+    "shopInboxResolvedBadge": "Resolvido",
+    "shopInboxAnswerDialogTitle": "Responder à pergunta do cliente",
+    "shopInboxAnswerHint": "Escreva sua resposta...",
+    "shopInboxAnswerMinLengthHint": "Mínimo de 10 caracteres necessários para Trendyol.",
+    "shopInboxAnswerSent": "Resposta enviada com sucesso.",
+    "shopInboxAnswerFailed": "Não foi possível enviar a resposta. Por favor, tente novamente.",
+    "shopInboxApproveReturnAction": "Aprovar devolução",
+    "shopInboxApproveReturnConfirm": "Aprova esta solicitação de devolução no marketplace?",
+    "shopInboxReturnApproved": "Solicitação de devolução aprovada.",
+    "shopInboxReturnApproveFailed": "Não foi possível aprovar a solicitação de devolução.",
+    "shopInboxOpenSellerPanel": "Abrir painel do vendedor",
+    "shopInboxYourAnswerLabel": "Sua Resposta",
+    "shopInboxReasonLabel": "Razão",
+    "shopInboxSendAction": "Enviar",
+    "shopInboxOrderLabel": "Ordem",
+    "launchReadinessTitle": "Launch Readiness Checklist",
+    "launchReadinessSubtitle": "Automated technical gates and pre-launch release checks",
+    "launchReadinessRunAuto": "Run Auto Checks",
+    "launchReadinessRunning": "Running automated checks...",
+    "launchReadinessCopyReport": "Copy Report",
+    "launchReadinessReportCopied": "Launch readiness report copied.",
+    "launchReadinessReset": "Reset",
+    "launchReadinessResetTitle": "Reset checklist state?",
+    "launchReadinessResetBody": "This clears all manual pass/fail marks and comments.",
+    "launchReadinessFilterAll": "All",
+    "launchReadinessFilterFailed": "Failed",
+    "launchReadinessFilterUntested": "Untested",
+    "launchReadinessFilterPassed": "Passed",
+    "launchReadinessFilterManual": "Manual",
+    "launchReadinessStatusPass": "Pass",
+    "launchReadinessStatusFail": "Fail",
+    "launchReadinessStatusBlocked": "Blocked",
+    "launchReadinessStatusUntested": "Untested",
+    "launchReadinessReasonLabel": "Reason",
+    "launchReadinessCommentLabel": "Comment",
+    "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
+    "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
+    "launchReadinessAutoBadge": "AUTO",
+    "launchReadinessManualBadge": "MANUAL"
 }

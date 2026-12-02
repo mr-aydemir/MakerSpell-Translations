@@ -4368,18 +4368,45 @@
     "viewerAllPlatesSliced": "所有板均切片·總 %1 g。",
     "betaProOpenTestActive": "開放測試期間 Pro 存取權有效。",
     "betaProCampaignEndsOn": "開放測試將於 {date} 結束",
-    "@betaProCampaignEndsOn": {"placeholders": {"date": {"type": "String"}}},
+    "@betaProCampaignEndsOn": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
     "betaProNotAPurchase": "這是測試存取權，不是已購買的訂閱。",
     "copyLink": "複製連結",
     "linkCopied": "連結已複製",
     "printerControlTimelapseReady": "Timlapse 影片已準備好。 它保存在印表機上 。",
     "printerControlTimelapseRecording": "錄制時速",
     "printSendNozzleTemperature": "喷嘴 :{value}",
-    "@printSendNozzleTemperature": {"placeholders": {"value": {"type": "String"}}},
+    "@printSendNozzleTemperature": {
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "printSendNozzleTemperatureForTool": "喷嘴 T{tool}: {value}",
-    "@printSendNozzleTemperatureForTool": {"placeholders": {"tool": {"type": "int"}, "value": {"type": "String"}}},
+    "@printSendNozzleTemperatureForTool": {
+        "placeholders": {
+            "tool": {
+                "type": "int"
+            },
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "printSendBedTemperature": "床:{value}",
-    "@printSendBedTemperature": {"placeholders": {"value": {"type": "String"}}},
+    "@printSendBedTemperature": {
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "openTestAnnouncementTitle": "新功能",
     "openTestAnnouncementRemindersTitle": "提醒",
     "openTestAnnouncementRemindersBody": "追蹤的設計師發布新作、收藏降價、儲存的搜尋有新結果、比賽截止與切片額度，都會安靜地提醒你。可以在設定中關閉。",
@@ -4400,9 +4427,21 @@
     "testerProgramJoinSignInRequired": "登入後即可加入測試者計畫並查看剩餘天數。",
     "testerProgramActiveTitle": "Tester Pro 已啟用",
     "testerProgramEndsOn": "結束日期：{date}",
-    "@testerProgramEndsOn": {"placeholders": {"date": {"type": "String"}}},
+    "@testerProgramEndsOn": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
     "testerProgramMonthlyCeiling": "每月上限為 {max} 天。",
-    "@testerProgramMonthlyCeiling": {"placeholders": {"max": {"type": "int"}}},
+    "@testerProgramMonthlyCeiling": {
+        "placeholders": {
+            "max": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramMonthlyExhausted": "本月的獎勵天數已用完。",
     "testerProgramHowRewardsWork": "每份通過驗證的報告可獲得天數：嚴重 +10、一般 +5、無法使用 +2。天數用完後，計畫不會自動延續。",
     "testerProgramSendReport": "傳送報告",
@@ -4421,15 +4460,33 @@
     "communityPrinterImportProfileTooltip": "從檔案匯入並測試 JSON 驅動程式設定檔",
     "communityPrinterImportDialogTitle": "設定檔導入和驗證",
     "communityPrinterImportSuccess": "設定檔“{name}”已成功驗證並安裝。",
-    "@communityPrinterImportSuccess": {"placeholders": {"name": {"type": "String"}}},
+    "@communityPrinterImportSuccess": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "communityPrinterImportInvalidJson": "所選檔案包含無效的 JSON。",
     "communityPrinterImportMissingIdentity": "設定檔缺少必填欄位（id、名稱或 schemaVersion）。",
     "communityPrinterTestConnection": "測試連接",
     "communityPrinterTestingConnection": "測試連接...",
     "communityPrinterTestSuccess": "印表機回應成功（{latency} 毫秒）。",
-    "@communityPrinterTestSuccess": {"placeholders": {"latency": {"type": "int"}}},
+    "@communityPrinterTestSuccess": {
+        "placeholders": {
+            "latency": {
+                "type": "int"
+            }
+        }
+    },
     "communityPrinterTestFailed": "無法連接到印表機：{error}",
-    "@communityPrinterTestFailed": {"placeholders": {"error": {"type": "String"}}},
+    "@communityPrinterTestFailed": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
     "communityPrinterSafeModeNotice": "安全模式活動：未經驗證的社群設定檔在僅上傳模式下運作。",
     "communityPrinterInstallAndActivate": "安裝和啟用",
     "authNoInternetConnection": "You are not connected to any network. Please check your internet connection and try again.",
@@ -4476,7 +4533,13 @@
     "archiveMatcherUnmatched": "無與倫比",
     "archiveMatcherApproveAll": "批准並保存比賽",
     "archiveMatcherSuccess": "成功將{count}模型連結到產品。",
-    "@archiveMatcherSuccess": {"placeholders": {"count": {"type": "int"}}},
+    "@archiveMatcherSuccess": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
     "archiveMatcherReasonFolderBarcode": "文件夾條碼匹配",
     "archiveMatcherReasonFolderSku": "資料夾 SKU 匹配",
     "archiveMatcherReasonFileBarcode": "文件條碼匹配",
@@ -4515,11 +4578,44 @@
     "debugTestHubConfirm": "重置",
     "debugTestHubDebugOnly": "僅在除錯版本中可用",
     "debugTestHubProgress": "{tested} / {total} 已測試 · {pass} 通過 · {fail} 失敗 · {blocked} 已阻擋",
-    "@debugTestHubProgress": {"placeholders": {"tested": {"type": "int"}, "total": {"type": "int"}, "pass": {"type": "int"}, "fail": {"type": "int"}, "blocked": {"type": "int"}}},
+    "@debugTestHubProgress": {
+        "placeholders": {
+            "tested": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            },
+            "pass": {
+                "type": "int"
+            },
+            "fail": {
+                "type": "int"
+            },
+            "blocked": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubPercent": "{percent}% 完成",
-    "@debugTestHubPercent": {"placeholders": {"percent": {"type": "int"}}},
+    "@debugTestHubPercent": {
+        "placeholders": {
+            "percent": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubGroupProgress": "{tested}/{total}",
-    "@debugTestHubGroupProgress": {"placeholders": {"tested": {"type": "int"}, "total": {"type": "int"}}},
+    "@debugTestHubGroupProgress": {
+        "placeholders": {
+            "tested": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubNoMoreUntested": "每個案例都有判決",
     "debugTestHubExpected": "預期",
     "debugTestHubShortcuts": "快捷鍵",
@@ -4656,25 +4752,45 @@
     "editorCmdObjectAutoRotate": "自動旋轉",
     "editorCmdObjectVolumeType": "體積（測試版）",
     "couponCodeLabel": "促銷或折扣代碼",
-    "@couponCodeLabel": {"description": "Label for promo or coupon code input"},
+    "@couponCodeLabel": {
+        "description": "Label for promo or coupon code input"
+    },
     "couponCodeHint": "輸入優惠券代碼",
-    "@couponCodeHint": {"description": "Hint text for coupon code input"},
+    "@couponCodeHint": {
+        "description": "Hint text for coupon code input"
+    },
     "applyCoupon": "套用",
-    "@applyCoupon": {"description": "Button text to apply coupon code"},
+    "@applyCoupon": {
+        "description": "Button text to apply coupon code"
+    },
     "couponAppliedSuccess": "已應用優惠券",
-    "@couponAppliedSuccess": {"description": "Success message when coupon is applied"},
+    "@couponAppliedSuccess": {
+        "description": "Success message when coupon is applied"
+    },
     "couponInvalid": "優惠券無效或過期",
-    "@couponInvalid": {"description": "Error message when coupon is invalid"},
+    "@couponInvalid": {
+        "description": "Error message when coupon is invalid"
+    },
     "removeCoupon": "移除",
-    "@removeCoupon": {"description": "Button to remove applied coupon"},
+    "@removeCoupon": {
+        "description": "Button to remove applied coupon"
+    },
     "referralShareTitle": "邀請好友並賺取獎勵",
-    "@referralShareTitle": {"description": "Title for referral program sharing card"},
+    "@referralShareTitle": {
+        "description": "Title for referral program sharing card"
+    },
     "referralShareDescription": "與其他創客分享您的連結。當他們加入並訂閱時，你們倆都會獲得獎勵！",
-    "@referralShareDescription": {"description": "Description of referral rewards"},
+    "@referralShareDescription": {
+        "description": "Description of referral rewards"
+    },
     "copyInviteLink": "複製連結",
-    "@copyInviteLink": {"description": "Button to copy personal invite link"},
+    "@copyInviteLink": {
+        "description": "Button to copy personal invite link"
+    },
     "inviteLinkCopied": "邀請連結已複製到剪貼簿！",
-    "@inviteLinkCopied": {"description": "Snackbar message when invite link is copied"},
+    "@inviteLinkCopied": {
+        "description": "Snackbar message when invite link is copied"
+    },
     "editorCmdGroupAddVolumeText": "新增文字",
     "editorCmdGroupAddVolumeSvg": "新增 SVG",
     "editorSceneEmpty": "場景中沒有物件。",
@@ -4805,7 +4921,13 @@
     "debugTestHubOpenHere": "在此螢幕開啟（嵌入式）",
     "@debugTestHubOpenHere": {},
     "debugTestHubTriggered": "測試已觸發：{id}",
-    "@debugTestHubTriggered": {"placeholders": {"id": {"type": "String"}}},
+    "@debugTestHubTriggered": {
+        "placeholders": {
+            "id": {
+                "type": "String"
+            }
+        }
+    },
     "founderPassTitle": "創辦人終身通行證",
     "founderPassSubtitle": "終身 VIP 存取所有 MakerSpell Pro 功能、優先佇列和創始人徽章",
     "founderPassBadge": "限量 200 個槽位",
@@ -4823,19 +4945,514 @@
     "editorCmdCanvasAddPyramid": "金字塔",
     "editorCmdCanvasAddPrism": "棱鏡",
     "viewerInfoPartName": "零件名稱：{name}",
-    "@viewerInfoPartName": {"placeholders": {"name": {"type": "String"}}},
+    "@viewerInfoPartName": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoObjectName": "物件名稱：{name}",
-    "@viewerInfoObjectName": {"placeholders": {"name": {"type": "String"}}},
+    "@viewerInfoObjectName": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSize": "尺寸：{size}",
-    "@viewerInfoSize": {"placeholders": {"size": {"type": "String"}}},
+    "@viewerInfoSize": {
+        "placeholders": {
+            "size": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoVolume": "體積：{volume}",
-    "@viewerInfoVolume": {"placeholders": {"volume": {"type": "String"}}},
+    "@viewerInfoVolume": {
+        "placeholders": {
+            "volume": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoTriangles": "三角形：{triangles}",
-    "@viewerInfoTriangles": {"placeholders": {"triangles": {"type": "String"}}},
+    "@viewerInfoTriangles": {
+        "placeholders": {
+            "triangles": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSelectedCount": "目前選擇的數量：{count}",
-    "@viewerInfoSelectedCount": {"placeholders": {"count": {"type": "String"}}},
+    "@viewerInfoSelectedCount": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSelectedObjects": "已選擇 ({count})",
-    "@viewerInfoSelectedObjects": {"placeholders": {"count": {"type": "String"}}},
+    "@viewerInfoSelectedObjects": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
     "viewerToolbarSingleRow": "單行工具列",
-    "viewerToolbarTwoRows": "兩行工具列"
+    "viewerToolbarTwoRows": "兩行工具列",
+    "orderStatusNewOrder": "新訂單",
+    "@orderStatusNewOrder": {
+        "description": "Status for newly placed store order"
+    },
+    "orderStatusPreparing": "準備中",
+    "@orderStatusPreparing": {
+        "description": "Status for store order being picked/prepared"
+    },
+    "orderStatusInvoiced": "已開立發票",
+    "@orderStatusInvoiced": {
+        "description": "Status for store order that has been invoiced"
+    },
+    "orderStatusShipped": "在途中",
+    "@orderStatusShipped": {
+        "description": "Status for store order handed to courier"
+    },
+    "orderStatusDelivered": "發表",
+    "@orderStatusDelivered": {
+        "description": "Status for delivered store order"
+    },
+    "orderStatusCancelled": "取消",
+    "@orderStatusCancelled": {
+        "description": "Status for cancelled store order"
+    },
+    "orderStatusReturned": "已返回",
+    "@orderStatusReturned": {
+        "description": "Status for returned store order"
+    },
+    "orderStatusOther": "其他",
+    "@orderStatusOther": {
+        "description": "Status for other store order status"
+    },
+    "shippingLabelButtonShort": "運輸標籤",
+    "@shippingLabelButtonShort": {
+        "description": "Short label for shipping label button"
+    },
+    "shippingLabelButtonFull": "列印運輸標籤/單據",
+    "@shippingLabelButtonFull": {
+        "description": "Full label for print shipping label button"
+    },
+    "shippingLabelModalTitle": "運輸標籤和裝箱單",
+    "@shippingLabelModalTitle": {
+        "description": "Modal title for shipping label customization"
+    },
+    "shippingLabelOrderSubtitle": "訂單#{orderNumber} • {platform}",
+    "@shippingLabelOrderSubtitle": {
+        "description": "Subtitle showing order number and marketplace platform",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            },
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "shippingLabelBrandLogoSection": "運輸標籤品牌標誌",
+    "@shippingLabelBrandLogoSection": {
+        "description": "Section header for selecting branding logo"
+    },
+    "shippingLabelNoCustomLogo": "未上傳自訂商店徽標",
+    "@shippingLabelNoCustomLogo": {
+        "description": "Label when custom store logo has not been uploaded"
+    },
+    "shippingLabelLogoDimensionHint": "PNG、JPG 或 SVG（建議：200x50 水平）",
+    "@shippingLabelLogoDimensionHint": {
+        "description": "Hint for custom logo format and dimensions"
+    },
+    "shippingLabelChangeLogo": "改變",
+    "@shippingLabelChangeLogo": {
+        "description": "Button to change custom logo file"
+    },
+    "shippingLabelSelectLogo": "選擇標誌",
+    "@shippingLabelSelectLogo": {
+        "description": "Button to choose custom logo file"
+    },
+    "shippingLabelNoteSection": "客戶和快遞單（可選）",
+    "@shippingLabelNoteSection": {
+        "description": "Section title for custom shipping note"
+    },
+    "shippingLabelNoteHint": "例如免費贈送禮品，易碎 3D 列印...",
+    "@shippingLabelNoteHint": {
+        "description": "Hint text for custom shipping note input"
+    },
+    "shippingLabelInfoBox": "在 A4 4 折（A6 袋）或 2 折（A5 半頁）之間輕鬆切換。您的便條將列印在運送袋和內部感謝卡上。",
+    "@shippingLabelInfoBox": {
+        "description": "Explanation of A4 fold options and note placement"
+    },
+    "shippingLabelPreparingPrint": "正在準備...",
+    "@shippingLabelPreparingPrint": {
+        "description": "Progress indicator text when generating shipping label"
+    },
+    "shippingLabelPrintButton": "列印運送標籤/開啟 PDF",
+    "@shippingLabelPrintButton": {
+        "description": "Button to generate and open shipping label"
+    },
+    "shippingLabelLogoSaved": "商店標誌保存成功。",
+    "@shippingLabelLogoSaved": {
+        "description": "Snackbar message when custom logo is saved"
+    },
+    "shippingLabelLogoPickFailed": "無法選擇標誌檔案：{error}",
+    "@shippingLabelLogoPickFailed": {
+        "description": "Snackbar message when selecting logo fails",
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "shippingLabelPrintSuccess": "運輸標籤在列印預覽中開啟。",
+    "@shippingLabelPrintSuccess": {
+        "description": "Snackbar message when shipping label opens"
+    },
+    "shippingLabelPrintFailed": "無法開啟運輸標籤。請再試一次。",
+    "@shippingLabelPrintFailed": {
+        "description": "Snackbar message when shipping label fails"
+    },
+    "shippingLabelQuickNoteGift": "🎁附贈免費禮物。",
+    "@shippingLabelQuickNoteGift": {
+        "description": "Quick note chip for free gift"
+    },
+    "shippingLabelQuickNoteFragile": "⚠️ 易碎的 3D 列印 — 小心搬運。",
+    "@shippingLabelQuickNoteFragile": {
+        "description": "Quick note chip for fragile item"
+    },
+    "shippingLabelQuickNoteReview": "⭐️ 感謝五星級評論和回饋！",
+    "@shippingLabelQuickNoteReview": {
+        "description": "Quick note chip for asking review"
+    },
+    "shippingLabelQuickNoteCustom3d": "✨ 客製化 3D 設計 — 享受您的列印。",
+    "@shippingLabelQuickNoteCustom3d": {
+        "description": "Quick note chip for custom 3D model"
+    },
+    "shippingLabelLogoMakerSpellTitle": "MakerSpell 3D Studio",
+    "@shippingLabelLogoMakerSpellTitle": {
+        "description": "Title for MakerSpell official logo preset"
+    },
+    "shippingLabelLogoMakerSpellDesc": "官方 MakerSpell 3D Studio 向量品牌",
+    "@shippingLabelLogoMakerSpellDesc": {
+        "description": "Description for MakerSpell official logo preset"
+    },
+    "shippingLabelLogoPrintLabTitle": "3D列印實驗室",
+    "@shippingLabelLogoPrintLabTitle": {
+        "description": "Title for 3D Print Lab logo preset"
+    },
+    "shippingLabelLogoPrintLabDesc": "精密製造和3D車間徽章",
+    "@shippingLabelLogoPrintLabDesc": {
+        "description": "Description for 3D Print Lab logo preset"
+    },
+    "shippingLabelLogoArtisanTitle": "工匠3D",
+    "@shippingLabelLogoArtisanTitle": {
+        "description": "Title for Artisan 3D logo preset"
+    },
+    "shippingLabelLogoArtisanDesc": "精品設計和手工製作的 3D 列印徽章",
+    "@shippingLabelLogoArtisanDesc": {
+        "description": "Description for Artisan 3D logo preset"
+    },
+    "shippingLabelLogoStoreBadgeTitle": "商店徽章",
+    "@shippingLabelLogoStoreBadgeTitle": {
+        "description": "Title for dynamic store badge logo preset"
+    },
+    "shippingLabelLogoStoreBadgeDesc": "經過驗證的賣家徽章，上面印有您的商店名稱",
+    "@shippingLabelLogoStoreBadgeDesc": {
+        "description": "Description for dynamic store badge logo preset"
+    },
+    "shippingLabelLogoStoreCustomTitle": "定製商店標誌",
+    "@shippingLabelLogoStoreCustomTitle": {
+        "description": "Title for custom store logo preset"
+    },
+    "shippingLabelLogoStoreCustomDesc": "從您的裝置中選擇的自訂徽標圖像",
+    "@shippingLabelLogoStoreCustomDesc": {
+        "description": "Description for custom store logo preset"
+    },
+    "shippingLabelLogoNoneTitle": "無標誌（純色）",
+    "@shippingLabelLogoNoneTitle": {
+        "description": "Title for plain text typography without logo preset"
+    },
+    "shippingLabelLogoNoneDesc": "沒有標誌圖形的商店名稱排版",
+    "@shippingLabelLogoNoneDesc": {
+        "description": "Description for plain text typography without logo preset"
+    },
+    "orderDetailMarkAsPicking": "開始處理（選擇）",
+    "@orderDetailMarkAsPicking": {
+        "description": "Action button to mark order as picking/processing"
+    },
+    "orderDetailConfirmPickingTitle": "處理訂單",
+    "@orderDetailConfirmPickingTitle": {
+        "description": "Title for confirmation dialog when processing order"
+    },
+    "orderDetailConfirmPickingMessage": "您想將訂單 #{orderNumber} 移至準備階段嗎？",
+    "@orderDetailConfirmPickingMessage": {
+        "description": "Message for confirmation dialog when processing order",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailConfirmPickingAction": "是，開始處理",
+    "@orderDetailConfirmPickingAction": {
+        "description": "Confirm button label in order processing dialog"
+    },
+    "orderDetailPickingSuccess": "訂單進入準備階段。",
+    "@orderDetailPickingSuccess": {
+        "description": "Snackbar message when order status changes to picking"
+    },
+    "orderDetailPickingFailed": "無法透過 API 更新訂單。您可以在賣家面板中完成。",
+    "@orderDetailPickingFailed": {
+        "description": "Snackbar message when order processing API call fails"
+    },
+    "orderDetailOpenPanel": "打開面板",
+    "@orderDetailOpenPanel": {
+        "description": "Snackbar action button to open seller panel"
+    },
+    "orderDetailTrackingCopied": "已複製追蹤號碼",
+    "@orderDetailTrackingCopied": {
+        "description": "Snackbar notification when tracking number is copied to clipboard"
+    },
+    "orderDetailPlatformOrder": "{platform} 訂單",
+    "@orderDetailPlatformOrder": {
+        "description": "Header title displaying platform name and order",
+        "placeholders": {
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailOrderNumber": "訂單號碼：#{orderNumber}",
+    "@orderDetailOrderNumber": {
+        "description": "Order number prefix and value",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailCustomerLabel": "顧客：",
+    "@orderDetailCustomerLabel": {
+        "description": "Label prefix for customer name"
+    },
+    "orderDetailLocationLabel": "地點：",
+    "@orderDetailLocationLabel": {
+        "description": "Label prefix for customer location/address"
+    },
+    "orderDetailCargoLabel": "載體：",
+    "@orderDetailCargoLabel": {
+        "description": "Label prefix for shipping cargo carrier"
+    },
+    "orderDetailTrackingPrefix": "追蹤：{trackingNumber}",
+    "@orderDetailTrackingPrefix": {
+        "description": "Prefix for tracking number clickable text",
+        "placeholders": {
+            "trackingNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailOrderedItemsCount": "訂購的商品（{count} 件）",
+    "@orderDetailOrderedItemsCount": {
+        "description": "Section header for ordered product lines",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "orderDetailBarcodeSku": "條碼/SKU：{code}",
+    "@orderDetailBarcodeSku": {
+        "description": "Barcode or SKU subtitle under ordered product",
+        "placeholders": {
+            "code": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailViewOnPlatform": "查看 {platform} 上的訂單",
+    "@orderDetailViewOnPlatform": {
+        "description": "Button to view order on marketplace partner panel",
+        "placeholders": {
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "storeOrdersScreenTitle": "商店訂單",
+    "@storeOrdersScreenTitle": {
+        "description": "Title of store orders management screen"
+    },
+    "storeOrdersPartnerPanelButton": "賣家面板",
+    "@storeOrdersPartnerPanelButton": {
+        "description": "Button in app bar to open seller panel"
+    },
+    "storeOrdersAllStores": "所有商店",
+    "@storeOrdersAllStores": {
+        "description": "Filter chip for all store channels"
+    },
+    "storeOrdersAllStatuses": "所有狀態",
+    "@storeOrdersAllStatuses": {
+        "description": "Filter chip for all order statuses"
+    },
+    "storeOrdersCountListing": "{count} 訂單已列出",
+    "@storeOrdersCountListing": {
+        "description": "Summary bar showing count of listed orders",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersOnlyNewBadge": "僅新訂單",
+    "@storeOrdersOnlyNewBadge": {
+        "description": "Badge indicating only new orders are filtered"
+    },
+    "storeOrdersTotalAmount": "總計：{amount}",
+    "@storeOrdersTotalAmount": {
+        "description": "Summary bar showing total currency amount",
+        "placeholders": {
+            "amount": {
+                "type": "String"
+            }
+        }
+    },
+    "storeOrdersNoNewOrdersTitle": "沒有待處理的新訂單🎉",
+    "@storeOrdersNoNewOrdersTitle": {
+        "description": "Empty state title when there are no new orders"
+    },
+    "storeOrdersNoMatchingOrdersTitle": "沒有符合目前篩選條件的訂單",
+    "@storeOrdersNoMatchingOrdersTitle": {
+        "description": "Empty state title when filter matches nothing"
+    },
+    "storeOrdersNoOrdersYetTitle": "還沒店訂單",
+    "@storeOrdersNoOrdersYetTitle": {
+        "description": "Empty state title when no orders have ever been received"
+    },
+    "storeOrdersShowAllButton": "顯示所有訂單",
+    "@storeOrdersShowAllButton": {
+        "description": "Button to reset filters and view all orders"
+    },
+    "storeOrdersMoreItems": "(+{count} 更多項目)",
+    "@storeOrdersMoreItems": {
+        "description": "Indicator for additional items in order card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersItemCount": "{count} 件",
+    "@storeOrdersItemCount": {
+        "description": "Quantity count in order card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersSearchHint": "搜尋訂單號碼、客戶或產品...",
+    "@storeOrdersSearchHint": {
+        "description": "Search textfield placeholder in store orders"
+    },
+    "storeOrdersEmptyFilterHint": "清除過濾器以查看所有訂單。",
+    "@storeOrdersEmptyFilterHint": {
+        "description": "Empty state hint when filters match nothing"
+    },
+    "storeOrdersEmptyNoOrdersHint": "來自 Trendyol 和其他管道的新訂單將自動出現在此。",
+    "@storeOrdersEmptyNoOrdersHint": {
+        "description": "Empty state hint when no orders exist"
+    },
+    "storeOrdersEmptyAllPastHint": "選擇“所有狀態”以查看過去的訂單歷史記錄。",
+    "@storeOrdersEmptyAllPastHint": {
+        "description": "Empty state hint explaining how to see past orders"
+    },
+    "viewerMeasureSelection1": "Selection 1",
+    "viewerMeasureSelection2": "Selection 2",
+    "viewerMeasureRestartSelection": "Restart selection",
+    "viewerMeasureDistance": "Distance",
+    "viewerMeasurePoint": "Point",
+    "viewerMeasureEdge": "Edge",
+    "viewerMeasureFace": "Face",
+    "viewerMeasureLength": "Length",
+    "viewerMeasureArea": "Area",
+    "viewerMeasureCopied": "Copied to clipboard",
+    "viewerMeasureWaiting": "Waiting for selection...",
+    "viewerAddModifierTitle": "新增修飾符",
+    "@viewerAddModifierTitle": {"description": "Dialog title when a modifier volume is added or activated"},
+    "viewerAddModifierSwitchMessage": "切換到每個物件設定模式以編輯修改器設定。",
+    "@viewerAddModifierSwitchMessage": {"description": "Dialog message explaining why Objects mode is needed for modifier settings"},
+    "viewerSwitchedToObjectsMode": "切換到物件模式以編輯修改器設定。",
+    "@viewerSwitchedToObjectsMode": {"description": "SnackBar notice shown when Print Settings automatically switches to Objects mode"},
+    "viewerDontShowAgain": "不再顯示",
+    "@viewerDontShowAgain": {"description": "Checkbox label to suppress future modifier notice dialogs"},
+    "objectHierarchyOutside": "外部",
+    "@objectHierarchyOutside": {"description": "Hierarchy group header for objects placed outside the print bed bounds"},
+    "shippingLabelRemoveLogo": "刪除標誌",
+    "@shippingLabelRemoveLogo": {"description": "Tooltip for removing the custom store logo"},
+    "shippingLabelLogoBannerHint": "列印在出貨單的頂部。如果省略，則列印的標籤不會帶有徽標。",
+    "@shippingLabelLogoBannerHint": {"description": "Helper text explaining where the custom logo appears on shipping labels"},
+    "shopTokenNeedsReconnectTitle": "{store} 會話已過期",
+    "@shopTokenNeedsReconnectTitle": {"description": "Notification title when a marketplace API token or key expires", "placeholders": {"store": {"type": "String"}}},
+    "shopTokenNeedsReconnectBody": "您的 {store} 的 API 會話或金鑰已過期。開啟 Shop Hub 刷新您的憑證。",
+    "@shopTokenNeedsReconnectBody": {"description": "Notification body when a marketplace API token or key expires", "placeholders": {"store": {"type": "String"}}},
+    "shopTokenAutoRefreshHint": "會話自動續訂",
+    "@shopTokenAutoRefreshHint": {"description": "Short status label indicating client-credentials tokens renew automatically"},
+    "shopInboxTitle": "問題與退貨",
+    "shopInboxSubtitle": "回答客戶問題並審查退貨索賠",
+    "shopInboxQuestionsTab": "問題",
+    "shopInboxReturnsTab": "退貨",
+    "shopInboxPendingOnly": "僅待處理",
+    "shopInboxAllItems": "全部",
+    "shopInboxEmptyQuestions": "未發現客戶問題。",
+    "shopInboxEmptyReturns": "未找到退貨要求。",
+    "shopInboxAnswerAction": "回答",
+    "shopInboxAnsweredBadge": "已回答",
+    "shopInboxPendingBadge": "待辦的",
+    "shopInboxResolvedBadge": "已解決",
+    "shopInboxAnswerDialogTitle": "回答客戶問題",
+    "shopInboxAnswerHint": "寫下你的答案...",
+    "shopInboxAnswerMinLengthHint": "Trendyol 至少需要 10 個字元。",
+    "shopInboxAnswerSent": "答案發送成功。",
+    "shopInboxAnswerFailed": "無法發送答案。請再試一次。",
+    "shopInboxApproveReturnAction": "批准退貨",
+    "shopInboxApproveReturnConfirm": "批准市場上的此退貨要求嗎？",
+    "shopInboxReturnApproved": "退貨請求已獲批准。",
+    "shopInboxReturnApproveFailed": "無法批准退貨要求。",
+    "shopInboxOpenSellerPanel": "打開賣家面板",
+    "shopInboxYourAnswerLabel": "您的答案",
+    "shopInboxReasonLabel": "原因",
+    "shopInboxSendAction": "傳送",
+    "shopInboxOrderLabel": "命令",
+    "launchReadinessTitle": "Launch Readiness Checklist",
+    "launchReadinessSubtitle": "Automated technical gates and pre-launch release checks",
+    "launchReadinessRunAuto": "Run Auto Checks",
+    "launchReadinessRunning": "Running automated checks...",
+    "launchReadinessCopyReport": "Copy Report",
+    "launchReadinessReportCopied": "Launch readiness report copied.",
+    "launchReadinessReset": "Reset",
+    "launchReadinessResetTitle": "Reset checklist state?",
+    "launchReadinessResetBody": "This clears all manual pass/fail marks and comments.",
+    "launchReadinessFilterAll": "All",
+    "launchReadinessFilterFailed": "Failed",
+    "launchReadinessFilterUntested": "Untested",
+    "launchReadinessFilterPassed": "Passed",
+    "launchReadinessFilterManual": "Manual",
+    "launchReadinessStatusPass": "Pass",
+    "launchReadinessStatusFail": "Fail",
+    "launchReadinessStatusBlocked": "Blocked",
+    "launchReadinessStatusUntested": "Untested",
+    "launchReadinessReasonLabel": "Reason",
+    "launchReadinessCommentLabel": "Comment",
+    "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
+    "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
+    "launchReadinessAutoBadge": "AUTO",
+    "launchReadinessManualBadge": "MANUAL"
 }

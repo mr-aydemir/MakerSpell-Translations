@@ -4362,18 +4362,45 @@
     "viewerAllPlatesSliced": "Minden lemez szeletelve · összesen %1 g.",
     "betaProOpenTestActive": "A Pro hozzáférés aktív, amíg a nyílt teszt tart.",
     "betaProCampaignEndsOn": "A nyílt teszt {date} napján ér véget",
-    "@betaProCampaignEndsOn": {"placeholders": {"date": {"type": "String"}}},
+    "@betaProCampaignEndsOn": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
     "betaProNotAPurchase": "Ez teszt hozzáférés, nem megvásárolt előfizetés.",
     "copyLink": "Link másolása",
     "linkCopied": "Link másolva",
     "printerControlTimelapseReady": "A Timelapse videó készen áll . A nyomtatón van elmentve .",
     "printerControlTimelapseRecording": "Felvétel időpontja",
     "printSendNozzleTemperature": "Nizzle :{value}",
-    "@printSendNozzleTemperature": {"placeholders": {"value": {"type": "String"}}},
+    "@printSendNozzleTemperature": {
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "printSendNozzleTemperatureForTool": "T fúvóka{tool}: {value}",
-    "@printSendNozzleTemperatureForTool": {"placeholders": {"tool": {"type": "int"}, "value": {"type": "String"}}},
+    "@printSendNozzleTemperatureForTool": {
+        "placeholders": {
+            "tool": {
+                "type": "int"
+            },
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "printSendBedTemperature": "Ágynemű :{value}",
-    "@printSendBedTemperature": {"placeholders": {"value": {"type": "String"}}},
+    "@printSendBedTemperature": {
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "openTestAnnouncementTitle": "Újdonságok",
     "openTestAnnouncementRemindersTitle": "Emlékeztetők",
     "openTestAnnouncementRemindersBody": "Csendes emlékeztetők a követett tervezőkről, a kedvencek árcsökkenéséről, a mentett keresésekről, a versenyek határidejéről és a szeletelési keretedről. A Beállításokban kikapcsolhatod őket.",
@@ -4390,33 +4417,81 @@
     "testerProgramJoin": "Tesztelő leszek",
     "testerProgramJoining": "Csatlakozás…",
     "testerProgramJoinSuccess": "{days, plural, =1{1 nap hozzáadva.} other{{days} nap hozzáadva.}}",
-    "@testerProgramJoinSuccess": {"placeholders": {"days": {"type": "int"}}},
+    "@testerProgramJoinSuccess": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramJoinAlreadyEnrolled": "Ez a fiók már tagja a tesztelői programnak. Napokat csak jóváhagyott jelentésekért adunk.",
     "testerProgramJoinFailed": "Nem sikerült elérni a szervert, ezért semmi nem került hozzáadásra. Ellenőrizd a kapcsolatot, és próbáld újra.",
     "testerProgramJoinSignInRequired": "Jelentkezz be, hogy csatlakozhass a tesztelői programhoz, és lásd a hátralévő napokat.",
     "testerProgramActiveTitle": "A Tester Pro aktív",
     "testerProgramDaysLeft": "{days, plural, =1{1 nap van hátra} other{{days} nap van hátra}}",
-    "@testerProgramDaysLeft": {"placeholders": {"days": {"type": "int"}}},
+    "@testerProgramDaysLeft": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramEndsOn": "Vége: {date}",
-    "@testerProgramEndsOn": {"placeholders": {"date": {"type": "String"}}},
+    "@testerProgramEndsOn": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
     "testerProgramMonthlyRemaining": "{days, plural, =1{1 jutalomnap maradt ebben a hónapban} other{{days} jutalomnap maradt ebben a hónapban}}",
-    "@testerProgramMonthlyRemaining": {"placeholders": {"days": {"type": "int"}}},
+    "@testerProgramMonthlyRemaining": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramMonthlyCeiling": "A havi felső határ {max} nap.",
-    "@testerProgramMonthlyCeiling": {"placeholders": {"max": {"type": "int"}}},
+    "@testerProgramMonthlyCeiling": {
+        "placeholders": {
+            "max": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramMonthlyExhausted": "Ennek a hónapnak a jutalomnapjai elfogytak.",
     "testerProgramHowRewardsWork": "Minden jóváhagyott jelentés napokat ad: kritikus +10, normál +5, nem működő +2. Ha elfogynak a napok, a program magától nem folytatódik.",
     "testerProgramSendReport": "Jelentés küldése",
     "testerProgramEndedTitle": "A Tester Pro napjai elfogytak",
     "testerProgramEndedBody": "Elfogytak a tesztelői napjaid. Egy jóváhagyott jelentés újra napokat ad.",
     "testerRewardGranted": "{days, plural, =1{Jóváhagyva — +1 nap} other{Jóváhagyva — +{days} nap}}",
-    "@testerRewardGranted": {"placeholders": {"days": {"type": "int"}}},
+    "@testerRewardGranted": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "testerRewardInReview": "Ellenőrzés alatt",
     "testerRewardNotGranted": "Nincs jutalom",
     "retentionTesterExpiryTitle": "A Tester Pro hamarosan lejár",
     "retentionTesterExpiryBody": "{days, plural, =1{A Tester Pro 1 napon belül lejár.} other{A Tester Pro {days} napon belül lejár.}}",
-    "@retentionTesterExpiryBody": {"placeholders": {"days": {"type": "int"}}},
+    "@retentionTesterExpiryBody": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "retentionTesterExpiryAction": "{reward, plural, =1{Küldj jelentést, és szerezz még 1 napot.} other{Küldj jelentést, és szerezz még akár {reward} napot.}}",
-    "@retentionTesterExpiryAction": {"placeholders": {"reward": {"type": "int"}}},
+    "@retentionTesterExpiryAction": {
+        "placeholders": {
+            "reward": {
+                "type": "int"
+            }
+        }
+    },
     "openTestAnnouncementTesterTitle": "Pro a nyílt teszt alatt",
     "openTestAnnouncementTesterBody": "A nyílt teszt alatt a Pro csak a tesztelői programban lévő fiókoknak jár. Csatlakozz, vedd át az első napjaidat, és hosszabbítsd, ahogy a jelentéseidet jóváhagyják.",
     "openTestAnnouncementTesterActiveBody": "A tesztelői napjaid minden jóváhagyott jelentésnél hosszabbodnak.",
@@ -4427,15 +4502,33 @@
     "communityPrinterImportProfileTooltip": "JSON illesztőprogram-profil importálása és tesztelése fájlból",
     "communityPrinterImportDialogTitle": "Profil importálása és ellenőrzése",
     "communityPrinterImportSuccess": "Az „{name}” profil sikeresen ellenőrizve és telepítve.",
-    "@communityPrinterImportSuccess": {"placeholders": {"name": {"type": "String"}}},
+    "@communityPrinterImportSuccess": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "communityPrinterImportInvalidJson": "A kiválasztott fájl érvénytelen JSON-t tartalmaz.",
     "communityPrinterImportMissingIdentity": "A profilból hiányoznak a kötelező mezők (azonosító, név vagy sémaverzió).",
     "communityPrinterTestConnection": "Kapcsolat tesztelése",
     "communityPrinterTestingConnection": "Kapcsolat tesztelése…",
     "communityPrinterTestSuccess": "A nyomtató sikeresen válaszolt ({latency} ms).",
-    "@communityPrinterTestSuccess": {"placeholders": {"latency": {"type": "int"}}},
+    "@communityPrinterTestSuccess": {
+        "placeholders": {
+            "latency": {
+                "type": "int"
+            }
+        }
+    },
     "communityPrinterTestFailed": "Nem sikerült csatlakozni a következő nyomtatóhoz: {error}",
-    "@communityPrinterTestFailed": {"placeholders": {"error": {"type": "String"}}},
+    "@communityPrinterTestFailed": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
     "communityPrinterSafeModeNotice": "Csökkentett mód aktív: Az ellenőrizetlen közösségi profilok csak feltöltés módban futnak.",
     "communityPrinterInstallAndActivate": "Telepítés és aktiválás",
     "authNoInternetConnection": "You are not connected to any network. Please check your internet connection and try again.",
@@ -4482,7 +4575,13 @@
     "archiveMatcherUnmatched": "Páratlan",
     "archiveMatcherApproveAll": "Egyezések jóváhagyása és mentése",
     "archiveMatcherSuccess": "Sikeresen összekapcsolta az {count} modelleket a termékekkel.",
-    "@archiveMatcherSuccess": {"placeholders": {"count": {"type": "int"}}},
+    "@archiveMatcherSuccess": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
     "archiveMatcherReasonFolderBarcode": "Mappa vonalkód egyezés",
     "archiveMatcherReasonFolderSku": "Mappa cikkszámának egyezése",
     "archiveMatcherReasonFileBarcode": "Fájl Vonalkód Match",
@@ -4521,11 +4620,44 @@
     "debugTestHubConfirm": "Újraindítás",
     "debugTestHubDebugOnly": "Csak debug verziókban érhető el",
     "debugTestHubProgress": "{tested} / {total} tesztelve · {pass} sikeres · {fail} sikertelen · {blocked} blokkolva",
-    "@debugTestHubProgress": {"placeholders": {"tested": {"type": "int"}, "total": {"type": "int"}, "pass": {"type": "int"}, "fail": {"type": "int"}, "blocked": {"type": "int"}}},
+    "@debugTestHubProgress": {
+        "placeholders": {
+            "tested": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            },
+            "pass": {
+                "type": "int"
+            },
+            "fail": {
+                "type": "int"
+            },
+            "blocked": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubPercent": "{percent}% kész",
-    "@debugTestHubPercent": {"placeholders": {"percent": {"type": "int"}}},
+    "@debugTestHubPercent": {
+        "placeholders": {
+            "percent": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubGroupProgress": "{tested}/{total}",
-    "@debugTestHubGroupProgress": {"placeholders": {"tested": {"type": "int"}, "total": {"type": "int"}}},
+    "@debugTestHubGroupProgress": {
+        "placeholders": {
+            "tested": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubNoMoreUntested": "Minden esetről van döntés",
     "debugTestHubExpected": "Várt",
     "debugTestHubShortcuts": "Gyorsbillentyűk",
@@ -4662,25 +4794,45 @@
     "editorCmdObjectAutoRotate": "Automatikus forgatás",
     "editorCmdObjectVolumeType": "Térfogat (béta)",
     "couponCodeLabel": "Promóciós vagy kedvezménykód",
-    "@couponCodeLabel": {"description": "Label for promo or coupon code input"},
+    "@couponCodeLabel": {
+        "description": "Label for promo or coupon code input"
+    },
     "couponCodeHint": "Adja meg a kuponkódot",
-    "@couponCodeHint": {"description": "Hint text for coupon code input"},
+    "@couponCodeHint": {
+        "description": "Hint text for coupon code input"
+    },
     "applyCoupon": "Alkalmazni",
-    "@applyCoupon": {"description": "Button text to apply coupon code"},
+    "@applyCoupon": {
+        "description": "Button text to apply coupon code"
+    },
     "couponAppliedSuccess": "A kupon felhasználva",
-    "@couponAppliedSuccess": {"description": "Success message when coupon is applied"},
+    "@couponAppliedSuccess": {
+        "description": "Success message when coupon is applied"
+    },
     "couponInvalid": "Érvénytelen vagy lejárt kupon",
-    "@couponInvalid": {"description": "Error message when coupon is invalid"},
+    "@couponInvalid": {
+        "description": "Error message when coupon is invalid"
+    },
     "removeCoupon": "Távolítsa el",
-    "@removeCoupon": {"description": "Button to remove applied coupon"},
+    "@removeCoupon": {
+        "description": "Button to remove applied coupon"
+    },
     "referralShareTitle": "Hívj meg barátokat és szerezz jutalmakat",
-    "@referralShareTitle": {"description": "Title for referral program sharing card"},
+    "@referralShareTitle": {
+        "description": "Title for referral program sharing card"
+    },
     "referralShareDescription": "Oszd meg a linket más készítőkkel. Amikor csatlakoznak és előfizetnek, mindketten jutalmat kaptok!",
-    "@referralShareDescription": {"description": "Description of referral rewards"},
+    "@referralShareDescription": {
+        "description": "Description of referral rewards"
+    },
     "copyInviteLink": "Link másolása",
-    "@copyInviteLink": {"description": "Button to copy personal invite link"},
+    "@copyInviteLink": {
+        "description": "Button to copy personal invite link"
+    },
     "inviteLinkCopied": "A meghívó linkje a vágólapra másolva!",
-    "@inviteLinkCopied": {"description": "Snackbar message when invite link is copied"},
+    "@inviteLinkCopied": {
+        "description": "Snackbar message when invite link is copied"
+    },
     "editorCmdGroupAddVolumeText": "Szöveg hozzáadása",
     "editorCmdGroupAddVolumeSvg": "SVG hozzáadása",
     "editorSceneEmpty": "A jelenetben nincs objektum.",
@@ -4811,7 +4963,13 @@
     "debugTestHubOpenHere": "Megnyitás ezen a képernyőn (beágyazott)",
     "@debugTestHubOpenHere": {},
     "debugTestHubTriggered": "Teszt aktiválva: {id}",
-    "@debugTestHubTriggered": {"placeholders": {"id": {"type": "String"}}},
+    "@debugTestHubTriggered": {
+        "placeholders": {
+            "id": {
+                "type": "String"
+            }
+        }
+    },
     "founderPassTitle": "Alapító Lifetime Pass",
     "founderPassSubtitle": "Életre szóló VIP hozzáférés a MakerSpell Pro összes funkciójához, prioritási sor és alapítói jelvény",
     "founderPassBadge": "Limitált 200 nyerőgép",
@@ -4829,19 +4987,514 @@
     "editorCmdCanvasAddPyramid": "Piramis",
     "editorCmdCanvasAddPrism": "Prizma",
     "viewerInfoPartName": "Alkatrész neve: {name}",
-    "@viewerInfoPartName": {"placeholders": {"name": {"type": "String"}}},
+    "@viewerInfoPartName": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoObjectName": "Objektum neve: {name}",
-    "@viewerInfoObjectName": {"placeholders": {"name": {"type": "String"}}},
+    "@viewerInfoObjectName": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSize": "Méret: {size}",
-    "@viewerInfoSize": {"placeholders": {"size": {"type": "String"}}},
+    "@viewerInfoSize": {
+        "placeholders": {
+            "size": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoVolume": "Hangerő: {volume}",
-    "@viewerInfoVolume": {"placeholders": {"volume": {"type": "String"}}},
+    "@viewerInfoVolume": {
+        "placeholders": {
+            "volume": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoTriangles": "Háromszögek: {triangles}",
-    "@viewerInfoTriangles": {"placeholders": {"triangles": {"type": "String"}}},
+    "@viewerInfoTriangles": {
+        "placeholders": {
+            "triangles": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSelectedCount": "a jelenleg kiválasztottak száma: {count}",
-    "@viewerInfoSelectedCount": {"placeholders": {"count": {"type": "String"}}},
+    "@viewerInfoSelectedCount": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSelectedObjects": "Kiválasztva ({count})",
-    "@viewerInfoSelectedObjects": {"placeholders": {"count": {"type": "String"}}},
+    "@viewerInfoSelectedObjects": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
     "viewerToolbarSingleRow": "Egysoros eszköztár",
-    "viewerToolbarTwoRows": "Kétsoros eszköztár"
+    "viewerToolbarTwoRows": "Kétsoros eszköztár",
+    "orderStatusNewOrder": "Új Rend",
+    "@orderStatusNewOrder": {
+        "description": "Status for newly placed store order"
+    },
+    "orderStatusPreparing": "Felkészülés",
+    "@orderStatusPreparing": {
+        "description": "Status for store order being picked/prepared"
+    },
+    "orderStatusInvoiced": "Kiszámlázva",
+    "@orderStatusInvoiced": {
+        "description": "Status for store order that has been invoiced"
+    },
+    "orderStatusShipped": "In Transit",
+    "@orderStatusShipped": {
+        "description": "Status for store order handed to courier"
+    },
+    "orderStatusDelivered": "Szállítva",
+    "@orderStatusDelivered": {
+        "description": "Status for delivered store order"
+    },
+    "orderStatusCancelled": "Törölve",
+    "@orderStatusCancelled": {
+        "description": "Status for cancelled store order"
+    },
+    "orderStatusReturned": "Visszatért",
+    "@orderStatusReturned": {
+        "description": "Status for returned store order"
+    },
+    "orderStatusOther": "Más",
+    "@orderStatusOther": {
+        "description": "Status for other store order status"
+    },
+    "shippingLabelButtonShort": "Szállítási címke",
+    "@shippingLabelButtonShort": {
+        "description": "Short label for shipping label button"
+    },
+    "shippingLabelButtonFull": "Szállítási címke/szelvény nyomtatása",
+    "@shippingLabelButtonFull": {
+        "description": "Full label for print shipping label button"
+    },
+    "shippingLabelModalTitle": "Szállítási címke és csomagolólevél",
+    "@shippingLabelModalTitle": {
+        "description": "Modal title for shipping label customization"
+    },
+    "shippingLabelOrderSubtitle": "Rendelés #{orderNumber} • {platform}",
+    "@shippingLabelOrderSubtitle": {
+        "description": "Subtitle showing order number and marketplace platform",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            },
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "shippingLabelBrandLogoSection": "Szállítási címke márka logója",
+    "@shippingLabelBrandLogoSection": {
+        "description": "Section header for selecting branding logo"
+    },
+    "shippingLabelNoCustomLogo": "Nincs feltöltve egyéni bolt logója",
+    "@shippingLabelNoCustomLogo": {
+        "description": "Label when custom store logo has not been uploaded"
+    },
+    "shippingLabelLogoDimensionHint": "PNG, JPG vagy SVG (ajánlott: 200x50 vízszintes)",
+    "@shippingLabelLogoDimensionHint": {
+        "description": "Hint for custom logo format and dimensions"
+    },
+    "shippingLabelChangeLogo": "Változás",
+    "@shippingLabelChangeLogo": {
+        "description": "Button to change custom logo file"
+    },
+    "shippingLabelSelectLogo": "Válassza a Logo lehetőséget",
+    "@shippingLabelSelectLogo": {
+        "description": "Button to choose custom logo file"
+    },
+    "shippingLabelNoteSection": "Ügyfél és futár megjegyzés (opcionális)",
+    "@shippingLabelNoteSection": {
+        "description": "Section title for custom shipping note"
+    },
+    "shippingLabelNoteHint": "például Ingyenes ajándék mellékelt, törékeny 3D nyomtatás...",
+    "@shippingLabelNoteHint": {
+        "description": "Hint text for custom shipping note input"
+    },
+    "shippingLabelInfoBox": "Könnyen válthat az A4-es 4-szeres (A6-os tasak) és a 2-szeres (A5-ös féloldal) között. Az Ön megjegyzése a szállítótasakon és a belső köszönőkártyán is megjelenik.",
+    "@shippingLabelInfoBox": {
+        "description": "Explanation of A4 fold options and note placement"
+    },
+    "shippingLabelPreparingPrint": "Felkészülés...",
+    "@shippingLabelPreparingPrint": {
+        "description": "Progress indicator text when generating shipping label"
+    },
+    "shippingLabelPrintButton": "Szállítási címke nyomtatása / PDF megnyitása",
+    "@shippingLabelPrintButton": {
+        "description": "Button to generate and open shipping label"
+    },
+    "shippingLabelLogoSaved": "Az üzlet logója sikeresen mentve.",
+    "@shippingLabelLogoSaved": {
+        "description": "Snackbar message when custom logo is saved"
+    },
+    "shippingLabelLogoPickFailed": "Nem sikerült kiválasztani a logófájlt: {error}",
+    "@shippingLabelLogoPickFailed": {
+        "description": "Snackbar message when selecting logo fails",
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "shippingLabelPrintSuccess": "Szállítási címke megnyitva a nyomtatási előnézetben.",
+    "@shippingLabelPrintSuccess": {
+        "description": "Snackbar message when shipping label opens"
+    },
+    "shippingLabelPrintFailed": "Nem sikerült megnyitni a szállítási címkét. Kérjük, próbálja újra.",
+    "@shippingLabelPrintFailed": {
+        "description": "Snackbar message when shipping label fails"
+    },
+    "shippingLabelQuickNoteGift": "🎁 Ajándék mellékelve.",
+    "@shippingLabelQuickNoteGift": {
+        "description": "Quick note chip for free gift"
+    },
+    "shippingLabelQuickNoteFragile": "⚠️ Törékeny 3D nyomtatás – Óvatosan kezelje.",
+    "@shippingLabelQuickNoteFragile": {
+        "description": "Quick note chip for fragile item"
+    },
+    "shippingLabelQuickNoteReview": "⭐️ Az 5 csillagos értékelést és visszajelzést nagyra értékeljük!",
+    "@shippingLabelQuickNoteReview": {
+        "description": "Quick note chip for asking review"
+    },
+    "shippingLabelQuickNoteCustom3d": "✨ Egyedi 3D tervezés — Élvezze a nyomtatást.",
+    "@shippingLabelQuickNoteCustom3d": {
+        "description": "Quick note chip for custom 3D model"
+    },
+    "shippingLabelLogoMakerSpellTitle": "MakerSpell 3D Studio",
+    "@shippingLabelLogoMakerSpellTitle": {
+        "description": "Title for MakerSpell official logo preset"
+    },
+    "shippingLabelLogoMakerSpellDesc": "Hivatalos MakerSpell 3D Studio vektor márkajelzés",
+    "@shippingLabelLogoMakerSpellDesc": {
+        "description": "Description for MakerSpell official logo preset"
+    },
+    "shippingLabelLogoPrintLabTitle": "3D Print Lab",
+    "@shippingLabelLogoPrintLabTitle": {
+        "description": "Title for 3D Print Lab logo preset"
+    },
+    "shippingLabelLogoPrintLabDesc": "Precíziós gyártás és 3D műhelyjelvény",
+    "@shippingLabelLogoPrintLabDesc": {
+        "description": "Description for 3D Print Lab logo preset"
+    },
+    "shippingLabelLogoArtisanTitle": "Kézműves 3D",
+    "@shippingLabelLogoArtisanTitle": {
+        "description": "Title for Artisan 3D logo preset"
+    },
+    "shippingLabelLogoArtisanDesc": "Boutique design és kézzel készített 3D nyomtatás jelvény",
+    "@shippingLabelLogoArtisanDesc": {
+        "description": "Description for Artisan 3D logo preset"
+    },
+    "shippingLabelLogoStoreBadgeTitle": "Üzleti jelvény",
+    "@shippingLabelLogoStoreBadgeTitle": {
+        "description": "Title for dynamic store badge logo preset"
+    },
+    "shippingLabelLogoStoreBadgeDesc": "Ellenőrzött eladó jelvény, amelyen az üzleted neve szerepel",
+    "@shippingLabelLogoStoreBadgeDesc": {
+        "description": "Description for dynamic store badge logo preset"
+    },
+    "shippingLabelLogoStoreCustomTitle": "Egyedi üzlet logó",
+    "@shippingLabelLogoStoreCustomTitle": {
+        "description": "Title for custom store logo preset"
+    },
+    "shippingLabelLogoStoreCustomDesc": "Egyedi embléma képe az eszközről kiválasztva",
+    "@shippingLabelLogoStoreCustomDesc": {
+        "description": "Description for custom store logo preset"
+    },
+    "shippingLabelLogoNoneTitle": "Nincs logó (sima)",
+    "@shippingLabelLogoNoneTitle": {
+        "description": "Title for plain text typography without logo preset"
+    },
+    "shippingLabelLogoNoneDesc": "Boltnév tipográfia logó grafika nélkül",
+    "@shippingLabelLogoNoneDesc": {
+        "description": "Description for plain text typography without logo preset"
+    },
+    "orderDetailMarkAsPicking": "Feldolgozás indítása (kiválasztás)",
+    "@orderDetailMarkAsPicking": {
+        "description": "Action button to mark order as picking/processing"
+    },
+    "orderDetailConfirmPickingTitle": "Rendelés feldolgozása",
+    "@orderDetailConfirmPickingTitle": {
+        "description": "Title for confirmation dialog when processing order"
+    },
+    "orderDetailConfirmPickingMessage": "Szeretné áthelyezni az #{orderNumber} megrendelést az előkészítési szakaszba?",
+    "@orderDetailConfirmPickingMessage": {
+        "description": "Message for confirmation dialog when processing order",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailConfirmPickingAction": "Igen, Indítsa el a feldolgozást",
+    "@orderDetailConfirmPickingAction": {
+        "description": "Confirm button label in order processing dialog"
+    },
+    "orderDetailPickingSuccess": "A megrendelés az előkészítési szakaszba került.",
+    "@orderDetailPickingSuccess": {
+        "description": "Snackbar message when order status changes to picking"
+    },
+    "orderDetailPickingFailed": "Nem sikerült frissíteni a rendelést API-n keresztül. Az eladó panelen töltheti ki.",
+    "@orderDetailPickingFailed": {
+        "description": "Snackbar message when order processing API call fails"
+    },
+    "orderDetailOpenPanel": "Nyissa meg a Panelt",
+    "@orderDetailOpenPanel": {
+        "description": "Snackbar action button to open seller panel"
+    },
+    "orderDetailTrackingCopied": "A követési szám másolva",
+    "@orderDetailTrackingCopied": {
+        "description": "Snackbar notification when tracking number is copied to clipboard"
+    },
+    "orderDetailPlatformOrder": "{platform} Rendelés",
+    "@orderDetailPlatformOrder": {
+        "description": "Header title displaying platform name and order",
+        "placeholders": {
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailOrderNumber": "Rendelési szám: #{orderNumber}",
+    "@orderDetailOrderNumber": {
+        "description": "Order number prefix and value",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailCustomerLabel": "Vevő:",
+    "@orderDetailCustomerLabel": {
+        "description": "Label prefix for customer name"
+    },
+    "orderDetailLocationLabel": "Elhelyezkedés:",
+    "@orderDetailLocationLabel": {
+        "description": "Label prefix for customer location/address"
+    },
+    "orderDetailCargoLabel": "Hordozó:",
+    "@orderDetailCargoLabel": {
+        "description": "Label prefix for shipping cargo carrier"
+    },
+    "orderDetailTrackingPrefix": "Követés: {trackingNumber}",
+    "@orderDetailTrackingPrefix": {
+        "description": "Prefix for tracking number clickable text",
+        "placeholders": {
+            "trackingNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailOrderedItemsCount": "Rendelt tételek ({count} db)",
+    "@orderDetailOrderedItemsCount": {
+        "description": "Section header for ordered product lines",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "orderDetailBarcodeSku": "Vonalkód/SKU: {code}",
+    "@orderDetailBarcodeSku": {
+        "description": "Barcode or SKU subtitle under ordered product",
+        "placeholders": {
+            "code": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailViewOnPlatform": "Megrendelés megtekintése az {platform}-en",
+    "@orderDetailViewOnPlatform": {
+        "description": "Button to view order on marketplace partner panel",
+        "placeholders": {
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "storeOrdersScreenTitle": "Bolti rendelések",
+    "@storeOrdersScreenTitle": {
+        "description": "Title of store orders management screen"
+    },
+    "storeOrdersPartnerPanelButton": "Eladói panel",
+    "@storeOrdersPartnerPanelButton": {
+        "description": "Button in app bar to open seller panel"
+    },
+    "storeOrdersAllStores": "Minden üzlet",
+    "@storeOrdersAllStores": {
+        "description": "Filter chip for all store channels"
+    },
+    "storeOrdersAllStatuses": "Minden állapot",
+    "@storeOrdersAllStatuses": {
+        "description": "Filter chip for all order statuses"
+    },
+    "storeOrdersCountListing": "{count} rendelések listázva",
+    "@storeOrdersCountListing": {
+        "description": "Summary bar showing count of listed orders",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersOnlyNewBadge": "Csak új rendelések",
+    "@storeOrdersOnlyNewBadge": {
+        "description": "Badge indicating only new orders are filtered"
+    },
+    "storeOrdersTotalAmount": "Összesen: {amount}",
+    "@storeOrdersTotalAmount": {
+        "description": "Summary bar showing total currency amount",
+        "placeholders": {
+            "amount": {
+                "type": "String"
+            }
+        }
+    },
+    "storeOrdersNoNewOrdersTitle": "Nincs függőben lévő új rendelés 🎉",
+    "@storeOrdersNoNewOrdersTitle": {
+        "description": "Empty state title when there are no new orders"
+    },
+    "storeOrdersNoMatchingOrdersTitle": "Nincsenek a jelenlegi szűrőknek megfelelő rendelések",
+    "@storeOrdersNoMatchingOrdersTitle": {
+        "description": "Empty state title when filter matches nothing"
+    },
+    "storeOrdersNoOrdersYetTitle": "Még nincs bolti rendelés",
+    "@storeOrdersNoOrdersYetTitle": {
+        "description": "Empty state title when no orders have ever been received"
+    },
+    "storeOrdersShowAllButton": "Összes rendelés megjelenítése",
+    "@storeOrdersShowAllButton": {
+        "description": "Button to reset filters and view all orders"
+    },
+    "storeOrdersMoreItems": "(+{count} további elem)",
+    "@storeOrdersMoreItems": {
+        "description": "Indicator for additional items in order card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersItemCount": "{count} db",
+    "@storeOrdersItemCount": {
+        "description": "Quantity count in order card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersSearchHint": "Rendelési szám, vásárló vagy termék keresése...",
+    "@storeOrdersSearchHint": {
+        "description": "Search textfield placeholder in store orders"
+    },
+    "storeOrdersEmptyFilterHint": "Törölje a szűrőket az összes rendelés megtekintéséhez.",
+    "@storeOrdersEmptyFilterHint": {
+        "description": "Empty state hint when filters match nothing"
+    },
+    "storeOrdersEmptyNoOrdersHint": "A Trendyol és más csatornák új rendelései automatikusan megjelennek itt.",
+    "@storeOrdersEmptyNoOrdersHint": {
+        "description": "Empty state hint when no orders exist"
+    },
+    "storeOrdersEmptyAllPastHint": "Válassza az \"Összes állapot\" lehetőséget a korábbi rendelési előzmények megtekintéséhez.",
+    "@storeOrdersEmptyAllPastHint": {
+        "description": "Empty state hint explaining how to see past orders"
+    },
+    "viewerMeasureSelection1": "Selection 1",
+    "viewerMeasureSelection2": "Selection 2",
+    "viewerMeasureRestartSelection": "Restart selection",
+    "viewerMeasureDistance": "Distance",
+    "viewerMeasurePoint": "Point",
+    "viewerMeasureEdge": "Edge",
+    "viewerMeasureFace": "Face",
+    "viewerMeasureLength": "Length",
+    "viewerMeasureArea": "Area",
+    "viewerMeasureCopied": "Copied to clipboard",
+    "viewerMeasureWaiting": "Waiting for selection...",
+    "viewerAddModifierTitle": "Módosító hozzáadása",
+    "@viewerAddModifierTitle": {"description": "Dialog title when a modifier volume is added or activated"},
+    "viewerAddModifierSwitchMessage": "A módosító beállítások szerkesztéséhez váltson át objektumonkénti beállítási módra.",
+    "@viewerAddModifierSwitchMessage": {"description": "Dialog message explaining why Objects mode is needed for modifier settings"},
+    "viewerSwitchedToObjectsMode": "Átváltott Objektumok módba a módosító beállítások szerkesztéséhez.",
+    "@viewerSwitchedToObjectsMode": {"description": "SnackBar notice shown when Print Settings automatically switches to Objects mode"},
+    "viewerDontShowAgain": "Ne mutasd újra",
+    "@viewerDontShowAgain": {"description": "Checkbox label to suppress future modifier notice dialogs"},
+    "objectHierarchyOutside": "Kívül",
+    "@objectHierarchyOutside": {"description": "Hierarchy group header for objects placed outside the print bed bounds"},
+    "shippingLabelRemoveLogo": "Embléma eltávolítása",
+    "@shippingLabelRemoveLogo": {"description": "Tooltip for removing the custom store logo"},
+    "shippingLabelLogoBannerHint": "A szállítólevelek tetejére nyomtatva. Ha kihagyja, a címke logó nélkül kerül nyomtatásra.",
+    "@shippingLabelLogoBannerHint": {"description": "Helper text explaining where the custom logo appears on shipping labels"},
+    "shopTokenNeedsReconnectTitle": "Az {store} munkamenet lejárt",
+    "@shopTokenNeedsReconnectTitle": {"description": "Notification title when a marketplace API token or key expires", "placeholders": {"store": {"type": "String"}}},
+    "shopTokenNeedsReconnectBody": "Az {store} API-munkamenete vagy kulcsa lejárt. Nyissa meg a Shop Hubot a hitelesítési adatok frissítéséhez.",
+    "@shopTokenNeedsReconnectBody": {"description": "Notification body when a marketplace API token or key expires", "placeholders": {"store": {"type": "String"}}},
+    "shopTokenAutoRefreshHint": "A munkamenet automatikusan megújul",
+    "@shopTokenAutoRefreshHint": {"description": "Short status label indicating client-credentials tokens renew automatically"},
+    "shopInboxTitle": "Kérdések és visszaküldések",
+    "shopInboxSubtitle": "Válaszoljon az ügyfelek kérdéseire, és tekintse át a visszaküldési igényeket",
+    "shopInboxQuestionsTab": "Kérdések",
+    "shopInboxReturnsTab": "Visszatér",
+    "shopInboxPendingOnly": "Csak függőben",
+    "shopInboxAllItems": "Minden",
+    "shopInboxEmptyQuestions": "Nem található vásárlói kérdés.",
+    "shopInboxEmptyReturns": "Nem található visszaküldési kérelem.",
+    "shopInboxAnswerAction": "Válasz",
+    "shopInboxAnsweredBadge": "Válaszolt",
+    "shopInboxPendingBadge": "Függőben levő",
+    "shopInboxResolvedBadge": "Megoldva",
+    "shopInboxAnswerDialogTitle": "Válaszoljon az ügyfél kérdésére",
+    "shopInboxAnswerHint": "Írd meg a válaszod...",
+    "shopInboxAnswerMinLengthHint": "A Trendyolhoz legalább 10 karakter szükséges.",
+    "shopInboxAnswerSent": "A válasz sikeresen elküldve.",
+    "shopInboxAnswerFailed": "Nem sikerült elküldeni a választ. Kérjük, próbálja újra.",
+    "shopInboxApproveReturnAction": "Visszaküldés jóváhagyása",
+    "shopInboxApproveReturnConfirm": "Jóváhagyja ezt a visszaküldési kérelmet a piacon?",
+    "shopInboxReturnApproved": "A visszaküldési kérelem jóváhagyva.",
+    "shopInboxReturnApproveFailed": "Nem sikerült jóváhagyni a visszaküldési kérelmet.",
+    "shopInboxOpenSellerPanel": "Nyissa meg az eladói panelt",
+    "shopInboxYourAnswerLabel": "A válaszod",
+    "shopInboxReasonLabel": "Ok",
+    "shopInboxSendAction": "Elküld",
+    "shopInboxOrderLabel": "Rendelés",
+    "launchReadinessTitle": "Launch Readiness Checklist",
+    "launchReadinessSubtitle": "Automated technical gates and pre-launch release checks",
+    "launchReadinessRunAuto": "Run Auto Checks",
+    "launchReadinessRunning": "Running automated checks...",
+    "launchReadinessCopyReport": "Copy Report",
+    "launchReadinessReportCopied": "Launch readiness report copied.",
+    "launchReadinessReset": "Reset",
+    "launchReadinessResetTitle": "Reset checklist state?",
+    "launchReadinessResetBody": "This clears all manual pass/fail marks and comments.",
+    "launchReadinessFilterAll": "All",
+    "launchReadinessFilterFailed": "Failed",
+    "launchReadinessFilterUntested": "Untested",
+    "launchReadinessFilterPassed": "Passed",
+    "launchReadinessFilterManual": "Manual",
+    "launchReadinessStatusPass": "Pass",
+    "launchReadinessStatusFail": "Fail",
+    "launchReadinessStatusBlocked": "Blocked",
+    "launchReadinessStatusUntested": "Untested",
+    "launchReadinessReasonLabel": "Reason",
+    "launchReadinessCommentLabel": "Comment",
+    "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
+    "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
+    "launchReadinessAutoBadge": "AUTO",
+    "launchReadinessManualBadge": "MANUAL"
 }

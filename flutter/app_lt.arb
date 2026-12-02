@@ -4368,18 +4368,45 @@
     "viewerAllPlatesSliced": "Visos lėkštės supjaustytos griežinėliais · iš viso %1 g.",
     "betaProOpenTestActive": "Pro prieiga aktyvi, kol vyksta atviras bandymas.",
     "betaProCampaignEndsOn": "Atviras bandymas baigiasi {date}",
-    "@betaProCampaignEndsOn": {"placeholders": {"date": {"type": "String"}}},
+    "@betaProCampaignEndsOn": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
     "betaProNotAPurchase": "Tai bandymo prieiga, o ne įsigyta prenumerata.",
     "copyLink": "Nukopijuoti nuorodą",
     "linkCopied": "Nuoroda nukopijuota",
     "printerControlTimelapseReady": "Timelapse video yra skaityti. jis yra išsaugotas ant printer.",
     "printerControlTimelapseRecording": "Įrašymo timelaps",
     "printSendNozzleTemperature": "Mazgas :{value}",
-    "@printSendNozzleTemperature": {"placeholders": {"value": {"type": "String"}}},
+    "@printSendNozzleTemperature": {
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "printSendNozzleTemperatureForTool": "Purkštukas T{tool}: {value}",
-    "@printSendNozzleTemperatureForTool": {"placeholders": {"tool": {"type": "int"}, "value": {"type": "String"}}},
+    "@printSendNozzleTemperatureForTool": {
+        "placeholders": {
+            "tool": {
+                "type": "int"
+            },
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "printSendBedTemperature": "Bed .{value}",
-    "@printSendBedTemperature": {"placeholders": {"value": {"type": "String"}}},
+    "@printSendBedTemperature": {
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "openTestAnnouncementTitle": "Naujienos",
     "openTestAnnouncementRemindersTitle": "Priminimai",
     "openTestAnnouncementRemindersBody": "Tyli priminimai apie stebimus dizainerius, mėgstamų modelių kainų kritimą, išsaugotas paieškas, konkursų terminus ir jūsų pjovimo limitą. Išjungti galite nustatymuose.",
@@ -4400,9 +4427,21 @@
     "testerProgramJoinSignInRequired": "Prisijunkite, kad galėtumėte dalyvauti testerių programoje ir matyti likusias dienas.",
     "testerProgramActiveTitle": "Tester Pro aktyvus",
     "testerProgramEndsOn": "Baigiasi {date}",
-    "@testerProgramEndsOn": {"placeholders": {"date": {"type": "String"}}},
+    "@testerProgramEndsOn": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
     "testerProgramMonthlyCeiling": "Mėnesio riba yra {max} dienų.",
-    "@testerProgramMonthlyCeiling": {"placeholders": {"max": {"type": "int"}}},
+    "@testerProgramMonthlyCeiling": {
+        "placeholders": {
+            "max": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramMonthlyExhausted": "Šio mėnesio atlygio dienos išnaudotos.",
     "testerProgramHowRewardsWork": "Kiekvienas patvirtintas pranešimas duoda dienų: kritinis +10, įprastas +5, neveikiantis +2. Kai dienos baigiasi, programa savaime nesitęsia.",
     "testerProgramSendReport": "Siųsti pranešimą",
@@ -4421,15 +4460,33 @@
     "communityPrinterImportProfileTooltip": "Importuokite ir išbandykite JSON tvarkyklės profilį iš failo",
     "communityPrinterImportDialogTitle": "Profilio importavimas ir patvirtinimas",
     "communityPrinterImportSuccess": "Profilis „{name}“ sėkmingai patikrintas ir įdiegtas.",
-    "@communityPrinterImportSuccess": {"placeholders": {"name": {"type": "String"}}},
+    "@communityPrinterImportSuccess": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "communityPrinterImportInvalidJson": "Pasirinktame faile yra netinkamas JSON.",
     "communityPrinterImportMissingIdentity": "Profilyje trūksta būtinų laukų (id, pavadinimas arba schemos versija).",
     "communityPrinterTestConnection": "Bandomasis ryšys",
     "communityPrinterTestingConnection": "Bandomas ryšys…",
     "communityPrinterTestSuccess": "Spausdintuvas sėkmingai atsakė ({latency} ms).",
-    "@communityPrinterTestSuccess": {"placeholders": {"latency": {"type": "int"}}},
+    "@communityPrinterTestSuccess": {
+        "placeholders": {
+            "latency": {
+                "type": "int"
+            }
+        }
+    },
     "communityPrinterTestFailed": "Nepavyko prisijungti prie spausdintuvo: {error}",
-    "@communityPrinterTestFailed": {"placeholders": {"error": {"type": "String"}}},
+    "@communityPrinterTestFailed": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
     "communityPrinterSafeModeNotice": "Aktyvus saugusis režimas: nepatvirtinti bendruomenės profiliai veikia tik įkėlimo režimu.",
     "communityPrinterInstallAndActivate": "Įdiegti ir suaktyvinti",
     "authNoInternetConnection": "You are not connected to any network. Please check your internet connection and try again.",
@@ -4476,7 +4533,13 @@
     "archiveMatcherUnmatched": "Neprilygstamas",
     "archiveMatcherApproveAll": "Patvirtinti ir išsaugoti atitikmenis",
     "archiveMatcherSuccess": "{count} modeliai sėkmingai susieti su produktais.",
-    "@archiveMatcherSuccess": {"placeholders": {"count": {"type": "int"}}},
+    "@archiveMatcherSuccess": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
     "archiveMatcherReasonFolderBarcode": "Aplanko brūkšninio kodo atitiktis",
     "archiveMatcherReasonFolderSku": "Aplanko SKU atitiktis",
     "archiveMatcherReasonFileBarcode": "Failo brūkšninio kodo atitiktis",
@@ -4515,11 +4578,44 @@
     "debugTestHubConfirm": "Atkurti",
     "debugTestHubDebugOnly": "Tik derinimo versijose",
     "debugTestHubProgress": "{tested} / {total} išbandyta · {pass} sėkmingai · {fail} nepavyko · {blocked} užblokuota",
-    "@debugTestHubProgress": {"placeholders": {"tested": {"type": "int"}, "total": {"type": "int"}, "pass": {"type": "int"}, "fail": {"type": "int"}, "blocked": {"type": "int"}}},
+    "@debugTestHubProgress": {
+        "placeholders": {
+            "tested": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            },
+            "pass": {
+                "type": "int"
+            },
+            "fail": {
+                "type": "int"
+            },
+            "blocked": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubPercent": "{percent}% atlikta",
-    "@debugTestHubPercent": {"placeholders": {"percent": {"type": "int"}}},
+    "@debugTestHubPercent": {
+        "placeholders": {
+            "percent": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubGroupProgress": "{tested}/{total}",
-    "@debugTestHubGroupProgress": {"placeholders": {"tested": {"type": "int"}, "total": {"type": "int"}}},
+    "@debugTestHubGroupProgress": {
+        "placeholders": {
+            "tested": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubNoMoreUntested": "Visi atvejai įvertinti",
     "debugTestHubExpected": "Laukiama",
     "debugTestHubShortcuts": "Pavaros",
@@ -4656,25 +4752,45 @@
     "editorCmdObjectAutoRotate": "Automatinis pasukimas",
     "editorCmdObjectVolumeType": "Apimtis (beta versija)",
     "couponCodeLabel": "Akcijos arba nuolaidos kodas",
-    "@couponCodeLabel": {"description": "Label for promo or coupon code input"},
+    "@couponCodeLabel": {
+        "description": "Label for promo or coupon code input"
+    },
     "couponCodeHint": "Įveskite kupono kodą",
-    "@couponCodeHint": {"description": "Hint text for coupon code input"},
+    "@couponCodeHint": {
+        "description": "Hint text for coupon code input"
+    },
     "applyCoupon": "Taikyti",
-    "@applyCoupon": {"description": "Button text to apply coupon code"},
+    "@applyCoupon": {
+        "description": "Button text to apply coupon code"
+    },
     "couponAppliedSuccess": "Kuponas pritaikytas",
-    "@couponAppliedSuccess": {"description": "Success message when coupon is applied"},
+    "@couponAppliedSuccess": {
+        "description": "Success message when coupon is applied"
+    },
     "couponInvalid": "Netinkamas arba pasibaigęs kuponas",
-    "@couponInvalid": {"description": "Error message when coupon is invalid"},
+    "@couponInvalid": {
+        "description": "Error message when coupon is invalid"
+    },
     "removeCoupon": "Pašalinti",
-    "@removeCoupon": {"description": "Button to remove applied coupon"},
+    "@removeCoupon": {
+        "description": "Button to remove applied coupon"
+    },
     "referralShareTitle": "Pakvieskite draugų ir gaukite apdovanojimų",
-    "@referralShareTitle": {"description": "Title for referral program sharing card"},
+    "@referralShareTitle": {
+        "description": "Title for referral program sharing card"
+    },
     "referralShareDescription": "Pasidalykite savo nuoroda su kitais kūrėjais. Kai jie prisijungs ir užsiprenumeruos, jūs abu gausite atlygį!",
-    "@referralShareDescription": {"description": "Description of referral rewards"},
+    "@referralShareDescription": {
+        "description": "Description of referral rewards"
+    },
     "copyInviteLink": "Kopijuoti nuorodą",
-    "@copyInviteLink": {"description": "Button to copy personal invite link"},
+    "@copyInviteLink": {
+        "description": "Button to copy personal invite link"
+    },
     "inviteLinkCopied": "Kvietimo nuoroda nukopijuota į iškarpinę!",
-    "@inviteLinkCopied": {"description": "Snackbar message when invite link is copied"},
+    "@inviteLinkCopied": {
+        "description": "Snackbar message when invite link is copied"
+    },
     "editorCmdGroupAddVolumeText": "Pridėti tekstą",
     "editorCmdGroupAddVolumeSvg": "Pridėti SVG",
     "editorSceneEmpty": "Scenoje nėra objektų.",
@@ -4805,7 +4921,13 @@
     "debugTestHubOpenHere": "Atidaryti šiame ekrane (įterptas)",
     "@debugTestHubOpenHere": {},
     "debugTestHubTriggered": "Testas suaktyvintas: {id}",
-    "@debugTestHubTriggered": {"placeholders": {"id": {"type": "String"}}},
+    "@debugTestHubTriggered": {
+        "placeholders": {
+            "id": {
+                "type": "String"
+            }
+        }
+    },
     "founderPassTitle": "Įkūrėjas Lifetime Pass",
     "founderPassSubtitle": "Visą gyvenimą trunkanti VIP prieiga prie visų MakerSpell Pro funkcijų, prioritetų eilės ir įkūrėjo ženklelis",
     "founderPassBadge": "Ribotas 200 vietų",
@@ -4823,19 +4945,514 @@
     "editorCmdCanvasAddPyramid": "Piramidė",
     "editorCmdCanvasAddPrism": "Prizmė",
     "viewerInfoPartName": "Dalies pavadinimas: {name}",
-    "@viewerInfoPartName": {"placeholders": {"name": {"type": "String"}}},
+    "@viewerInfoPartName": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoObjectName": "Objekto pavadinimas: {name}",
-    "@viewerInfoObjectName": {"placeholders": {"name": {"type": "String"}}},
+    "@viewerInfoObjectName": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSize": "Dydis: {size}",
-    "@viewerInfoSize": {"placeholders": {"size": {"type": "String"}}},
+    "@viewerInfoSize": {
+        "placeholders": {
+            "size": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoVolume": "Garsas: {volume}",
-    "@viewerInfoVolume": {"placeholders": {"volume": {"type": "String"}}},
+    "@viewerInfoVolume": {
+        "placeholders": {
+            "volume": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoTriangles": "Trikampiai: {triangles}",
-    "@viewerInfoTriangles": {"placeholders": {"triangles": {"type": "String"}}},
+    "@viewerInfoTriangles": {
+        "placeholders": {
+            "triangles": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSelectedCount": "šiuo metu pasirinktų skaičius: {count}",
-    "@viewerInfoSelectedCount": {"placeholders": {"count": {"type": "String"}}},
+    "@viewerInfoSelectedCount": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSelectedObjects": "Pasirinkta ({count})",
-    "@viewerInfoSelectedObjects": {"placeholders": {"count": {"type": "String"}}},
+    "@viewerInfoSelectedObjects": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
     "viewerToolbarSingleRow": "Vienos eilutės įrankių juosta",
-    "viewerToolbarTwoRows": "Dviejų eilučių įrankių juosta"
+    "viewerToolbarTwoRows": "Dviejų eilučių įrankių juosta",
+    "orderStatusNewOrder": "Nauja tvarka",
+    "@orderStatusNewOrder": {
+        "description": "Status for newly placed store order"
+    },
+    "orderStatusPreparing": "Ruošiamasi",
+    "@orderStatusPreparing": {
+        "description": "Status for store order being picked/prepared"
+    },
+    "orderStatusInvoiced": "Išrašyta sąskaita faktūra",
+    "@orderStatusInvoiced": {
+        "description": "Status for store order that has been invoiced"
+    },
+    "orderStatusShipped": "Tranzitu",
+    "@orderStatusShipped": {
+        "description": "Status for store order handed to courier"
+    },
+    "orderStatusDelivered": "Pristatyta",
+    "@orderStatusDelivered": {
+        "description": "Status for delivered store order"
+    },
+    "orderStatusCancelled": "Atšaukta",
+    "@orderStatusCancelled": {
+        "description": "Status for cancelled store order"
+    },
+    "orderStatusReturned": "Sugrįžo",
+    "@orderStatusReturned": {
+        "description": "Status for returned store order"
+    },
+    "orderStatusOther": "Kita",
+    "@orderStatusOther": {
+        "description": "Status for other store order status"
+    },
+    "shippingLabelButtonShort": "Siuntimo etiketė",
+    "@shippingLabelButtonShort": {
+        "description": "Short label for shipping label button"
+    },
+    "shippingLabelButtonFull": "Spausdinti siuntimo etiketę / lapelį",
+    "@shippingLabelButtonFull": {
+        "description": "Full label for print shipping label button"
+    },
+    "shippingLabelModalTitle": "Siuntimo etiketė ir pakuotės lapelis",
+    "@shippingLabelModalTitle": {
+        "description": "Modal title for shipping label customization"
+    },
+    "shippingLabelOrderSubtitle": "Užsakymas #{orderNumber} • {platform}",
+    "@shippingLabelOrderSubtitle": {
+        "description": "Subtitle showing order number and marketplace platform",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            },
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "shippingLabelBrandLogoSection": "Pristatymo etiketės prekės ženklo logotipas",
+    "@shippingLabelBrandLogoSection": {
+        "description": "Section header for selecting branding logo"
+    },
+    "shippingLabelNoCustomLogo": "Neįkeltas joks tinkintas parduotuvės logotipas",
+    "@shippingLabelNoCustomLogo": {
+        "description": "Label when custom store logo has not been uploaded"
+    },
+    "shippingLabelLogoDimensionHint": "PNG, JPG arba SVG (rekomenduojama: 200 x 50 horizontaliai)",
+    "@shippingLabelLogoDimensionHint": {
+        "description": "Hint for custom logo format and dimensions"
+    },
+    "shippingLabelChangeLogo": "Keisti",
+    "@shippingLabelChangeLogo": {
+        "description": "Button to change custom logo file"
+    },
+    "shippingLabelSelectLogo": "Pasirinkite Logotipas",
+    "@shippingLabelSelectLogo": {
+        "description": "Button to choose custom logo file"
+    },
+    "shippingLabelNoteSection": "Kliento ir kurjerio pastaba (neprivaloma)",
+    "@shippingLabelNoteSection": {
+        "description": "Section title for custom shipping note"
+    },
+    "shippingLabelNoteHint": "pvz. Nemokama dovana pridedamas, trapus 3D spausdinimas...",
+    "@shippingLabelNoteHint": {
+        "description": "Hint text for custom shipping note input"
+    },
+    "shippingLabelInfoBox": "Lengvai perjunkite tarp A4 4 kartų (A6 maišelis) arba 2 kartų (A5 puslapio). Jūsų užrašas spausdinamas ant siuntimo maišelio ir vidinės padėkos kortelės.",
+    "@shippingLabelInfoBox": {
+        "description": "Explanation of A4 fold options and note placement"
+    },
+    "shippingLabelPreparingPrint": "Ruošiamasi...",
+    "@shippingLabelPreparingPrint": {
+        "description": "Progress indicator text when generating shipping label"
+    },
+    "shippingLabelPrintButton": "Spausdinti siuntimo etiketę / Atidaryti PDF",
+    "@shippingLabelPrintButton": {
+        "description": "Button to generate and open shipping label"
+    },
+    "shippingLabelLogoSaved": "Parduotuvės logotipas sėkmingai išsaugotas.",
+    "@shippingLabelLogoSaved": {
+        "description": "Snackbar message when custom logo is saved"
+    },
+    "shippingLabelLogoPickFailed": "Nepavyko pasirinkti logotipo failo: {error}",
+    "@shippingLabelLogoPickFailed": {
+        "description": "Snackbar message when selecting logo fails",
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "shippingLabelPrintSuccess": "Pristatymo etiketė atidaryta spaudinio peržiūroje.",
+    "@shippingLabelPrintSuccess": {
+        "description": "Snackbar message when shipping label opens"
+    },
+    "shippingLabelPrintFailed": "Nepavyko atidaryti siuntimo etiketės. Bandykite dar kartą.",
+    "@shippingLabelPrintFailed": {
+        "description": "Snackbar message when shipping label fails"
+    },
+    "shippingLabelQuickNoteGift": "🎁 Pridedama nemokama dovana.",
+    "@shippingLabelQuickNoteGift": {
+        "description": "Quick note chip for free gift"
+    },
+    "shippingLabelQuickNoteFragile": "⚠️ Trapus 3D spausdinimas – elkitės atsargiai.",
+    "@shippingLabelQuickNoteFragile": {
+        "description": "Quick note chip for fragile item"
+    },
+    "shippingLabelQuickNoteReview": "⭐️ 5 žvaigždučių apžvalga ir atsiliepimai vertinami!",
+    "@shippingLabelQuickNoteReview": {
+        "description": "Quick note chip for asking review"
+    },
+    "shippingLabelQuickNoteCustom3d": "✨ Pasirinktinis 3D dizainas – mėgaukitės spausdinimu.",
+    "@shippingLabelQuickNoteCustom3d": {
+        "description": "Quick note chip for custom 3D model"
+    },
+    "shippingLabelLogoMakerSpellTitle": "MakerSpell 3D Studio",
+    "@shippingLabelLogoMakerSpellTitle": {
+        "description": "Title for MakerSpell official logo preset"
+    },
+    "shippingLabelLogoMakerSpellDesc": "Oficialus MakerSpell 3D Studio vektorinis prekės ženklas",
+    "@shippingLabelLogoMakerSpellDesc": {
+        "description": "Description for MakerSpell official logo preset"
+    },
+    "shippingLabelLogoPrintLabTitle": "3D spausdinimo laboratorija",
+    "@shippingLabelLogoPrintLabTitle": {
+        "description": "Title for 3D Print Lab logo preset"
+    },
+    "shippingLabelLogoPrintLabDesc": "Tikslios gamybos ir 3D dirbtuvių ženklelis",
+    "@shippingLabelLogoPrintLabDesc": {
+        "description": "Description for 3D Print Lab logo preset"
+    },
+    "shippingLabelLogoArtisanTitle": "Amatininkas 3D",
+    "@shippingLabelLogoArtisanTitle": {
+        "description": "Title for Artisan 3D logo preset"
+    },
+    "shippingLabelLogoArtisanDesc": "Boutique dizainas ir rankų darbo 3D spausdinimo ženklelis",
+    "@shippingLabelLogoArtisanDesc": {
+        "description": "Description for Artisan 3D logo preset"
+    },
+    "shippingLabelLogoStoreBadgeTitle": "Parduotuvės ženklelis",
+    "@shippingLabelLogoStoreBadgeTitle": {
+        "description": "Title for dynamic store badge logo preset"
+    },
+    "shippingLabelLogoStoreBadgeDesc": "Patvirtinto pardavėjo ženklelis su jūsų parduotuvės pavadinimu",
+    "@shippingLabelLogoStoreBadgeDesc": {
+        "description": "Description for dynamic store badge logo preset"
+    },
+    "shippingLabelLogoStoreCustomTitle": "Pasirinktinis parduotuvės logotipas",
+    "@shippingLabelLogoStoreCustomTitle": {
+        "description": "Title for custom store logo preset"
+    },
+    "shippingLabelLogoStoreCustomDesc": "Iš jūsų įrenginio pasirinktas tinkintas logotipo vaizdas",
+    "@shippingLabelLogoStoreCustomDesc": {
+        "description": "Description for custom store logo preset"
+    },
+    "shippingLabelLogoNoneTitle": "Nėra logotipo (paprastas)",
+    "@shippingLabelLogoNoneTitle": {
+        "description": "Title for plain text typography without logo preset"
+    },
+    "shippingLabelLogoNoneDesc": "Parduotuvės pavadinimo tipografija be logotipo grafikos",
+    "@shippingLabelLogoNoneDesc": {
+        "description": "Description for plain text typography without logo preset"
+    },
+    "orderDetailMarkAsPicking": "Pradėti apdorojimą (pasirinkite)",
+    "@orderDetailMarkAsPicking": {
+        "description": "Action button to mark order as picking/processing"
+    },
+    "orderDetailConfirmPickingTitle": "Apdoroti užsakymą",
+    "@orderDetailConfirmPickingTitle": {
+        "description": "Title for confirmation dialog when processing order"
+    },
+    "orderDetailConfirmPickingMessage": "Ar norite perkelti užsakymą #{orderNumber} į paruošimo etapą?",
+    "@orderDetailConfirmPickingMessage": {
+        "description": "Message for confirmation dialog when processing order",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailConfirmPickingAction": "Taip, pradėti apdorojimą",
+    "@orderDetailConfirmPickingAction": {
+        "description": "Confirm button label in order processing dialog"
+    },
+    "orderDetailPickingSuccess": "Užsakymas perkeltas į paruošimo etapą.",
+    "@orderDetailPickingSuccess": {
+        "description": "Snackbar message when order status changes to picking"
+    },
+    "orderDetailPickingFailed": "Nepavyko atnaujinti užsakymo per API. Jį galite užpildyti pardavėjo skydelyje.",
+    "@orderDetailPickingFailed": {
+        "description": "Snackbar message when order processing API call fails"
+    },
+    "orderDetailOpenPanel": "Atidarykite skydelį",
+    "@orderDetailOpenPanel": {
+        "description": "Snackbar action button to open seller panel"
+    },
+    "orderDetailTrackingCopied": "Sekimo numeris nukopijuotas",
+    "@orderDetailTrackingCopied": {
+        "description": "Snackbar notification when tracking number is copied to clipboard"
+    },
+    "orderDetailPlatformOrder": "{platform} užsakymas",
+    "@orderDetailPlatformOrder": {
+        "description": "Header title displaying platform name and order",
+        "placeholders": {
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailOrderNumber": "Užsakymo Nr.: #{orderNumber}",
+    "@orderDetailOrderNumber": {
+        "description": "Order number prefix and value",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailCustomerLabel": "Klientas:",
+    "@orderDetailCustomerLabel": {
+        "description": "Label prefix for customer name"
+    },
+    "orderDetailLocationLabel": "Vieta:",
+    "@orderDetailLocationLabel": {
+        "description": "Label prefix for customer location/address"
+    },
+    "orderDetailCargoLabel": "Vežėjas:",
+    "@orderDetailCargoLabel": {
+        "description": "Label prefix for shipping cargo carrier"
+    },
+    "orderDetailTrackingPrefix": "Stebėjimas: {trackingNumber}",
+    "@orderDetailTrackingPrefix": {
+        "description": "Prefix for tracking number clickable text",
+        "placeholders": {
+            "trackingNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailOrderedItemsCount": "Užsakytos prekės ({count} vnt.)",
+    "@orderDetailOrderedItemsCount": {
+        "description": "Section header for ordered product lines",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "orderDetailBarcodeSku": "Brūkšninis kodas / SKU: {code}",
+    "@orderDetailBarcodeSku": {
+        "description": "Barcode or SKU subtitle under ordered product",
+        "placeholders": {
+            "code": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailViewOnPlatform": "Peržiūrėkite užsakymą {platform}",
+    "@orderDetailViewOnPlatform": {
+        "description": "Button to view order on marketplace partner panel",
+        "placeholders": {
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "storeOrdersScreenTitle": "Parduotuvių užsakymai",
+    "@storeOrdersScreenTitle": {
+        "description": "Title of store orders management screen"
+    },
+    "storeOrdersPartnerPanelButton": "Pardavėjo skydelis",
+    "@storeOrdersPartnerPanelButton": {
+        "description": "Button in app bar to open seller panel"
+    },
+    "storeOrdersAllStores": "Visos parduotuvės",
+    "@storeOrdersAllStores": {
+        "description": "Filter chip for all store channels"
+    },
+    "storeOrdersAllStatuses": "Visos būsenos",
+    "@storeOrdersAllStatuses": {
+        "description": "Filter chip for all order statuses"
+    },
+    "storeOrdersCountListing": "{count} užsakymai išvardyti",
+    "@storeOrdersCountListing": {
+        "description": "Summary bar showing count of listed orders",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersOnlyNewBadge": "Tik nauji užsakymai",
+    "@storeOrdersOnlyNewBadge": {
+        "description": "Badge indicating only new orders are filtered"
+    },
+    "storeOrdersTotalAmount": "Iš viso: {amount}",
+    "@storeOrdersTotalAmount": {
+        "description": "Summary bar showing total currency amount",
+        "placeholders": {
+            "amount": {
+                "type": "String"
+            }
+        }
+    },
+    "storeOrdersNoNewOrdersTitle": "Nėra laukiančių naujų užsakymų 🎉",
+    "@storeOrdersNoNewOrdersTitle": {
+        "description": "Empty state title when there are no new orders"
+    },
+    "storeOrdersNoMatchingOrdersTitle": "Nėra užsakymų, atitinkančių dabartinius filtrus",
+    "@storeOrdersNoMatchingOrdersTitle": {
+        "description": "Empty state title when filter matches nothing"
+    },
+    "storeOrdersNoOrdersYetTitle": "Parduotuvės užsakymų dar nėra",
+    "@storeOrdersNoOrdersYetTitle": {
+        "description": "Empty state title when no orders have ever been received"
+    },
+    "storeOrdersShowAllButton": "Rodyti visus užsakymus",
+    "@storeOrdersShowAllButton": {
+        "description": "Button to reset filters and view all orders"
+    },
+    "storeOrdersMoreItems": "(+ {count} daugiau elementų)",
+    "@storeOrdersMoreItems": {
+        "description": "Indicator for additional items in order card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersItemCount": "{count} vnt",
+    "@storeOrdersItemCount": {
+        "description": "Quantity count in order card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersSearchHint": "Ieškokite užsakymo Nr, kliento ar produkto...",
+    "@storeOrdersSearchHint": {
+        "description": "Search textfield placeholder in store orders"
+    },
+    "storeOrdersEmptyFilterHint": "Išvalykite filtrus, kad peržiūrėtumėte visus užsakymus.",
+    "@storeOrdersEmptyFilterHint": {
+        "description": "Empty state hint when filters match nothing"
+    },
+    "storeOrdersEmptyNoOrdersHint": "Nauji Trendyol ir kitų kanalų užsakymai čia bus rodomi automatiškai.",
+    "@storeOrdersEmptyNoOrdersHint": {
+        "description": "Empty state hint when no orders exist"
+    },
+    "storeOrdersEmptyAllPastHint": "Norėdami peržiūrėti ankstesnių užsakymų istoriją, pasirinkite „Visos būsenos“.",
+    "@storeOrdersEmptyAllPastHint": {
+        "description": "Empty state hint explaining how to see past orders"
+    },
+    "viewerMeasureSelection1": "Selection 1",
+    "viewerMeasureSelection2": "Selection 2",
+    "viewerMeasureRestartSelection": "Restart selection",
+    "viewerMeasureDistance": "Distance",
+    "viewerMeasurePoint": "Point",
+    "viewerMeasureEdge": "Edge",
+    "viewerMeasureFace": "Face",
+    "viewerMeasureLength": "Length",
+    "viewerMeasureArea": "Area",
+    "viewerMeasureCopied": "Copied to clipboard",
+    "viewerMeasureWaiting": "Waiting for selection...",
+    "viewerAddModifierTitle": "Pridėti modifikatorių",
+    "@viewerAddModifierTitle": {"description": "Dialog title when a modifier volume is added or activated"},
+    "viewerAddModifierSwitchMessage": "Norėdami redaguoti modifikatoriaus nustatymus, perjunkite į objekto nustatymo režimą.",
+    "@viewerAddModifierSwitchMessage": {"description": "Dialog message explaining why Objects mode is needed for modifier settings"},
+    "viewerSwitchedToObjectsMode": "Perjungtas į objektų režimą, kad būtų galima redaguoti modifikatoriaus nustatymus.",
+    "@viewerSwitchedToObjectsMode": {"description": "SnackBar notice shown when Print Settings automatically switches to Objects mode"},
+    "viewerDontShowAgain": "Daugiau nerodyti",
+    "@viewerDontShowAgain": {"description": "Checkbox label to suppress future modifier notice dialogs"},
+    "objectHierarchyOutside": "Lauke",
+    "@objectHierarchyOutside": {"description": "Hierarchy group header for objects placed outside the print bed bounds"},
+    "shippingLabelRemoveLogo": "Pašalinti logotipą",
+    "@shippingLabelRemoveLogo": {"description": "Tooltip for removing the custom store logo"},
+    "shippingLabelLogoBannerHint": "Atspausdinta siuntos važtaraščio viršuje. Jei praleidžiama, etiketė spausdinama be logotipo.",
+    "@shippingLabelLogoBannerHint": {"description": "Helper text explaining where the custom logo appears on shipping labels"},
+    "shopTokenNeedsReconnectTitle": "{store} sesija baigėsi",
+    "@shopTokenNeedsReconnectTitle": {"description": "Notification title when a marketplace API token or key expires", "placeholders": {"store": {"type": "String"}}},
+    "shopTokenNeedsReconnectBody": "Baigėsi jūsų API sesija arba {store} raktas. Atidarykite „Shop Hub“, kad atnaujintumėte savo kredencialus.",
+    "@shopTokenNeedsReconnectBody": {"description": "Notification body when a marketplace API token or key expires", "placeholders": {"store": {"type": "String"}}},
+    "shopTokenAutoRefreshHint": "Sesija automatiškai atnaujinama",
+    "@shopTokenAutoRefreshHint": {"description": "Short status label indicating client-credentials tokens renew automatically"},
+    "shopInboxTitle": "Klausimai ir grąžinimai",
+    "shopInboxSubtitle": "Atsakykite į klientų klausimus ir peržiūrėkite grąžinimo pretenzijas",
+    "shopInboxQuestionsTab": "Klausimai",
+    "shopInboxReturnsTab": "Grąžina",
+    "shopInboxPendingOnly": "Tik laukiama",
+    "shopInboxAllItems": "Visi",
+    "shopInboxEmptyQuestions": "Klientų klausimų nerasta.",
+    "shopInboxEmptyReturns": "Grąžinimo užklausų nerasta.",
+    "shopInboxAnswerAction": "Atsakymas",
+    "shopInboxAnsweredBadge": "Atsakyta",
+    "shopInboxPendingBadge": "Laukiama",
+    "shopInboxResolvedBadge": "Išspręsta",
+    "shopInboxAnswerDialogTitle": "Atsakykite į kliento klausimą",
+    "shopInboxAnswerHint": "Parašyk savo atsakymą...",
+    "shopInboxAnswerMinLengthHint": "Trendyol reikia mažiausiai 10 simbolių.",
+    "shopInboxAnswerSent": "Atsakymas sėkmingai išsiųstas.",
+    "shopInboxAnswerFailed": "Nepavyko išsiųsti atsakymo. Bandykite dar kartą.",
+    "shopInboxApproveReturnAction": "Patvirtinti grąžinimą",
+    "shopInboxApproveReturnConfirm": "Patvirtinti šią grąžinimo užklausą prekyvietėje?",
+    "shopInboxReturnApproved": "Prašymas grąžinti patvirtintas.",
+    "shopInboxReturnApproveFailed": "Nepavyko patvirtinti grąžinimo užklausos.",
+    "shopInboxOpenSellerPanel": "Atidaryti pardavėjo skydelį",
+    "shopInboxYourAnswerLabel": "Jūsų atsakymas",
+    "shopInboxReasonLabel": "Priežastis",
+    "shopInboxSendAction": "Siųsti",
+    "shopInboxOrderLabel": "Užsakyti",
+    "launchReadinessTitle": "Launch Readiness Checklist",
+    "launchReadinessSubtitle": "Automated technical gates and pre-launch release checks",
+    "launchReadinessRunAuto": "Run Auto Checks",
+    "launchReadinessRunning": "Running automated checks...",
+    "launchReadinessCopyReport": "Copy Report",
+    "launchReadinessReportCopied": "Launch readiness report copied.",
+    "launchReadinessReset": "Reset",
+    "launchReadinessResetTitle": "Reset checklist state?",
+    "launchReadinessResetBody": "This clears all manual pass/fail marks and comments.",
+    "launchReadinessFilterAll": "All",
+    "launchReadinessFilterFailed": "Failed",
+    "launchReadinessFilterUntested": "Untested",
+    "launchReadinessFilterPassed": "Passed",
+    "launchReadinessFilterManual": "Manual",
+    "launchReadinessStatusPass": "Pass",
+    "launchReadinessStatusFail": "Fail",
+    "launchReadinessStatusBlocked": "Blocked",
+    "launchReadinessStatusUntested": "Untested",
+    "launchReadinessReasonLabel": "Reason",
+    "launchReadinessCommentLabel": "Comment",
+    "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
+    "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
+    "launchReadinessAutoBadge": "AUTO",
+    "launchReadinessManualBadge": "MANUAL"
 }

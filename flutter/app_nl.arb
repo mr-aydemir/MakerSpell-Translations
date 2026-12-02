@@ -4362,18 +4362,45 @@
     "viewerAllPlatesSliced": "Alle platen gesneden · totaal %1 g.",
     "betaProOpenTestActive": "De Pro-toegang is actief zolang de open test loopt.",
     "betaProCampaignEndsOn": "De open test eindigt op {date}",
-    "@betaProCampaignEndsOn": {"placeholders": {"date": {"type": "String"}}},
+    "@betaProCampaignEndsOn": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
     "betaProNotAPurchase": "Dit is testtoegang, geen gekocht abonnement.",
     "copyLink": "Kopieer link",
     "linkCopied": "Link gekopieerd",
     "printerControlTimelapseReady": "Timelapse video is klaar. Het wordt opgeslagen op de printer.",
     "printerControlTimelapseRecording": "Opname timelapse",
     "printSendNozzleTemperature": "Spiegel: {value}",
-    "@printSendNozzleTemperature": {"placeholders": {"value": {"type": "String"}}},
+    "@printSendNozzleTemperature": {
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "printSendNozzleTemperatureForTool": "Nozzle T{tool}: {value}",
-    "@printSendNozzleTemperatureForTool": {"placeholders": {"tool": {"type": "int"}, "value": {"type": "String"}}},
+    "@printSendNozzleTemperatureForTool": {
+        "placeholders": {
+            "tool": {
+                "type": "int"
+            },
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "printSendBedTemperature": "Bed: {value}",
-    "@printSendBedTemperature": {"placeholders": {"value": {"type": "String"}}},
+    "@printSendBedTemperature": {
+        "placeholders": {
+            "value": {
+                "type": "String"
+            }
+        }
+    },
     "openTestAnnouncementTitle": "Nieuw",
     "openTestAnnouncementRemindersTitle": "Herinneringen",
     "openTestAnnouncementRemindersBody": "Rustige herinneringen over ontwerpers die je volgt, prijsdalingen van favorieten, opgeslagen zoekopdrachten, contest-deadlines en je slicing-tegoed. Je kunt ze uitzetten in Instellingen.",
@@ -4390,33 +4417,81 @@
     "testerProgramJoin": "Tester worden",
     "testerProgramJoining": "Aanmelden…",
     "testerProgramJoinSuccess": "{days, plural, =1{1 dag toegevoegd.} other{{days} dagen toegevoegd.}}",
-    "@testerProgramJoinSuccess": {"placeholders": {"days": {"type": "int"}}},
+    "@testerProgramJoinSuccess": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramJoinAlreadyEnrolled": "Dit account zit al in het testerprogramma. Dagen worden alleen toegevoegd voor gevalideerde meldingen.",
     "testerProgramJoinFailed": "De server was niet bereikbaar, er is niets toegevoegd. Controleer je verbinding en probeer het opnieuw.",
     "testerProgramJoinSignInRequired": "Meld je aan om mee te doen aan het testerprogramma en je resterende dagen te zien.",
     "testerProgramActiveTitle": "Tester Pro is actief",
     "testerProgramDaysLeft": "{days, plural, =1{Nog 1 dag} other{Nog {days} dagen}}",
-    "@testerProgramDaysLeft": {"placeholders": {"days": {"type": "int"}}},
+    "@testerProgramDaysLeft": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramEndsOn": "Eindigt op {date}",
-    "@testerProgramEndsOn": {"placeholders": {"date": {"type": "String"}}},
+    "@testerProgramEndsOn": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
     "testerProgramMonthlyRemaining": "{days, plural, =1{Nog 1 beloningsdag deze maand} other{Nog {days} beloningsdagen deze maand}}",
-    "@testerProgramMonthlyRemaining": {"placeholders": {"days": {"type": "int"}}},
+    "@testerProgramMonthlyRemaining": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramMonthlyCeiling": "De maandlimiet is {max} dagen.",
-    "@testerProgramMonthlyCeiling": {"placeholders": {"max": {"type": "int"}}},
+    "@testerProgramMonthlyCeiling": {
+        "placeholders": {
+            "max": {
+                "type": "int"
+            }
+        }
+    },
     "testerProgramMonthlyExhausted": "De beloningsdagen van deze maand zijn op.",
     "testerProgramHowRewardsWork": "Elke gevalideerde melding levert dagen op: kritiek +10, normaal +5, niet werkend +2. Als de dagen op zijn, loopt het programma niet vanzelf door.",
     "testerProgramSendReport": "Melding versturen",
     "testerProgramEndedTitle": "De Tester Pro-dagen zijn op",
     "testerProgramEndedBody": "Je testerdagen zijn op. Een gevalideerde melding voegt weer dagen toe.",
     "testerRewardGranted": "{days, plural, =1{Gevalideerd — +1 dag} other{Gevalideerd — +{days} dagen}}",
-    "@testerRewardGranted": {"placeholders": {"days": {"type": "int"}}},
+    "@testerRewardGranted": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "testerRewardInReview": "Wordt beoordeeld",
     "testerRewardNotGranted": "Geen beloning",
     "retentionTesterExpiryTitle": "Tester Pro eindigt binnenkort",
     "retentionTesterExpiryBody": "{days, plural, =1{Tester Pro eindigt binnen 1 dag.} other{Tester Pro eindigt binnen {days} dagen.}}",
-    "@retentionTesterExpiryBody": {"placeholders": {"days": {"type": "int"}}},
+    "@retentionTesterExpiryBody": {
+        "placeholders": {
+            "days": {
+                "type": "int"
+            }
+        }
+    },
     "retentionTesterExpiryAction": "{reward, plural, =1{Stuur een melding en verdien 1 dag extra.} other{Stuur een melding en verdien tot {reward} dagen extra.}}",
-    "@retentionTesterExpiryAction": {"placeholders": {"reward": {"type": "int"}}},
+    "@retentionTesterExpiryAction": {
+        "placeholders": {
+            "reward": {
+                "type": "int"
+            }
+        }
+    },
     "openTestAnnouncementTesterTitle": "Pro tijdens de open test",
     "openTestAnnouncementTesterBody": "Tijdens de open test wordt Pro alleen aan accounts in het testerprogramma gegeven. Doe mee, krijg je eerste dagen en verleng ze wanneer je meldingen worden gevalideerd.",
     "openTestAnnouncementTesterActiveBody": "Je testerdagen worden verlengd zodra een van je meldingen wordt gevalideerd.",
@@ -4427,15 +4502,33 @@
     "communityPrinterImportProfileTooltip": "Importeer en test een JSON-stuurprogrammaprofiel uit een bestand",
     "communityPrinterImportDialogTitle": "Profielimport en -verificatie",
     "communityPrinterImportSuccess": "Profiel “{name}” succesvol geverifieerd en geïnstalleerd.",
-    "@communityPrinterImportSuccess": {"placeholders": {"name": {"type": "String"}}},
+    "@communityPrinterImportSuccess": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "communityPrinterImportInvalidJson": "Het geselecteerde bestand bevat ongeldige JSON.",
     "communityPrinterImportMissingIdentity": "Er ontbreken verplichte velden in het profiel (id, naam of schemaVersion).",
     "communityPrinterTestConnection": "Verbinding testen",
     "communityPrinterTestingConnection": "Verbinding testen…",
     "communityPrinterTestSuccess": "Printer heeft succesvol gereageerd ({latency} ms).",
-    "@communityPrinterTestSuccess": {"placeholders": {"latency": {"type": "int"}}},
+    "@communityPrinterTestSuccess": {
+        "placeholders": {
+            "latency": {
+                "type": "int"
+            }
+        }
+    },
     "communityPrinterTestFailed": "Kan geen verbinding maken met printer: {error}",
-    "@communityPrinterTestFailed": {"placeholders": {"error": {"type": "String"}}},
+    "@communityPrinterTestFailed": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
     "communityPrinterSafeModeNotice": "Veilige modus actief: niet-geverifieerde communityprofielen worden uitgevoerd in de modus Alleen uploaden.",
     "communityPrinterInstallAndActivate": "Installeren en activeren",
     "authNoInternetConnection": "You are not connected to any network. Please check your internet connection and try again.",
@@ -4482,7 +4575,13 @@
     "archiveMatcherUnmatched": "Ongeëvenaard",
     "archiveMatcherApproveAll": "Matches goedkeuren en opslaan",
     "archiveMatcherSuccess": "{count}-modellen met succes aan producten gekoppeld.",
-    "@archiveMatcherSuccess": {"placeholders": {"count": {"type": "int"}}},
+    "@archiveMatcherSuccess": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
     "archiveMatcherReasonFolderBarcode": "Map Barcode Match",
     "archiveMatcherReasonFolderSku": "Map-SKU-overeenkomst",
     "archiveMatcherReasonFileBarcode": "Bestand Barcode Match",
@@ -4521,11 +4620,44 @@
     "debugTestHubConfirm": "Resetteren",
     "debugTestHubDebugOnly": "Alleen beschikbaar in debug-versies",
     "debugTestHubProgress": "{tested} / {total} getest · {pass} geslaagd · {fail} mislukt · {blocked} geblokkeerd",
-    "@debugTestHubProgress": {"placeholders": {"tested": {"type": "int"}, "total": {"type": "int"}, "pass": {"type": "int"}, "fail": {"type": "int"}, "blocked": {"type": "int"}}},
+    "@debugTestHubProgress": {
+        "placeholders": {
+            "tested": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            },
+            "pass": {
+                "type": "int"
+            },
+            "fail": {
+                "type": "int"
+            },
+            "blocked": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubPercent": "{percent}% voltooid",
-    "@debugTestHubPercent": {"placeholders": {"percent": {"type": "int"}}},
+    "@debugTestHubPercent": {
+        "placeholders": {
+            "percent": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubGroupProgress": "{tested}/{total}",
-    "@debugTestHubGroupProgress": {"placeholders": {"tested": {"type": "int"}, "total": {"type": "int"}}},
+    "@debugTestHubGroupProgress": {
+        "placeholders": {
+            "tested": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
     "debugTestHubNoMoreUntested": "Elk geval heeft een oordeel",
     "debugTestHubExpected": "Verwacht",
     "debugTestHubShortcuts": "Sneltoetsen",
@@ -4662,25 +4794,45 @@
     "editorCmdObjectAutoRotate": "Automatisch roteren",
     "editorCmdObjectVolumeType": "Volume (bèta)",
     "couponCodeLabel": "Promo- of kortingscode",
-    "@couponCodeLabel": {"description": "Label for promo or coupon code input"},
+    "@couponCodeLabel": {
+        "description": "Label for promo or coupon code input"
+    },
     "couponCodeHint": "Voer couponcode in",
-    "@couponCodeHint": {"description": "Hint text for coupon code input"},
+    "@couponCodeHint": {
+        "description": "Hint text for coupon code input"
+    },
     "applyCoupon": "Toepassen",
-    "@applyCoupon": {"description": "Button text to apply coupon code"},
+    "@applyCoupon": {
+        "description": "Button text to apply coupon code"
+    },
     "couponAppliedSuccess": "Coupon toegepast",
-    "@couponAppliedSuccess": {"description": "Success message when coupon is applied"},
+    "@couponAppliedSuccess": {
+        "description": "Success message when coupon is applied"
+    },
     "couponInvalid": "Ongeldige of verlopen kortingsbon",
-    "@couponInvalid": {"description": "Error message when coupon is invalid"},
+    "@couponInvalid": {
+        "description": "Error message when coupon is invalid"
+    },
     "removeCoupon": "Verwijderen",
-    "@removeCoupon": {"description": "Button to remove applied coupon"},
+    "@removeCoupon": {
+        "description": "Button to remove applied coupon"
+    },
     "referralShareTitle": "Nodig vrienden uit en verdien beloningen",
-    "@referralShareTitle": {"description": "Title for referral program sharing card"},
+    "@referralShareTitle": {
+        "description": "Title for referral program sharing card"
+    },
     "referralShareDescription": "Deel jouw link met collega-makers. Als ze lid worden en zich abonneren, worden jullie allebei beloond!",
-    "@referralShareDescription": {"description": "Description of referral rewards"},
+    "@referralShareDescription": {
+        "description": "Description of referral rewards"
+    },
     "copyInviteLink": "Kopieer link",
-    "@copyInviteLink": {"description": "Button to copy personal invite link"},
+    "@copyInviteLink": {
+        "description": "Button to copy personal invite link"
+    },
     "inviteLinkCopied": "Uitnodigingslink gekopieerd naar klembord!",
-    "@inviteLinkCopied": {"description": "Snackbar message when invite link is copied"},
+    "@inviteLinkCopied": {
+        "description": "Snackbar message when invite link is copied"
+    },
     "editorCmdGroupAddVolumeText": "Tekst toevoegen",
     "editorCmdGroupAddVolumeSvg": "SVG toevoegen",
     "editorSceneEmpty": "Er is geen object in de scène.",
@@ -4811,7 +4963,13 @@
     "debugTestHubOpenHere": "Openen op dit scherm (ingebed)",
     "@debugTestHubOpenHere": {},
     "debugTestHubTriggered": "Test geactiveerd: {id}",
-    "@debugTestHubTriggered": {"placeholders": {"id": {"type": "String"}}},
+    "@debugTestHubTriggered": {
+        "placeholders": {
+            "id": {
+                "type": "String"
+            }
+        }
+    },
     "founderPassTitle": "Oprichter Lifetime Pass",
     "founderPassSubtitle": "Levenslange VIP-toegang tot alle MakerSpell Pro-functies, prioriteitswachtrij en Founder-badge",
     "founderPassBadge": "Beperkt aantal van 200 slots",
@@ -4829,19 +4987,514 @@
     "editorCmdCanvasAddPyramid": "Piramide",
     "editorCmdCanvasAddPrism": "Prisma",
     "viewerInfoPartName": "Onderdeelnaam: {name}",
-    "@viewerInfoPartName": {"placeholders": {"name": {"type": "String"}}},
+    "@viewerInfoPartName": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoObjectName": "Objectnaam: {name}",
-    "@viewerInfoObjectName": {"placeholders": {"name": {"type": "String"}}},
+    "@viewerInfoObjectName": {
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSize": "Maat: {size}",
-    "@viewerInfoSize": {"placeholders": {"size": {"type": "String"}}},
+    "@viewerInfoSize": {
+        "placeholders": {
+            "size": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoVolume": "Volume: {volume}",
-    "@viewerInfoVolume": {"placeholders": {"volume": {"type": "String"}}},
+    "@viewerInfoVolume": {
+        "placeholders": {
+            "volume": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoTriangles": "Driehoeken: {triangles}",
-    "@viewerInfoTriangles": {"placeholders": {"triangles": {"type": "String"}}},
+    "@viewerInfoTriangles": {
+        "placeholders": {
+            "triangles": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSelectedCount": "aantal momenteel geselecteerd: {count}",
-    "@viewerInfoSelectedCount": {"placeholders": {"count": {"type": "String"}}},
+    "@viewerInfoSelectedCount": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
     "viewerInfoSelectedObjects": "Geselecteerd ({count})",
-    "@viewerInfoSelectedObjects": {"placeholders": {"count": {"type": "String"}}},
+    "@viewerInfoSelectedObjects": {
+        "placeholders": {
+            "count": {
+                "type": "String"
+            }
+        }
+    },
     "viewerToolbarSingleRow": "Werkbalk met één rij",
-    "viewerToolbarTwoRows": "Werkbalk met twee rijen"
+    "viewerToolbarTwoRows": "Werkbalk met twee rijen",
+    "orderStatusNewOrder": "Nieuwe bestelling",
+    "@orderStatusNewOrder": {
+        "description": "Status for newly placed store order"
+    },
+    "orderStatusPreparing": "Voorbereiden",
+    "@orderStatusPreparing": {
+        "description": "Status for store order being picked/prepared"
+    },
+    "orderStatusInvoiced": "Gefactureerd",
+    "@orderStatusInvoiced": {
+        "description": "Status for store order that has been invoiced"
+    },
+    "orderStatusShipped": "Onderweg",
+    "@orderStatusShipped": {
+        "description": "Status for store order handed to courier"
+    },
+    "orderStatusDelivered": "Afgeleverd",
+    "@orderStatusDelivered": {
+        "description": "Status for delivered store order"
+    },
+    "orderStatusCancelled": "Geannuleerd",
+    "@orderStatusCancelled": {
+        "description": "Status for cancelled store order"
+    },
+    "orderStatusReturned": "Teruggegeven",
+    "@orderStatusReturned": {
+        "description": "Status for returned store order"
+    },
+    "orderStatusOther": "Ander",
+    "@orderStatusOther": {
+        "description": "Status for other store order status"
+    },
+    "shippingLabelButtonShort": "Verzendlabel",
+    "@shippingLabelButtonShort": {
+        "description": "Short label for shipping label button"
+    },
+    "shippingLabelButtonFull": "Verzendlabel/slip afdrukken",
+    "@shippingLabelButtonFull": {
+        "description": "Full label for print shipping label button"
+    },
+    "shippingLabelModalTitle": "Verzendlabel en pakbon",
+    "@shippingLabelModalTitle": {
+        "description": "Modal title for shipping label customization"
+    },
+    "shippingLabelOrderSubtitle": "Bestelnummer{orderNumber} • {platform}",
+    "@shippingLabelOrderSubtitle": {
+        "description": "Subtitle showing order number and marketplace platform",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            },
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "shippingLabelBrandLogoSection": "Verzendlabel Merklogo",
+    "@shippingLabelBrandLogoSection": {
+        "description": "Section header for selecting branding logo"
+    },
+    "shippingLabelNoCustomLogo": "Er is geen aangepast winkellogo geüpload",
+    "@shippingLabelNoCustomLogo": {
+        "description": "Label when custom store logo has not been uploaded"
+    },
+    "shippingLabelLogoDimensionHint": "PNG, JPG of SVG (aanbevolen: 200x50 horizontaal)",
+    "@shippingLabelLogoDimensionHint": {
+        "description": "Hint for custom logo format and dimensions"
+    },
+    "shippingLabelChangeLogo": "Wijziging",
+    "@shippingLabelChangeLogo": {
+        "description": "Button to change custom logo file"
+    },
+    "shippingLabelSelectLogo": "Kies Logo",
+    "@shippingLabelSelectLogo": {
+        "description": "Button to choose custom logo file"
+    },
+    "shippingLabelNoteSection": "Klant- en koeriersnotitie (optioneel)",
+    "@shippingLabelNoteSection": {
+        "description": "Section title for custom shipping note"
+    },
+    "shippingLabelNoteHint": "bijv. Gratis geschenk bijgevoegd, fragiele 3D-print...",
+    "@shippingLabelNoteHint": {
+        "description": "Hint text for custom shipping note input"
+    },
+    "shippingLabelInfoBox": "Schakel eenvoudig tussen A4 4-vouw (A6-etui) of 2-vouw (A5 halve pagina). Je briefje wordt zowel op het verzendzakje als op de binnenste bedankkaart afgedrukt.",
+    "@shippingLabelInfoBox": {
+        "description": "Explanation of A4 fold options and note placement"
+    },
+    "shippingLabelPreparingPrint": "Voorbereiden...",
+    "@shippingLabelPreparingPrint": {
+        "description": "Progress indicator text when generating shipping label"
+    },
+    "shippingLabelPrintButton": "Verzendlabel afdrukken / PDF openen",
+    "@shippingLabelPrintButton": {
+        "description": "Button to generate and open shipping label"
+    },
+    "shippingLabelLogoSaved": "Winkellogo succesvol opgeslagen.",
+    "@shippingLabelLogoSaved": {
+        "description": "Snackbar message when custom logo is saved"
+    },
+    "shippingLabelLogoPickFailed": "Kan logobestand niet selecteren: {error}",
+    "@shippingLabelLogoPickFailed": {
+        "description": "Snackbar message when selecting logo fails",
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "shippingLabelPrintSuccess": "Verzendlabel geopend in afdrukvoorbeeld.",
+    "@shippingLabelPrintSuccess": {
+        "description": "Snackbar message when shipping label opens"
+    },
+    "shippingLabelPrintFailed": "Kan het verzendlabel niet openen. Probeer het opnieuw.",
+    "@shippingLabelPrintFailed": {
+        "description": "Snackbar message when shipping label fails"
+    },
+    "shippingLabelQuickNoteGift": "🎁Gratis cadeau bijgevoegd.",
+    "@shippingLabelQuickNoteGift": {
+        "description": "Quick note chip for free gift"
+    },
+    "shippingLabelQuickNoteFragile": "⚠️ Breekbare 3D-print — Wees voorzichtig.",
+    "@shippingLabelQuickNoteFragile": {
+        "description": "Quick note chip for fragile item"
+    },
+    "shippingLabelQuickNoteReview": "⭐️ 5-sterrenrecensie en feedback gewaardeerd!",
+    "@shippingLabelQuickNoteReview": {
+        "description": "Quick note chip for asking review"
+    },
+    "shippingLabelQuickNoteCustom3d": "✨ Aangepast 3D-ontwerp — Geniet van uw afdruk.",
+    "@shippingLabelQuickNoteCustom3d": {
+        "description": "Quick note chip for custom 3D model"
+    },
+    "shippingLabelLogoMakerSpellTitle": "MakerSpell 3D Studio",
+    "@shippingLabelLogoMakerSpellTitle": {
+        "description": "Title for MakerSpell official logo preset"
+    },
+    "shippingLabelLogoMakerSpellDesc": "Officiële MakerSpell 3D Studio-vectorbranding",
+    "@shippingLabelLogoMakerSpellDesc": {
+        "description": "Description for MakerSpell official logo preset"
+    },
+    "shippingLabelLogoPrintLabTitle": "3D-printlaboratorium",
+    "@shippingLabelLogoPrintLabTitle": {
+        "description": "Title for 3D Print Lab logo preset"
+    },
+    "shippingLabelLogoPrintLabDesc": "Precisieproductie en 3D-werkplaatsbadge",
+    "@shippingLabelLogoPrintLabDesc": {
+        "description": "Description for 3D Print Lab logo preset"
+    },
+    "shippingLabelLogoArtisanTitle": "Ambachtelijk 3D",
+    "@shippingLabelLogoArtisanTitle": {
+        "description": "Title for Artisan 3D logo preset"
+    },
+    "shippingLabelLogoArtisanDesc": "Boetiekontwerp en handgemaakte 3D-geprinte badge",
+    "@shippingLabelLogoArtisanDesc": {
+        "description": "Description for Artisan 3D logo preset"
+    },
+    "shippingLabelLogoStoreBadgeTitle": "Winkelbadge",
+    "@shippingLabelLogoStoreBadgeTitle": {
+        "description": "Title for dynamic store badge logo preset"
+    },
+    "shippingLabelLogoStoreBadgeDesc": "Geverifieerde verkopersbadge met uw winkelnaam",
+    "@shippingLabelLogoStoreBadgeDesc": {
+        "description": "Description for dynamic store badge logo preset"
+    },
+    "shippingLabelLogoStoreCustomTitle": "Aangepast winkellogo",
+    "@shippingLabelLogoStoreCustomTitle": {
+        "description": "Title for custom store logo preset"
+    },
+    "shippingLabelLogoStoreCustomDesc": "Aangepaste logoafbeelding geselecteerd op uw apparaat",
+    "@shippingLabelLogoStoreCustomDesc": {
+        "description": "Description for custom store logo preset"
+    },
+    "shippingLabelLogoNoneTitle": "Geen logo (gewoon)",
+    "@shippingLabelLogoNoneTitle": {
+        "description": "Title for plain text typography without logo preset"
+    },
+    "shippingLabelLogoNoneDesc": "Winkelnaamtypografie zonder logo-afbeelding",
+    "@shippingLabelLogoNoneDesc": {
+        "description": "Description for plain text typography without logo preset"
+    },
+    "orderDetailMarkAsPicking": "Verwerking starten (picken)",
+    "@orderDetailMarkAsPicking": {
+        "description": "Action button to mark order as picking/processing"
+    },
+    "orderDetailConfirmPickingTitle": "Bestelling verwerken",
+    "@orderDetailConfirmPickingTitle": {
+        "description": "Title for confirmation dialog when processing order"
+    },
+    "orderDetailConfirmPickingMessage": "Wilt u bestelling #{orderNumber} verplaatsen naar de voorbereidingsfase?",
+    "@orderDetailConfirmPickingMessage": {
+        "description": "Message for confirmation dialog when processing order",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailConfirmPickingAction": "Ja, begin met verwerken",
+    "@orderDetailConfirmPickingAction": {
+        "description": "Confirm button label in order processing dialog"
+    },
+    "orderDetailPickingSuccess": "Bestelling verplaatst naar voorbereidingsfase.",
+    "@orderDetailPickingSuccess": {
+        "description": "Snackbar message when order status changes to picking"
+    },
+    "orderDetailPickingFailed": "Kan bestelling niet updaten via API. Je kunt dit invullen in het verkoperspaneel.",
+    "@orderDetailPickingFailed": {
+        "description": "Snackbar message when order processing API call fails"
+    },
+    "orderDetailOpenPanel": "Paneel openen",
+    "@orderDetailOpenPanel": {
+        "description": "Snackbar action button to open seller panel"
+    },
+    "orderDetailTrackingCopied": "Trackingnummer gekopieerd",
+    "@orderDetailTrackingCopied": {
+        "description": "Snackbar notification when tracking number is copied to clipboard"
+    },
+    "orderDetailPlatformOrder": "{platform}-bestelling",
+    "@orderDetailPlatformOrder": {
+        "description": "Header title displaying platform name and order",
+        "placeholders": {
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailOrderNumber": "Bestelnummer: #{orderNumber}",
+    "@orderDetailOrderNumber": {
+        "description": "Order number prefix and value",
+        "placeholders": {
+            "orderNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailCustomerLabel": "Klant:",
+    "@orderDetailCustomerLabel": {
+        "description": "Label prefix for customer name"
+    },
+    "orderDetailLocationLabel": "Locatie:",
+    "@orderDetailLocationLabel": {
+        "description": "Label prefix for customer location/address"
+    },
+    "orderDetailCargoLabel": "Vervoerder:",
+    "@orderDetailCargoLabel": {
+        "description": "Label prefix for shipping cargo carrier"
+    },
+    "orderDetailTrackingPrefix": "Bijhouden: {trackingNumber}",
+    "@orderDetailTrackingPrefix": {
+        "description": "Prefix for tracking number clickable text",
+        "placeholders": {
+            "trackingNumber": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailOrderedItemsCount": "Bestelde artikelen ({count} stuks)",
+    "@orderDetailOrderedItemsCount": {
+        "description": "Section header for ordered product lines",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "orderDetailBarcodeSku": "Streepjescode/SKU: {code}",
+    "@orderDetailBarcodeSku": {
+        "description": "Barcode or SKU subtitle under ordered product",
+        "placeholders": {
+            "code": {
+                "type": "String"
+            }
+        }
+    },
+    "orderDetailViewOnPlatform": "Bekijk de bestelling op {platform}",
+    "@orderDetailViewOnPlatform": {
+        "description": "Button to view order on marketplace partner panel",
+        "placeholders": {
+            "platform": {
+                "type": "String"
+            }
+        }
+    },
+    "storeOrdersScreenTitle": "Winkelbestellingen",
+    "@storeOrdersScreenTitle": {
+        "description": "Title of store orders management screen"
+    },
+    "storeOrdersPartnerPanelButton": "Verkoperspaneel",
+    "@storeOrdersPartnerPanelButton": {
+        "description": "Button in app bar to open seller panel"
+    },
+    "storeOrdersAllStores": "Alle winkels",
+    "@storeOrdersAllStores": {
+        "description": "Filter chip for all store channels"
+    },
+    "storeOrdersAllStatuses": "Alle statussen",
+    "@storeOrdersAllStatuses": {
+        "description": "Filter chip for all order statuses"
+    },
+    "storeOrdersCountListing": "{count}-bestellingen vermeld",
+    "@storeOrdersCountListing": {
+        "description": "Summary bar showing count of listed orders",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersOnlyNewBadge": "Alleen nieuwe bestellingen",
+    "@storeOrdersOnlyNewBadge": {
+        "description": "Badge indicating only new orders are filtered"
+    },
+    "storeOrdersTotalAmount": "Totaal: {amount}",
+    "@storeOrdersTotalAmount": {
+        "description": "Summary bar showing total currency amount",
+        "placeholders": {
+            "amount": {
+                "type": "String"
+            }
+        }
+    },
+    "storeOrdersNoNewOrdersTitle": "Geen lopende nieuwe bestellingen 🎉",
+    "@storeOrdersNoNewOrdersTitle": {
+        "description": "Empty state title when there are no new orders"
+    },
+    "storeOrdersNoMatchingOrdersTitle": "Geen bestellingen die overeenkomen met de huidige filters",
+    "@storeOrdersNoMatchingOrdersTitle": {
+        "description": "Empty state title when filter matches nothing"
+    },
+    "storeOrdersNoOrdersYetTitle": "Nog geen winkelbestellingen",
+    "@storeOrdersNoOrdersYetTitle": {
+        "description": "Empty state title when no orders have ever been received"
+    },
+    "storeOrdersShowAllButton": "Toon alle bestellingen",
+    "@storeOrdersShowAllButton": {
+        "description": "Button to reset filters and view all orders"
+    },
+    "storeOrdersMoreItems": "(+{count} meer artikelen)",
+    "@storeOrdersMoreItems": {
+        "description": "Indicator for additional items in order card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersItemCount": "{count} stuks",
+    "@storeOrdersItemCount": {
+        "description": "Quantity count in order card",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "storeOrdersSearchHint": "Zoek bestelnummer, klant of product...",
+    "@storeOrdersSearchHint": {
+        "description": "Search textfield placeholder in store orders"
+    },
+    "storeOrdersEmptyFilterHint": "Wis filters om alle bestellingen te bekijken.",
+    "@storeOrdersEmptyFilterHint": {
+        "description": "Empty state hint when filters match nothing"
+    },
+    "storeOrdersEmptyNoOrdersHint": "Nieuwe bestellingen van Trendyol en andere kanalen verschijnen hier automatisch.",
+    "@storeOrdersEmptyNoOrdersHint": {
+        "description": "Empty state hint when no orders exist"
+    },
+    "storeOrdersEmptyAllPastHint": "Selecteer 'Alle statussen' om de eerdere bestelgeschiedenis te bekijken.",
+    "@storeOrdersEmptyAllPastHint": {
+        "description": "Empty state hint explaining how to see past orders"
+    },
+    "viewerMeasureSelection1": "Selection 1",
+    "viewerMeasureSelection2": "Selection 2",
+    "viewerMeasureRestartSelection": "Restart selection",
+    "viewerMeasureDistance": "Distance",
+    "viewerMeasurePoint": "Point",
+    "viewerMeasureEdge": "Edge",
+    "viewerMeasureFace": "Face",
+    "viewerMeasureLength": "Length",
+    "viewerMeasureArea": "Area",
+    "viewerMeasureCopied": "Copied to clipboard",
+    "viewerMeasureWaiting": "Waiting for selection...",
+    "viewerAddModifierTitle": "Modificator toevoegen",
+    "@viewerAddModifierTitle": {"description": "Dialog title when a modifier volume is added or activated"},
+    "viewerAddModifierSwitchMessage": "Schakel over naar de instellingsmodus per object om modificatie-instellingen te bewerken.",
+    "@viewerAddModifierSwitchMessage": {"description": "Dialog message explaining why Objects mode is needed for modifier settings"},
+    "viewerSwitchedToObjectsMode": "Overgeschakeld naar de Objecten-modus om modificatie-instellingen te bewerken.",
+    "@viewerSwitchedToObjectsMode": {"description": "SnackBar notice shown when Print Settings automatically switches to Objects mode"},
+    "viewerDontShowAgain": "Niet meer laten zien",
+    "@viewerDontShowAgain": {"description": "Checkbox label to suppress future modifier notice dialogs"},
+    "objectHierarchyOutside": "Buiten",
+    "@objectHierarchyOutside": {"description": "Hierarchy group header for objects placed outside the print bed bounds"},
+    "shippingLabelRemoveLogo": "Logo verwijderen",
+    "@shippingLabelRemoveLogo": {"description": "Tooltip for removing the custom store logo"},
+    "shippingLabelLogoBannerHint": "Gedrukt bovenaan de leveringsbonnen. Indien dit weggelaten wordt, wordt het label afgedrukt zonder logo.",
+    "@shippingLabelLogoBannerHint": {"description": "Helper text explaining where the custom logo appears on shipping labels"},
+    "shopTokenNeedsReconnectTitle": "{store}-sessie verlopen",
+    "@shopTokenNeedsReconnectTitle": {"description": "Notification title when a marketplace API token or key expires", "placeholders": {"store": {"type": "String"}}},
+    "shopTokenNeedsReconnectBody": "Uw API-sessie of sleutel voor {store} is verlopen. Open Shop Hub om uw inloggegevens te vernieuwen.",
+    "@shopTokenNeedsReconnectBody": {"description": "Notification body when a marketplace API token or key expires", "placeholders": {"store": {"type": "String"}}},
+    "shopTokenAutoRefreshHint": "Sessie automatisch verlengd",
+    "@shopTokenAutoRefreshHint": {"description": "Short status label indicating client-credentials tokens renew automatically"},
+    "shopInboxTitle": "Vragen & Retouren",
+    "shopInboxSubtitle": "Beantwoord vragen van klanten en bekijk retourclaims",
+    "shopInboxQuestionsTab": "Vragen",
+    "shopInboxReturnsTab": "Retouren",
+    "shopInboxPendingOnly": "Alleen in behandeling",
+    "shopInboxAllItems": "Alle",
+    "shopInboxEmptyQuestions": "Geen klantvragen gevonden.",
+    "shopInboxEmptyReturns": "Geen retouraanvragen gevonden.",
+    "shopInboxAnswerAction": "Antwoord",
+    "shopInboxAnsweredBadge": "Beantwoord",
+    "shopInboxPendingBadge": "In behandeling",
+    "shopInboxResolvedBadge": "Opgelost",
+    "shopInboxAnswerDialogTitle": "Klantvraag beantwoorden",
+    "shopInboxAnswerHint": "Schrijf je antwoord...",
+    "shopInboxAnswerMinLengthHint": "Minimaal 10 tekens vereist voor Trendyol.",
+    "shopInboxAnswerSent": "Antwoord succesvol verzonden.",
+    "shopInboxAnswerFailed": "Kan antwoord niet verzenden. Probeer het opnieuw.",
+    "shopInboxApproveReturnAction": "Retour goedkeuren",
+    "shopInboxApproveReturnConfirm": "Dit retourverzoek op marktplaats goedkeuren?",
+    "shopInboxReturnApproved": "Retouraanvraag goedgekeurd.",
+    "shopInboxReturnApproveFailed": "Kan het retourverzoek niet goedkeuren.",
+    "shopInboxOpenSellerPanel": "Open het verkoperspaneel",
+    "shopInboxYourAnswerLabel": "Jouw antwoord",
+    "shopInboxReasonLabel": "Reden",
+    "shopInboxSendAction": "Versturen",
+    "shopInboxOrderLabel": "Volgorde",
+    "launchReadinessTitle": "Launch Readiness Checklist",
+    "launchReadinessSubtitle": "Automated technical gates and pre-launch release checks",
+    "launchReadinessRunAuto": "Run Auto Checks",
+    "launchReadinessRunning": "Running automated checks...",
+    "launchReadinessCopyReport": "Copy Report",
+    "launchReadinessReportCopied": "Launch readiness report copied.",
+    "launchReadinessReset": "Reset",
+    "launchReadinessResetTitle": "Reset checklist state?",
+    "launchReadinessResetBody": "This clears all manual pass/fail marks and comments.",
+    "launchReadinessFilterAll": "All",
+    "launchReadinessFilterFailed": "Failed",
+    "launchReadinessFilterUntested": "Untested",
+    "launchReadinessFilterPassed": "Passed",
+    "launchReadinessFilterManual": "Manual",
+    "launchReadinessStatusPass": "Pass",
+    "launchReadinessStatusFail": "Fail",
+    "launchReadinessStatusBlocked": "Blocked",
+    "launchReadinessStatusUntested": "Untested",
+    "launchReadinessReasonLabel": "Reason",
+    "launchReadinessCommentLabel": "Comment",
+    "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
+    "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
+    "launchReadinessAutoBadge": "AUTO",
+    "launchReadinessManualBadge": "MANUAL"
 }
