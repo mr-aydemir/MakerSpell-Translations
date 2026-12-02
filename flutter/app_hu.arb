@@ -5496,5 +5496,11 @@
     "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
     "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
     "launchReadinessAutoBadge": "AUTO",
-    "launchReadinessManualBadge": "MANUAL"
+    "launchReadinessManualBadge": "MANUAL",
+    "shopBetaBadge": "BETA",
+    "shopBetaConnectionNotice": "This integration is in BETA. Any connection or sync error is automatically reported so we can stabilize it quickly.",
+    "debugRustViewportTitle": "Natív Rust 3D nézet (kísérleti)",
+    "debugRustViewportSubtitle": "Rendereljen 3D szeletelő és CAD modelleket a Rust wgpu Texture segítségével WebView/Three.js helyett (Windows)",
+    "rustViewportUnavailable": "A Natív Rust 3D nézet nem érhető el ezen a platformon. Visszatérve a WebView-hoz.",
+    "rustViewportEmptyHint": "Nyisson meg egy STL vagy 3MF modellt, hogy megtekinthesse a natív Rust wgpu nézetablakban."
 }

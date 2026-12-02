@@ -5454,5 +5454,11 @@
     "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
     "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
     "launchReadinessAutoBadge": "AUTO",
-    "launchReadinessManualBadge": "MANUAL"
+    "launchReadinessManualBadge": "MANUAL",
+    "shopBetaBadge": "BETA",
+    "shopBetaConnectionNotice": "This integration is in BETA. Any connection or sync error is automatically reported so we can stabilize it quickly.",
+    "debugRustViewportTitle": "Nativní Rust 3D Viewport (experimentální)",
+    "debugRustViewportSubtitle": "Vykreslování modelů 3D Slicer a CAD pomocí textury Rust wgpu namísto WebView/Three.js (Windows)",
+    "rustViewportUnavailable": "Nativní výřez Rust 3D není na této platformě dostupný. Návrat k WebView.",
+    "rustViewportEmptyHint": "Otevřete model STL nebo 3MF a prohlédněte si jej v nativním výřezu wgpu Rust."
 }

@@ -5454,5 +5454,11 @@
     "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
     "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
     "launchReadinessAutoBadge": "AUTO",
-    "launchReadinessManualBadge": "MANUAL"
+    "launchReadinessManualBadge": "MANUAL",
+    "shopBetaBadge": "BETA",
+    "shopBetaConnectionNotice": "This integration is in BETA. Any connection or sync error is automatically reported so we can stabilize it quickly.",
+    "debugRustViewportTitle": "Native Rust 3D 視窗（實驗）",
+    "debugRustViewportSubtitle": "透過 Rust wgpu 紋理而不是 WebView/Three.js 渲染 3D 切片器和 CAD 模型 (Windows)",
+    "rustViewportUnavailable": "本機 Rust 3D 視窗在此平台上不可用。回到WebView。",
+    "rustViewportEmptyHint": "打開 STL 或 3MF 模型以在本機 Rust wgpu 視窗中預覽它。"
 }

@@ -5454,5 +5454,11 @@
     "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
     "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
     "launchReadinessAutoBadge": "AUTO",
-    "launchReadinessManualBadge": "MANUAL"
+    "launchReadinessManualBadge": "MANUAL",
+    "shopBetaBadge": "BETA",
+    "shopBetaConnectionNotice": "This integration is in BETA. Any connection or sync error is automatically reported so we can stabilize it quickly.",
+    "debugRustViewportTitle": "Родное окно просмотра Rust 3D (экспериментальное)",
+    "debugRustViewportSubtitle": "Рендеринг 3D-слайсеров и моделей САПР с помощью текстуры Rust wgpu вместо WebView/Three.js (Windows)",
+    "rustViewportUnavailable": "Родной экран просмотра Rust 3D недоступен на этой платформе. Возврат к WebView.",
+    "rustViewportEmptyHint": "Откройте модель STL или 3MF, чтобы просмотреть ее во встроенном окне просмотра Rust wgpu."
 }

@@ -5454,5 +5454,11 @@
     "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
     "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
     "launchReadinessAutoBadge": "AUTO",
-    "launchReadinessManualBadge": "MANUAL"
+    "launchReadinessManualBadge": "MANUAL",
+    "shopBetaBadge": "BETA",
+    "shopBetaConnectionNotice": "This integration is in BETA. Any connection or sync error is automatically reported so we can stabilize it quickly.",
+    "debugRustViewportTitle": "Native Rust 3D peržiūros sritis (eksperimentinė)",
+    "debugRustViewportSubtitle": "Pateikite 3D Slicer ir CAD modelius naudodami Rust wgpu Texture, o ne WebView/Three.js („Windows“)",
+    "rustViewportUnavailable": "Native Rust 3D peržiūros sritis šioje platformoje nepasiekiama. Grįžimas į „WebView“.",
+    "rustViewportEmptyHint": "Atidarykite STL arba 3MF modelį, kad peržiūrėtumėte jį vietinėje Rust wgpu peržiūros srityje."
 }

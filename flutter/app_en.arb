@@ -4823,5 +4823,11 @@
     "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
     "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
     "launchReadinessAutoBadge": "AUTO",
-    "launchReadinessManualBadge": "MANUAL"
+    "launchReadinessManualBadge": "MANUAL",
+    "shopBetaBadge": "BETA",
+    "shopBetaConnectionNotice": "This integration is in BETA. Any connection or sync error is automatically reported so we can stabilize it quickly.",
+    "debugRustViewportTitle": "Native Rust 3D Viewport (Experimental)",
+    "debugRustViewportSubtitle": "Render 3D Slicer & CAD models via Rust wgpu Texture instead of WebView/Three.js (Windows)",
+    "rustViewportUnavailable": "Native Rust 3D viewport is unavailable on this platform. Falling back to WebView.",
+    "rustViewportEmptyHint": "Open an STL or 3MF model to preview it in the native Rust wgpu viewport."
 }

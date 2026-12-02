@@ -5496,5 +5496,11 @@
     "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
     "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
     "launchReadinessAutoBadge": "AUTO",
-    "launchReadinessManualBadge": "MANUAL"
+    "launchReadinessManualBadge": "MANUAL",
+    "shopBetaBadge": "BETA",
+    "shopBetaConnectionNotice": "This integration is in BETA. Any connection or sync error is automatically reported so we can stabilize it quickly.",
+    "debugRustViewportTitle": "Visualizzazione 3D Native Rust (sperimentale)",
+    "debugRustViewportSubtitle": "Rendering di modelli CAD e affettatrice 3D tramite Rust wgpu Texture anziché WebView/Three.js (Windows)",
+    "rustViewportUnavailable": "La visualizzazione 3D nativa di Rust non è disponibile su questa piattaforma. Ritornando a WebView.",
+    "rustViewportEmptyHint": "Apri un modello STL o 3MF per visualizzarne l'anteprima nel viewport nativo di Rust wgpu."
 }

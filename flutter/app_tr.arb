@@ -4942,5 +4942,11 @@
     "launchReadinessCommentHint": "Hata sebebini, doğrulama notunu veya engeli yazın...",
     "launchReadinessDesktopOnlyRun": "Otomatik masaüstü koşucusu yalnızca masaüstünde çalışır.",
     "launchReadinessAutoBadge": "OTO",
-    "launchReadinessManualBadge": "MANUEL"
+    "launchReadinessManualBadge": "MANUEL",
+    "shopBetaBadge": "BETA",
+    "shopBetaConnectionNotice": "Bu entegrasyon BETA aşamasındadır. Bağlantı veya senkronizasyon hatası yaşarsanız hızlıca iyileştirebilmemiz için otomatik raporlanır.",
+    "debugRustViewportTitle": "Yerli Rust 3D Viewport (Deneysel)",
+    "debugRustViewportSubtitle": "3D Slicer ve CAD modellerini WebView/Three.js yerine Rust wgpu Texture ile çiz (Windows)",
+    "rustViewportUnavailable": "Yerli Rust 3D viewport bu platformda kullanılamıyor. WebView'e dönülüyor.",
+    "rustViewportEmptyHint": "Yerli Rust wgpu viewport'ta önizlemek için bir STL veya 3MF model açın."
 }

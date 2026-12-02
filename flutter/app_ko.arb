@@ -5454,5 +5454,11 @@
     "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
     "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
     "launchReadinessAutoBadge": "AUTO",
-    "launchReadinessManualBadge": "MANUAL"
+    "launchReadinessManualBadge": "MANUAL",
+    "shopBetaBadge": "BETA",
+    "shopBetaConnectionNotice": "This integration is in BETA. Any connection or sync error is automatically reported so we can stabilize it quickly.",
+    "debugRustViewportTitle": "기본 Rust 3D 뷰포트(실험적)",
+    "debugRustViewportSubtitle": "WebView/Three.js 대신 Rust wgpu 텍스처를 통해 3D 슬라이서 및 CAD 모델 렌더링(Windows)",
+    "rustViewportUnavailable": "이 플랫폼에서는 기본 Rust 3D 뷰포트를 사용할 수 없습니다. WebView로 돌아갑니다.",
+    "rustViewportEmptyHint": "STL 또는 3MF 모델을 열어 기본 Rust wgpu 뷰포트에서 미리 봅니다."
 }

@@ -5461,5 +5461,11 @@
     "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
     "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
     "launchReadinessAutoBadge": "AUTO",
-    "launchReadinessManualBadge": "MANUAL"
+    "launchReadinessManualBadge": "MANUAL",
+    "shopBetaBadge": "BETA",
+    "shopBetaConnectionNotice": "This integration is in BETA. Any connection or sync error is automatically reported so we can stabilize it quickly.",
+    "debugRustViewportTitle": "Janela de visualização 3D Rust nativa (experimental)",
+    "debugRustViewportSubtitle": "Renderize modelos 3D Slicer e CAD via Rust wgpu Texture em vez de WebView/Three.js (Windows)",
+    "rustViewportUnavailable": "A janela de visualização Native Rust 3D não está disponível nesta plataforma. Voltando ao WebView.",
+    "rustViewportEmptyHint": "Abra um modelo STL ou 3MF para visualizá-lo na viewport nativa Rust wgpu."
 }

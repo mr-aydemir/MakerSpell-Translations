@@ -5454,5 +5454,11 @@
     "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
     "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
     "launchReadinessAutoBadge": "AUTO",
-    "launchReadinessManualBadge": "MANUAL"
+    "launchReadinessManualBadge": "MANUAL",
+    "shopBetaBadge": "BETA",
+    "shopBetaConnectionNotice": "This integration is in BETA. Any connection or sync error is automatically reported so we can stabilize it quickly.",
+    "debugRustViewportTitle": "Rzutnia 3D natywnej rdzy (eksperymentalna)",
+    "debugRustViewportSubtitle": "Renderuj modele 3D Slicer i CAD za pomocą tekstury Rust wgpu zamiast WebView/Three.js (Windows)",
+    "rustViewportUnavailable": "Natywna rzutnia 3D Rust jest niedostępna na tej platformie. Wracając do WebView.",
+    "rustViewportEmptyHint": "Otwórz model STL lub 3MF, aby wyświetlić jego podgląd w natywnej rzutni Rust wgpu."
 }

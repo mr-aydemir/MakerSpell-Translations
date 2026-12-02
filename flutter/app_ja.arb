@@ -5454,5 +5454,11 @@
     "launchReadinessCommentHint": "Add failure reason, verification note, or blocker...",
     "launchReadinessDesktopOnlyRun": "Desktop automated runner requires Windows/macOS/Linux.",
     "launchReadinessAutoBadge": "AUTO",
-    "launchReadinessManualBadge": "MANUAL"
+    "launchReadinessManualBadge": "MANUAL",
+    "shopBetaBadge": "BETA",
+    "shopBetaConnectionNotice": "This integration is in BETA. Any connection or sync error is automatically reported so we can stabilize it quickly.",
+    "debugRustViewportTitle": "ネイティブ Rust 3D ビューポート (実験的)",
+    "debugRustViewportSubtitle": "WebView/Three.js の代わりに Rust wgpu Texture を使用して 3D スライサーと CAD モデルをレンダリングします (Windows)",
+    "rustViewportUnavailable": "ネイティブ Rust 3D ビューポートは、このプラットフォームでは使用できません。 WebView にフォールバックします。",
+    "rustViewportEmptyHint": "STL または 3MF モデルを開いて、ネイティブの Rust wgpu ビューポートでプレビューします。"
 }
